@@ -1,21 +1,22 @@
-# Release process — Sh00tTheBird
+# Sh00tTheBird — full frontier-model release standard
 
-## Current stage
+## Scope and release unit
 
-Sh00tTheBird is an initial-stage repository for original open-source offerings from Synthicsoft Labs LLC. This document establishes release gates; it is not a software release, test report, license grant, or claim of qualification.
+The unit of work is a **complete AI model**, not a feature, individual function, thin wrapper, orchestration tool, isolated adapter, dataset, benchmark, or research-only output. Each model objective must map to a stable named frontier-model catalogue entry and independently usable benign model behavior. Use original engineering or lawfully reusable open-source components, with exact rights. A restricted or proprietary reference does not authorize copying weights, private data, code, restricted access, or safety-control removal.
 
-## SUARL continuity gates
+## SUARL lifecycle
 
-1. Reconcile the current main commit, prior objective IDs, open work, receipts and competing claims. Record the exact next objective; do not count a historical or duplicate build as new.
-2. Research provenance and acceptance criteria; define a concrete user workflow, original implementation and reproducible verification.
-3. Build and test in an isolated workspace. Exercise the actual user-facing entry point, ordinary and invalid inputs, and regression checks. Correct defects and retest. Keep preventative maintenance independent of implementation.
-4. For each offering, establish its intended user workflow, a distinct implementation objective, supported inputs and outputs, and a reproducible qualification fixture. Record any upstream components and their redistribution terms.
-5. Establish the applicable release-specific license and attribution before public distribution. Do not infer a license from this process document or redistribute artifacts without verified rights.
-6. Package the qualified source and permitted deliverables in a versioned directory with documentation, test evidence, manifest and SHA-256 checksums. Keep previous releases immutable.
-7. Reconcile the expected main head before integrating. Update the root README and release index with the versioned documentation, quick start and immutable download. Use a single publisher and never force-push.
-8. Independently retrieve public artifacts and verify their bytes and checksums before recording publication success. Distinguish source availability, a qualified download, and an independently verified mirror.
-9. Retain a dated continuation checkpoint with actual results, unresolved gaps, recovery evidence and the next distinct objective. No scheduler invocation or documentation-only change counts as a completed engineering release.
+1. Recover the live main head, catalogue, immutable receipts and prior checkpoint; isolate concurrent work and select an unclaimed complete-model objective. Preserve earlier releases.
+2. Research the provider's technical report, model card, evaluation methods, rights and published evidence. Record which information is documented and which architecture details are unknown. Define the intended whole-model use envelope, architecture, expected modalities and reproducible acceptance benchmarks.
+3. Architect the complete model: applicable tokenizer or preprocessing, learned architecture, training/data pipeline or lawful adaptation with complete runnable resulting weights, inference/runtime, postprocessing, resource requirements and evaluation. Document data rights and privacy, training configuration, seeds, dependencies and upstream attribution. No unauthorized data collection or copying.
+4. Implement and execute training or lawful adaptation using available authorized compute. Save resumable checkpoints and full weights. Run actual inference from the complete packaged model, including ordinary and edge-case inputs, reliability, safety and resource checks. No autonomous external targeting, harmful workflows, or removal of safeguards.
+5. Compare held-out performance against appropriately matched current frontier references and simpler baselines, including task mix, benchmark version, scoring, split integrity, latency, memory and compute. Record actual results, uncertainty and reproducible commands. Do not assert frontier parity from a small demonstration, synthetic toy benchmark, parameter count or an unmatched comparison.
+6. Diagnose failures, improve and retest. Retain intermediate work as a clearly labeled candidate, not a qualified complete-model release; continue independent research and engineering without substituting a smaller standalone feature.
+7. Qualify the complete model only when the documented end-to-end acceptance tests, evidence, reproducible inference and applicable safety and rights checks pass. A frontier-class claim separately requires comparative measured evidence. Publish only free, legally redistributable model artifacts and source.
+8. Package versioned architecture/configuration, complete usable weights (including all shards or a reproducible compatible permitted distribution), preprocessing assets, inference code, training/adaptation scripts and configuration, dataset provenance and permitted data, model card, tests, evaluation results, example inputs/outputs, license, notice, SBOM where relevant, and SHA-256 manifests. No paid API, key or proprietary hosted dependency may be required for the released local model.
+9. Integrate using an expected-head non-forced update and a single publisher. Update the root README with a clear model section, versioned guide, download and evaluation link; update the machine-readable catalogue, release index and discovery index. Preserve historical records.
+10. Verify source and all downloadable artifacts independently by exact bytes and checksums. Record only actually verified mirrors, distribution and inference outcomes. Retain durable resume state and next distinct objective. Scheduler completion or a documentation-only change is not model completion.
 
-## Initial release gate
+## Qualification state
 
-Pending: first distinct implementation objective, applicable licensing, runnable deliverable, qualification evidence, versioned release index and verified download. Until those exist, retain the repository's initial-stage status. Do not manufacture a completed release or change the project scope or cadence.
+Track reference_identified → researched → specified → training/integration → evaluating → qualified → published_verified. Maintain evidence for transitions. Record frontier benchmark status separately: not_evaluated, below_reference, comparable, or exceeded with supporting measurements. A complete candidate that does not meet the target is not a frontier-qualified release. No first model release is recorded at initialization.

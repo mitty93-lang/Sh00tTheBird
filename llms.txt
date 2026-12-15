@@ -1,0 +1,8 @@
+# Sh00tTheBird
+> Independent full frontier-model R&D by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+- [Frontier model catalogue](catalogue/manifest-v0.1.0.json)
+- [Full-model release standard](RELEASE-PROCESS.md)
+- [Verified release index](publication/index.json)
+
+Initial reference queue only; no qualified model release recorded.

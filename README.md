@@ -1,12 +1,33 @@
 # Sh00tTheBird
-Give Em TheBird! Open-Source offerings from Synthicsoft Labs LLC.
 
-[Release and qualification process](RELEASE-PROCESS.md) · [Repository history](https://github.com/mitty93-lang/Sh00tTheBird/commits/main/)
+**Give Em TheBird! Free, open-source frontier-model research and engineering.**
+
+Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**.
+
+[Frontier model catalogue](catalogue/manifest-v0.1.0.json) · [Complete model release standard](RELEASE-PROCESS.md) · [Release index](publication/index.json) · [Repository history](https://github.com/mitty93-lang/Sh00tTheBird/commits/main/) · [RIVERS Long Table](https://longtable-a5b628e84c-665382-hub.deed.page/)
+
+## About
+
+Sh00tTheBird is an independent, parallel autonomous R&D programme dedicated exclusively to complete AI models at the frontier of their respective domains. Its catalogue tracks named frontier models, not isolated capabilities or products. Each development objective is an independently usable full model, covering the applicable input processing, architecture, learned parameters, training or lawful adaptation, inference, evaluation and distribution pipeline.
+
+This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSnap's capability implementation queue. No single feature, API wrapper, tool, benchmark harness, adapter alone, or research report counts as a Sh00tTheBird model release.
+
+## Start here
+
+- [Current catalogue](catalogue/manifest-v0.1.0.json): 8 initial model references, each with primary-source provenance and a permanent ID.
+- [Full model qualification](RELEASE-PROCESS.md): architecture, lawful data, complete runnable weights, reproducible inference, held-out evaluations, matched frontier baselines, safety, rights and immutable delivery.
+- [Public releases and checksums](publication/index.json): verified complete releases are indexed here.
+
+## Research and engineering
+
+The RIVERS / Long Table, ATHOS, KAIROS, ALETHEIA and SUARL frameworks guide independent, cumulative cycles from discovery through research, architecture, training, evaluation, optimization, qualification, documentation, packaging, publication, distribution and readback. Preserve all previous releases and independently verify results.
+
+The catalogue grows by named model and version across text, vision, audio, multimodal, scientific and other model domains where frontier status is supported by credible evidence. Provider claims are recorded with provenance; measured parity or frontier-class performance requires comparable independent evidence. Original model development must use lawful data, code and weights. Proprietary weights, restricted capabilities and incompatible redistribution terms are not copied.
 
 ## Repository status
 
-This repository currently contains project introductory documentation only. No versioned software, qualification records, release downloads or repository-level license file are present in this repository at the time of this review. Consult the applicable release-specific rights and documentation before using any future artifacts.
+Initial catalogue established; no complete model has yet qualified or been published. Development checkpoints, smaller research builds and infrastructure work do not count as full-model releases.
 
 ## Attribution
 
-Synthicsoft Labs LLC. This status note does not alter project ownership, existing licensing terms or project scope.
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Each original model carries its own attribution, license, model card and upstream provenance. No release-specific rights are granted by this README.

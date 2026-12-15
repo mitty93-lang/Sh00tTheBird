@@ -1,0 +1,13 @@
+{
+  "project": "Sh00tTheBird",
+  "canonical_repository": "https://github.com/mitty93-lang/Sh00tTheBird",
+  "mode": "independent_consecutive_cycles",
+  "release_unit": "complete_frontier_model",
+  "catalogue": "catalogue/manifest-v0.1.0.json",
+  "release_index": "publication/index.json",
+  "release_process": "RELEASE-PROCESS.md",
+  "target_cadence": "hourly",
+  "public_price": 0,
+  "full_model_required": true,
+  "feature_only_completion": false
+}
