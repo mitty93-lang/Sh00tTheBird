@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.continuation.v1",
+  "date": "2026-12-14",
+  "objective_id": "STB-FM-0006",
+  "reference": "DeepSeek-V4.1-Flash-1214",
+  "primary_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "stage": "reference_research_and_resource_preflight",
+  "reference_license": "MIT (provider model card states repository and weights)",
+  "reference_parameters_reported": 763000000000,
+  "reference_modality": "image-text-to-text",
+  "reference_comparison": "Provider reports competitiveness with larger open models, but below leading proprietary models overall; frontier target must be established on matched independent evaluations.",
+  "resource_preflight": {
+    "gpu_detected": false,
+    "logical_cpu_count": 5,
+    "ram_gib_approx": 5.8,
+    "free_disk_gib_approx": 30,
+    "local_pretrained_weights_found": false,
+    "minimum_idealized_4bit_weight_bytes": 381500000000,
+    "actual_weight_storage_and_runtime_overhead": "not measured"
+  },
+  "qualification": {
+    "training_executed": false,
+    "full_model_inference_executed": false,
+    "frontier_benchmarks_executed": false,
+    "release_verified": false
+  },
+  "next_action": "Reconcile the actual authorized training/inference environment and artifact rights; select a complete original or lawful adaptation approach, define matched benign whole-model acceptance benchmarks and execute on adequate compute. Retain the complete-model objective. Do not substitute a smaller feature, wrapper or reference-only package.",
+  "release_count": 0
+}
