@@ -1,0 +1,60 @@
+{
+  "schema": "sh00tthebird.catchup-checkpoint.v1",
+  "date": "2026-12-14",
+  "objective_id": "STB-FM-0006",
+  "reference": "DeepSeek-V4.1-Flash-1214",
+  "benchmark_basis": "Highest recorded public development-entry count among peer repositories, not a scheduler-run count or a like-for-like model complexity comparison.",
+  "peer_snapshot": {
+    "NULLIFY": 215,
+    "SENTINEL": 199,
+    "StackWeft": 140,
+    "DeepThan0sSnap": 103,
+    "TheRiversEra": 103,
+    "TryHardToxin": 56
+  },
+  "catchup_target": 215,
+  "verified_full_model_releases": 0,
+  "remaining": 215,
+  "reference_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "reference_architecture_source": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+  "reference_evidence": {
+    "license": "MIT (provider model card)",
+    "parameters_reported": 763000000000,
+    "modality": "image-text-to-text",
+    "ideal_4bit_bytes": 381500000000,
+    "ideal_fp16_bytes": 1526000000000
+  },
+  "compute_observed": {
+    "torch": "2.10.0+cpu",
+    "logical_cpus": 5,
+    "threads": 4,
+    "cuda": false,
+    "process_memory_limit_bytes": 4294967296,
+    "free_disk_bytes": 32029896704,
+    "matmul_fp32": [
+      {
+        "matrix_size": 512,
+        "median_seconds": 0.0053268899999920905,
+        "gflops_per_second": 50.39252847353683
+      },
+      {
+        "matrix_size": 1024,
+        "median_seconds": 0.05116844299999457,
+        "gflops_per_second": 41.96890743773908
+      },
+      {
+        "matrix_size": 2048,
+        "median_seconds": 0.4850261390000128,
+        "gflops_per_second": 35.4205017061968
+      }
+    ],
+    "method": "torch.manual_seed(42), four intraop threads, one warmup and five timed matrix multiplications per dimension; median wall time; finite result asserted; 2*n^3 operations. Microbenchmark is not model throughput or training qualification."
+  },
+  "training_executed": false,
+  "full_model_inference_executed": false,
+  "frontier_benchmarks_executed": false,
+  "release_verified": false,
+  "decision": "No reference-weight download or training attempted at 763B scale on this CPU environment; even idealized four-bit weights exceed available disk and memory. No authorized accelerator environment surfaced in this task.",
+  "next": "Reconcile authorized compute capable of whole-model training or lawful adaptation and inference; pin model artifact rights and revision; use matched held-out text and image-text tasks, publish complete resulting weights and qualify only after actual comparative measurements. Preserve the full-model objective and resume; do not count this checkpoint as a model release or launch duplicate simultaneous writers.",
+  "schedule_change": false
+}
