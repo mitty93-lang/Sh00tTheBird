@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 65,
+  "cycle_count": 66,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T195321Z",
-    "scheduled_for_utc": "2026-12-17T19:53:21Z",
-    "title": "Calibrated agreement for four missing uppercase descriptors",
+    "cycle_id": "STB-FM-0006-20261217T202321Z",
+    "scheduled_for_utc": "2026-12-17T20:23:21Z",
+    "title": "Per-letter consensus on masked uppercase descriptors",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T195321Z.json",
-    "sha256": "76023d9d605dc51628106334158bd6f7b26b1155c4bb558a763fa922f72047dd"
+    "path": "research/cycles/STB-FM-0006-20261217T202321Z.json",
+    "sha256": "a1d8e44e4e25541b33cd7b963ce1de80af3bf34c990a825514cc559bd17200ac"
   },
   "cycles": [
     {
@@ -531,6 +531,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T195321Z.json",
       "sha256": "76023d9d605dc51628106334158bd6f7b26b1155c4bb558a763fa922f72047dd"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T202321Z",
+      "scheduled_for_utc": "2026-12-17T20:23:21Z",
+      "title": "Per-letter consensus on masked uppercase descriptors",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T202321Z.json",
+      "sha256": "a1d8e44e4e25541b33cd7b963ce1de80af3bf34c990a825514cc559bd17200ac"
     }
   ],
   "historical_anchors": {
@@ -643,6 +651,18 @@
       "size_bytes": 3631,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-consensus-20261217/SHA256SUMS",
       "manifest_sha256": "6907e9e224b92737469f6d80dcd3a2e55eb66f24a2026b21ff211166a12988a2",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Per-letter consensus on masked uppercase descriptors",
+      "related_cycle_id": "STB-FM-0006-20261217T202321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-class-consensus-20261217.zip",
+      "sha256": "03903a4deda7bf63a9313a868b136fb518bb99ddefdfcfc74b4cc36a1bdaa064",
+      "size_bytes": 5287,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-class-consensus-20261217/SHA256SUMS",
+      "manifest_sha256": "42b348c61d32ae777ae107791606454c70bbda92ed1abeb3ca8f6f39a8c6ce7e",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

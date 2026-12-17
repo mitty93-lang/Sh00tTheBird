@@ -1,0 +1,8 @@
+# Uppercase descriptors: per-letter versus shared consensus
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+When four descriptors are missing, two frozen heads first have to agree on a letter. The previous cycle used one shared confidence threshold. This experiment asks whether a threshold per predicted letter can safely return more answers. Thresholds use only the three development masks and require at least 20 accepted development predictions per class at 98% empirical precision; without a qualifying threshold, that class abstains. The shared comparator requires at least 100 development accepts. Score ties are kept together.
+
+On the same 3,597 previously held rows and exact previously evaluated feature mask, per-letter calibration returned 700 correct and 82 wrong (89.51% at 21.74% coverage), versus the reproduced shared threshold's 420 correct and 23 wrong (94.81% at 12.32% coverage). Neither met the 98% precision target. The extra answers came with more mistakes; the shared policy stays unchanged. This paired retrospective replay is not a fresh population or field validation.
+
+Original data: David Slate, [UCI Letter Recognition](https://archive.ics.uci.edu/dataset/59/letter), CC BY 4.0. This ZIP contains source, aggregate numbers and synthetic tests only. It does not redistribute data or weights. To reproduce, use Python with NumPy, PyTorch and scikit-learn, the exact pinned original research dependencies and UCI archive listed in RESULT.json, and run `python class_replay.py PARENT_DIRECTORY UCI_ZIP`. Run `python -m unittest -v` for the synthetic threshold tests.
