@@ -1,0 +1,44 @@
+{
+  "calibration_rows": 2146,
+  "fit_rows": 12925,
+  "fit_updates": 650,
+  "genuine_held_source": true,
+  "held_rows": 3597,
+  "removed_exact_vectors": 1332,
+  "results": {
+    "held_clean": {
+      "learned": {
+        "correct": 2878,
+        "forced_correct": 3278,
+        "issued": 2934,
+        "threshold": 0.7849916219711304,
+        "wrong": 56
+      },
+      "matched_extra_trees": {
+        "correct": 3300,
+        "forced_correct": 3444,
+        "issued": 3354,
+        "threshold": 0.32,
+        "wrong": 54
+      }
+    },
+    "held_edge_count_loss": {
+      "learned": {
+        "correct": 412,
+        "forced_correct": 528,
+        "issued": 2084,
+        "threshold": 0.7849916219711304,
+        "wrong": 1672
+      },
+      "matched_extra_trees": {
+        "correct": 1168,
+        "forced_correct": 1753,
+        "issued": 1656,
+        "threshold": 0.32,
+        "wrong": 488
+      }
+    }
+  },
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "unseen_font_identity_not_asserted": true
+}

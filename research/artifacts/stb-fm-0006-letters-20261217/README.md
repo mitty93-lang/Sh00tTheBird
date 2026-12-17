@@ -1,0 +1,8 @@
+# Uppercase letter recognition from engineered descriptors
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+This opt-in STB-FM-0006 branch reads sixteen explicit integer descriptors in the UCI Letter Recognition order, not photographs, scans or arbitrary image pixels. Null descriptors are represented with separate missingness bits. Caller-supplied incomplete records are held; a separate opt-in stress flag drops the two named descriptors only to reproduce the failed evaluation. An independent exact-vector split preserves the publisher's initial 16,000 development and last 4,000 test convention after removal of repeated input vectors. Calibration uses an exact vector hash only inside development; no held labels influence fit or cutoffs. The dataset does not expose font identifiers, so this does not qualify font-disjoint inference.
+
+The neural head and randomized decision-tree ensemble both fit the same original and two partial versions. The final additional condition removes both edge-count descriptors (indices 12 and 14), which were not removed during fit or calibration. The learned model issued 412 correct and 1,672 wrong in that condition, so it was not promoted, and the stronger baseline stays the comparator. This controlled loss is not field robustness. The canonical default and complete-model registry are unchanged.
+
+Source: David Slate (1991), Letter Recognition, UCI Machine Learning Repository, https://archive.ics.uci.edu/dataset/59/letter (CC BY 4.0); dataset names file also attributes Peter W. Frey and David J. Slate's published study. This public archive contains only authored code, synthetic contract tests and reported aggregates. No corpus records or learned assets are distributed.
