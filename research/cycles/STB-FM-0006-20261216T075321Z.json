@@ -1,0 +1,26 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261216T075321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-16T07:53:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Controlled low-light digit-pair adaptation",
+  "result": "Opt-in branch improved the controlled dim case from 688 to 777 correct out of 800; not a real-camera exposure test.",
+  "public_source_reference": "https://doi.org/10.24432/C50P49",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "calibration_rows": 623,
+    "calibration_steps": 450,
+    "fit_steps": 550,
+    "test_rows": 1797,
+    "train_rows": 3200
+  },
+  "evidence_report_sha256": "4377750034b261066df84dafbf6f10a603a145109c5fbbde9f5a1917947bb2a1",
+  "checkpoint_content_sha256": "f0214ded873d44ed8ee2109994f87f7be1fd155f60cecb5c7501303430318802",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

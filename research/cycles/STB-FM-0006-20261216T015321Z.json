@@ -1,0 +1,23 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261216T015321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-16T01:53:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Deterministic real-transfer read-back",
+  "result": "Matched held transfer measurements on the inherited checkpoint; no new training executed.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "results.channel_argmax.correct": 15,
+    "results.channel_argmax.rows": 15
+  },
+  "evidence_report_sha256": "051fba76a5341a4d6d08338b743f37574d1728f48a842deaae2f54f80244e885",
+  "checkpoint_content_sha256": "065c4dfcf56265c2f87fdd10f7652141e5b1aea74fb38f33033dcc15b674c533",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

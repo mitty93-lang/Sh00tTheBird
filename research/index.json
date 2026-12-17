@@ -2,7 +2,7 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 39,
+  "cycle_count": 56,
   "latest": {
     "cycle_id": "STB-FM-0006-20261217T145321Z",
     "scheduled_for_utc": "2026-12-17T14:53:21Z",
@@ -12,6 +12,142 @@
     "state": "research_evidence_only"
   },
   "cycles": [
+    {
+      "cycle_id": "STB-FM-0006-20261216T015321Z",
+      "scheduled_for_utc": "2026-12-16T01:53:21Z",
+      "title": "Deterministic real-transfer read-back",
+      "path": "research/cycles/STB-FM-0006-20261216T015321Z.json",
+      "sha256": "e4aceb1e71e6930c49d157e2c560544dc046f77a19379086a3006399df396489",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T022321Z",
+      "scheduled_for_utc": "2026-12-16T02:23:21Z",
+      "title": "Optical Digits original full-prototype adaptation",
+      "path": "research/cycles/STB-FM-0006-20261216T022321Z.json",
+      "sha256": "3fb042d738853b2ed5dafb59bb3a0b5b88c5733a1e7940daaf5d04cb2fcb4684",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T025321Z",
+      "scheduled_for_utc": "2026-12-16T02:53:21Z",
+      "title": "Fashion-MNIST garment-to-text adaptation",
+      "path": "research/cycles/STB-FM-0006-20261216T025321Z.json",
+      "sha256": "752eca769519e5c62a33f04c9697354b476cc1a1fec1444054cfd33a1302f977",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T032321Z",
+      "scheduled_for_utc": "2026-12-16T03:23:21Z",
+      "title": "Two-image question answering",
+      "path": "research/cycles/STB-FM-0006-20261216T032321Z.json",
+      "sha256": "dc4a5d51e99f9db95f8001d20b04fb1725e32acb2af3031eabca9e144985003b",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T055321Z",
+      "scheduled_for_utc": "2026-12-16T05:53:21Z",
+      "title": "Garment pair relationship learning",
+      "path": "research/cycles/STB-FM-0006-20261216T055321Z.json",
+      "sha256": "3d7c708cc01ca7a930a50554a9600aab9dcaacea994ddae9a97e815bbff121d3",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T062321Z",
+      "scheduled_for_utc": "2026-12-16T06:23:21Z",
+      "title": "Typed garment and digit image relations",
+      "path": "research/cycles/STB-FM-0006-20261216T062321Z.json",
+      "sha256": "b400fcfb0c161b1ce473a3dd54ce7e569cd5f01573c8932c299f99e5b5b187e2",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T065321Z",
+      "scheduled_for_utc": "2026-12-16T06:53:21Z",
+      "title": "Typed relationship score calibration",
+      "path": "research/cycles/STB-FM-0006-20261216T065321Z.json",
+      "sha256": "860766dfb21d6aa6912418383e91b7e4c871608f825e16ac58024e388910a476",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T072321Z",
+      "scheduled_for_utc": "2026-12-16T07:23:21Z",
+      "title": "Packaged inference qualification",
+      "path": "research/cycles/STB-FM-0006-20261216T072321Z.json",
+      "sha256": "b314f38f2f41ea10facebe4318eaa7f623794e59841d0116702d67368749c306",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T075321Z",
+      "scheduled_for_utc": "2026-12-16T07:53:21Z",
+      "title": "Controlled low-light digit-pair adaptation",
+      "path": "research/cycles/STB-FM-0006-20261216T075321Z.json",
+      "sha256": "200ce36c4f9407206a0e401bf0252c4c711cb0df34834aab0c2ac4546d2bc073",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T082321Z",
+      "scheduled_for_utc": "2026-12-16T08:23:21Z",
+      "title": "Autoregressive text-copy adaptation",
+      "path": "research/cycles/STB-FM-0006-20261216T082321Z.json",
+      "sha256": "8b9e767f115c7953db4e4fd4e672714227c8d33d8c621ec376f7941f75f4f48a",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T085321Z",
+      "scheduled_for_utc": "2026-12-16T08:53:21Z",
+      "title": "Learned pointer-copy branch",
+      "path": "research/cycles/STB-FM-0006-20261216T085321Z.json",
+      "sha256": "bfe7806f908e5e7486b3f772ca411ff6c657f673bad449f1667b77743f3b08f4",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T092321Z",
+      "scheduled_for_utc": "2026-12-16T09:23:21Z",
+      "title": "Isolated Kuzushiji recognition",
+      "path": "research/cycles/STB-FM-0006-20261216T092321Z.json",
+      "sha256": "092016821f7ffe885e90ae04f53ba3d904707af2ce181fa4072da75e9db42671",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T095321Z",
+      "scheduled_for_utc": "2026-12-16T09:53:21Z",
+      "title": "Kuzushiji open-set glyph gate",
+      "path": "research/cycles/STB-FM-0006-20261216T095321Z.json",
+      "sha256": "f7c47b726d17ba2e230c614ef691b2dfc219b3f8b32187d1b817b986a7381c7a",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T102321Z",
+      "scheduled_for_utc": "2026-12-16T10:23:21Z",
+      "title": "Native 11-way Kuzushiji alternative",
+      "path": "research/cycles/STB-FM-0006-20261216T102321Z.json",
+      "sha256": "ff0799568140b5409e13095f2cc252d2c629658c0ea7e675978fc86303746c11",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T105321Z",
+      "scheduled_for_utc": "2026-12-16T10:53:21Z",
+      "title": "Cooperative controlled input shifts",
+      "path": "research/cycles/STB-FM-0006-20261216T105321Z.json",
+      "sha256": "3eb66c0e6ff334f1b8f3a6def3c970d8b5cbfe62795b0a738303c72f018e18c4",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T112321Z",
+      "scheduled_for_utc": "2026-12-16T11:23:21Z",
+      "title": "Centered-pixel glyph CNN",
+      "path": "research/cycles/STB-FM-0006-20261216T112321Z.json",
+      "sha256": "c3ab3162e21569fc3ba8e3b5125af7d65b6a8bb1ffdba90e2ba18803693c2d8c",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T115321Z",
+      "scheduled_for_utc": "2026-12-16T11:53:21Z",
+      "title": "Classwise Kuzushiji calibration",
+      "path": "research/cycles/STB-FM-0006-20261216T115321Z.json",
+      "sha256": "e51eb7273db0d15da7dfbb74459c3ca49d2f7857227dbef2a175653c00e31f59",
+      "state": "research_evidence_only"
+    },
     {
       "cycle_id": "STB-FM-0006-20261216T122321Z",
       "scheduled_for_utc": "2026-12-16T12:23:21Z",
@@ -324,5 +460,10 @@
       "sha256": "fa9e20d7f54596a266b7e0a1c32348359e69cb6bd8bf8d0c47cd4ab7e8ef6086",
       "state": "research_evidence_only"
     }
-  ]
+  ],
+  "historical_anchors": {
+    "path": "research/archival-checkpoints.json",
+    "sha256": "00a0b1b465e9c1e54bbc2a9a4c1f6e8de57d440637ebb22f7542c1d0b1dbfbab",
+    "count": 3
+  }
 }

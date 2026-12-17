@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261216T082321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-16T08:23:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Autoregressive text-copy adaptation",
+  "result": "Learned decoder achieved 28/360 held exact copies vs deterministic 360/360.",
+  "public_source_reference": "https://www.gutenberg.org/policy/license",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "copy_decoder.1_word.rows": 120,
+    "copy_decoder.2_word.rows": 120,
+    "copy_decoder.3_word.rows": 120,
+    "deterministic_copy_comparator.rows": 360,
+    "fit_steps": 1650,
+    "prior.1_word.rows": 120,
+    "prior.2_word.rows": 120,
+    "prior.3_word.rows": 120
+  },
+  "evidence_report_sha256": "52c79af7a83fe0455a29915d9a5e3ecc8de4c4852462c7ab9c56c568a675a835",
+  "checkpoint_content_sha256": "c8c37765c88daffe2aff2f27b792c3630b880be75fbbb47b45bb2d63db590f3d",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

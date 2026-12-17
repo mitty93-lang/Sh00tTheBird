@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261216T085321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-16T08:53:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Learned pointer-copy branch",
+  "result": "Learned pointer 360/360 matched the deterministic identity baseline; not free-form generation or broader parity.",
+  "public_source_reference": "https://www.gutenberg.org/policy/license",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "fit_steps": 620,
+    "heldout.deterministic_copy.rows": 360,
+    "heldout.pointer.1_word.rows": 120,
+    "heldout.pointer.2_word.rows": 120,
+    "heldout.pointer.3_word.rows": 120,
+    "heldout.prior_copy_decoder.1_word.rows": 120,
+    "heldout.prior_copy_decoder.2_word.rows": 120,
+    "heldout.prior_copy_decoder.3_word.rows": 120
+  },
+  "evidence_report_sha256": "9e86eb03bc58a4a8e4b8947ccc0692e47aff73ae778567bdc9216fee51d10370",
+  "checkpoint_content_sha256": "de21bbd1347b556d3e2ce912aca156ea34da6fdc4f26582fd04c83a9044b994e",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

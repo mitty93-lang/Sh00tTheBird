@@ -9,7 +9,7 @@ ID=re.compile(r'STB-FM-[0-9]{4}-[0-9]{8}T[0-9]{6}Z')
 HEX=re.compile(r'[0-9a-f]{64}')
 LINKS=('catalogue/manifest-v0.1.0.json','publication/index.json','project/continuation.json')
 def read(rev,path):
-    return (ROOT/path).read_bytes() if not rev else subprocess.check_output(['git','show',rev+':'+path],cwd=ROOT)
+    return (ROOT/path).read_bytes() if not rev else subprocess.check_output(['git','show',rev+':'+path],cwd=ROOT,stderr=subprocess.DEVNULL)
 def need(ok,label):
     if not ok:raise ValueError(label)
 def clean(b):
@@ -43,6 +43,15 @@ def verify(old=None):
         d=json.loads(read(None,f));need(d['research_cycle_index']=='research/index.json','bad discovery pointer')
     for f in ('README.md','llms.txt'):
         need(b'research/index.json' in read(None,f),'missing reader navigation')
+    if 'historical_anchors' in idx:
+        a=idx['historical_anchors']; need(a['path']=='research/archival-checkpoints.json','unexpected archive anchors path')
+        b=read(None,a['path']);clean(b);hist=json.loads(b)
+        need(hashlib.sha256(b).hexdigest()==a['sha256'] and a['count']==len(hist['anchors']),'historical anchors mismatch')
+        if old:
+            present=subprocess.run(['git','cat-file','-e',old+':'+a['path']],cwd=ROOT,capture_output=True).returncode==0
+            if present:
+                verified=json.loads(read(old,a['path']))['anchors']
+                need(hist['anchors'][:len(verified)]==verified,'historical anchor edited')
     if old:
         try:prev=json.loads(read(old,'research/index.json'))
         except subprocess.CalledProcessError:prev={'cycles':[]}

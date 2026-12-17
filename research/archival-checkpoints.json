@@ -1,0 +1,59 @@
+{
+  "schema": "sh00tthebird.archival-checkpoints.v1",
+  "scope": "Verified historical checkpoint anchors, not separately counted scheduled cycles.",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "anchors": [
+    {
+      "checkpoint_id": "engineering-checkpoint",
+      "title": "Original engineering catch-up checkpoint",
+      "saved_at_utc_minute": "2026-12-15T02:39Z",
+      "timestamp_role": "artifact save time; original cycle slot unverified",
+      "evidence_report_sha256": "d020d1563c4acb68661254ce890b39154ee3284c1044956cc56b4fb5b4719736",
+      "checkpoint_content_sha256": "be69aceec529fa0a5bb5a79c335a7fe86a0e4b29e833e6951810fdc3ee134a2a",
+      "aggregate_metrics": {
+        "checkpoint_steps": 200,
+        "matched_synthetic_24.untrained.text.correct": 0,
+        "matched_synthetic_24.untrained.image.correct": 0,
+        "matched_synthetic_24.trained.text.correct": 15,
+        "matched_synthetic_24.trained.image.correct": 9,
+        "procedural_rule_baseline_correct": 24,
+        "novel_text_correct": 0
+      },
+      "state": "research_evidence_only",
+      "whole_model_release": false
+    },
+    {
+      "checkpoint_id": "step6300",
+      "title": "Original research checkpoint, step 6300",
+      "saved_at_utc_minute": "2026-12-15T05:53Z",
+      "timestamp_role": "artifact save time; original cycle slot unverified",
+      "evidence_report_sha256": "706135a8224fe30e11b277aaa36f3ab9d0c16bec015eaef28f11f06a68dca4d1",
+      "checkpoint_content_sha256": "6d5af6be6f333c367eae1fbcd92d32867f6a5cbb5b1f23cea4ca1d12c6eb34e1",
+      "aggregate_metrics": {
+        "checkpoint_steps": 2700,
+        "matched_synthetic_24.untrained.text.correct": 0,
+        "matched_synthetic_24.untrained.image.correct": 0,
+        "matched_synthetic_24.trained.text.correct": 15,
+        "matched_synthetic_24.trained.image.correct": 9,
+        "procedural_rule_baseline_correct": 24,
+        "novel_text_correct": 6
+      },
+      "state": "research_evidence_only",
+      "whole_model_release": false
+    },
+    {
+      "checkpoint_id": "robustness8200",
+      "title": "Original robustness checkpoint, step 8200",
+      "saved_at_utc_minute": "2026-12-15T23:46Z",
+      "timestamp_role": "artifact save time; original cycle slot unverified",
+      "evidence_report_sha256": "032b9067a7de24934bb91726c68e12cfa41442e0a651c805f3b92c40ab3cd389",
+      "checkpoint_content_sha256": "775ac829402338db0883e624c25a343c539e952299673da6c965e4e33019d73c",
+      "aggregate_metrics": {
+        "before.legacy.text.correct": 18,
+        "before.legacy.image.correct": 22
+      },
+      "state": "research_evidence_only",
+      "whole_model_release": false
+    }
+  ]
+}
