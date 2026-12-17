@@ -8,6 +8,13 @@ RECEIPT='sh00tthebird.cycle-receipt.v1'
 ID=re.compile(r'STB-FM-[0-9]{4}-[0-9]{8}T[0-9]{6}Z')
 HEX=re.compile(r'[0-9a-f]{64}')
 LINKS=('catalogue/manifest-v0.1.0.json','publication/index.json','project/continuation.json')
+CORRECTION_RECEIPT = '82e4ee5ea9fdeb150815e5c7a53b416c315d9b5d0d02af0c3d4f3f414591c020'
+CORRECTION_PATH = 'research/corrections/STB-FM-0006-20261217T185321Z.json'
+CORRECTION_SHA = 'f4f897e9881a9fe0c62ac40866bf2dec8ae64277a01dfe79f6be1621d7b3535c'
+CORRECTION_EVIDENCE_SHA = 'ea77f96d9b17f5199122b4d7d0e94ad95c1aeb0466f7a209eb8cdf6c7b1c3dae'
+CORRECTION_EVIDENCE_PATH = 'research/analyses/stb-fm-0006-fixed-policy-20261217/RESULT.json'
+CORRECTION_INPUT = 'research/artifacts/stb-fm-0006-letter-balanced-20261217/letter-balanced-results.json'
+CORRECTION_INPUT_SHA = 'e3ec89b5d291d79bd40481b438fbf481b17f1879db286f42f28b4204c10874b4'
 def read(rev,path):
     return (ROOT/path).read_bytes() if not rev else subprocess.check_output(['git','show',rev+':'+path],cwd=ROOT,stderr=subprocess.DEVNULL)
 def need(ok,label):
@@ -15,6 +22,21 @@ def need(ok,label):
 def clean(b):
     text=b.decode()
     need(not re.search(r'(?:libfile_|/tmp/|/workspace/|api[_-]?key|bearer\s|files.oaiusercontent)',text,re.I),'private data marker')
+def normalize_exact_receipt(path, raw, data):
+    if path != 'research/cycles/STB-FM-0006-20261217T185321Z.json':
+        return data
+    need(hashlib.sha256(raw).hexdigest() == CORRECTION_RECEIPT, 'correction original differs')
+    amendment = read(None, CORRECTION_PATH)
+    need(hashlib.sha256(amendment).hexdigest() == CORRECTION_SHA, 'correction sidecar differs')
+    clean(amendment)
+    note = json.loads(amendment)
+    need(note['original_path'] == path and note['original_sha256'] == CORRECTION_RECEIPT, 'correction identity mismatch')
+    need(hashlib.sha256(read(None, CORRECTION_EVIDENCE_PATH)).hexdigest() == CORRECTION_EVIDENCE_SHA and
+         hashlib.sha256(read(None, CORRECTION_INPUT)).hexdigest() == CORRECTION_INPUT_SHA, 'correction evidence differs')
+    need(data['evidence_level'] == 'verified_public_aggregate_analysis' and
+         all(k not in data for k in ('public_model_download','checkpoint_content_sha256','evidence_report_sha256')),
+         'correction must only normalize exact legacy fields')
+    return data | note['normalized_fields']
 def verify(old=None):
     data=read(None,'research/index.json')
     clean(data); idx=json.loads(data)
@@ -28,6 +50,7 @@ def verify(old=None):
         need(name not in by and HEX.fullmatch(r['sha256']),'duplicate ID or invalid SHA')
         b=read(None,p); clean(b); d=json.loads(b)
         need(hashlib.sha256(b).hexdigest()==r['sha256'] and d['schema']==RECEIPT,'bad fingerprint or schema')
+        d=normalize_exact_receipt(p,b,d)
         ts=r['scheduled_for_utc']; date=datetime.strptime(ts,'%Y-%m-%dT%H:%M:%SZ')
         need(name==d['objective_id']+'-'+date.strftime('%Y%m%dT%H%M%SZ'),'slot/identifier mismatch')
         need(ts>previous and all(r[k]==d[k] for k in ('cycle_id','title','state','scheduled_for_utc')),'index mismatch')

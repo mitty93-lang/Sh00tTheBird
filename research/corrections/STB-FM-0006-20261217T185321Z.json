@@ -1,0 +1,14 @@
+{
+  "schema": "sh00tthebird.exact-receipt-correction.v1",
+  "reason": "The original public evidence receipt omitted the legacy fields and used an evidence-level name not in the canonical schema. Original bytes remain immutable. The measured result is the retrospective aggregate analysis, without a new model checkpoint.",
+  "original_path": "research/cycles/STB-FM-0006-20261217T185321Z.json",
+  "original_sha256": "82e4ee5ea9fdeb150815e5c7a53b416c315d9b5d0d02af0c3d4f3f414591c020",
+  "aggregate_input_sha256": "e3ec89b5d291d79bd40481b438fbf481b17f1879db286f42f28b4204c10874b4",
+  "evidence_path": "research/analyses/stb-fm-0006-fixed-policy-20261217/RESULT.json",
+  "normalized_fields": {
+    "public_model_download": null,
+    "evidence_level": "measured_result_no_available_archive",
+    "checkpoint_content_sha256": null,
+    "evidence_report_sha256": "ea77f96d9b17f5199122b4d7d0e94ad95c1aeb0466f7a209eb8cdf6c7b1c3dae"
+  }
+}
