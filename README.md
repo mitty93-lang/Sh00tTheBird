@@ -17,6 +17,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Current catalogue](catalogue/manifest-v0.1.0.json): 8 initial model references, each with primary-source provenance and a permanent ID.
 - [Full model qualification](RELEASE-PROCESS.md): architecture, lawful data, complete runnable weights, reproducible inference, held-out evaluations, matched frontier baselines, safety, rights and immutable delivery.
 - [Research cycle evidence](research/index.json): versioned positive and negative results, scope, sources and exact checkpoint fingerprints.
+- [Download the Arabic MFCC research source, tests and evidence](research/artifacts/stb-fm-0006-mfcc-20261217.zip). No dataset or weights are included.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

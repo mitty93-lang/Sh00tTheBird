@@ -1,0 +1,33 @@
+{
+  "calibration_clean": {
+    "correct": 1277,
+    "forced": 1277,
+    "samples": 1282,
+    "wrong": 4
+  },
+  "calibration_paired_gap": {
+    "correct": 1277,
+    "forced": 1277,
+    "samples": 1282,
+    "wrong": 5
+  },
+  "fit_steps": 700,
+  "fit_unique": 5236,
+  "inherited_weights_used": false,
+  "official_burst_comparison": {
+    "correct": 2054,
+    "forced": 2057,
+    "samples": 2175,
+    "wrong": 115
+  },
+  "official_clean_comparison": {
+    "correct": 2115,
+    "forced": 2117,
+    "samples": 2175,
+    "wrong": 58
+  },
+  "official_held_speakers": 22,
+  "source_archive_sha256": "3c8c83404289c49631605421830872be337d92d887e61798385aacbe9423010d",
+  "status": "experimental_audio_content_only_not_a_complete_model_release",
+  "threshold": 0.48232200741767883
+}

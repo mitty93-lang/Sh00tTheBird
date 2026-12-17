@@ -1,0 +1,270 @@
+{
+  "cal_rows": 1282,
+  "fit_steps": 370,
+  "fit_unique": 5236,
+  "fit_views": 10472,
+  "held_burst_training_view_exact_collisions": 0,
+  "metrics": {
+    "cal_clean": {
+      "n": 1282,
+      "results": {
+        "burst_adapted": {
+          "by_class": [
+            125,
+            154,
+            117,
+            116,
+            139,
+            128,
+            123,
+            115,
+            124,
+            132
+          ],
+          "correct": 1273,
+          "decisions_sha256": "87ae09de272ef309619c4f77379972b1feb83327833f2af986a93ca4d14efdc8",
+          "forced_correct": 1273,
+          "issued": 1281,
+          "threshold": 0.5327937602996826,
+          "wrong": 8
+        },
+        "matched_sequence_rbf": {
+          "by_class": [
+            125,
+            154,
+            118,
+            116,
+            140,
+            129,
+            123,
+            116,
+            124,
+            132
+          ],
+          "correct": 1277,
+          "decisions_sha256": "49f4f678b3f3c02aa637b2f82cf07b2c130fb1f51f83978199b4ca40d7e224d5",
+          "forced_correct": 1277,
+          "issued": 1282,
+          "threshold": 0.9813753626747133,
+          "wrong": 5
+        },
+        "previous_fixed": {
+          "by_class": [
+            122,
+            154,
+            114,
+            116,
+            140,
+            127,
+            120,
+            107,
+            124,
+            133
+          ],
+          "correct": 1257,
+          "decisions_sha256": "8e63befc230d167d5326bbfa56be90708ad845d3985f66046107037f8a1f67af",
+          "forced_correct": 1257,
+          "issued": 1280,
+          "threshold": 0.5144559144973755,
+          "wrong": 23
+        }
+      }
+    },
+    "cal_pairs": {
+      "n": 1282,
+      "results": {
+        "burst_adapted": {
+          "by_class": [
+            125,
+            154,
+            117,
+            116,
+            139,
+            128,
+            122,
+            115,
+            124,
+            133
+          ],
+          "correct": 1273,
+          "decisions_sha256": "bf4ffc268b0954b56274828c9777b42b3ef95286adaa5b8b3aa31ede02b4c8b5",
+          "forced_correct": 1273,
+          "issued": 1282,
+          "threshold": 0.5327937602996826,
+          "wrong": 9
+        },
+        "matched_sequence_rbf": {
+          "by_class": [
+            125,
+            154,
+            118,
+            116,
+            140,
+            128,
+            123,
+            117,
+            124,
+            132
+          ],
+          "correct": 1277,
+          "decisions_sha256": "0e4d3b0fb5ff7ec9efb6cac658e8c0354b1edfa5764938a7953325d9389790fc",
+          "forced_correct": 1277,
+          "issued": 1282,
+          "threshold": 0.9813753626747133,
+          "wrong": 5
+        },
+        "previous_fixed": {
+          "by_class": [
+            123,
+            154,
+            115,
+            116,
+            140,
+            126,
+            119,
+            107,
+            123,
+            133
+          ],
+          "correct": 1256,
+          "decisions_sha256": "f1a2ea12c69146d70f8f6d683020c4a5bce4545d523ff4b3b68ec43347a9d25a",
+          "forced_correct": 1256,
+          "issued": 1280,
+          "threshold": 0.5144559144973755,
+          "wrong": 24
+        }
+      }
+    },
+    "official_burst_new_regime": {
+      "n": 2175,
+      "results": {
+        "burst_adapted": {
+          "by_class": [
+            199,
+            214,
+            207,
+            192,
+            214,
+            217,
+            190,
+            212,
+            214,
+            212
+          ],
+          "correct": 2067,
+          "decisions_sha256": "37073b119f87fbbb0b156ebbcfa71937ddd2645dba09d6c0ef276bbdb5d5db7b",
+          "forced_correct": 2071,
+          "issued": 2164,
+          "threshold": 0.5327937602996826,
+          "wrong": 97
+        },
+        "matched_sequence_rbf": {
+          "by_class": [
+            195,
+            215,
+            209,
+            201,
+            215,
+            216,
+            198,
+            209,
+            214,
+            202
+          ],
+          "correct": 2071,
+          "decisions_sha256": "1cb8c52d8b25da22531ae222e8ee36497ce27d64f7992c601aff6ac6a36e2034",
+          "forced_correct": 2074,
+          "issued": 2167,
+          "threshold": 0.9813753626747133,
+          "wrong": 96
+        },
+        "previous_fixed": {
+          "by_class": [
+            174,
+            216,
+            206,
+            194,
+            215,
+            214,
+            180,
+            189,
+            207,
+            206
+          ],
+          "correct": 1996,
+          "decisions_sha256": "4ced59259df5ad3e507dad516aa04bba898fbd3bd125d314359872304b659589",
+          "forced_correct": 2001,
+          "issued": 2157,
+          "threshold": 0.5144559144973755,
+          "wrong": 161
+        }
+      }
+    },
+    "official_clean_retrospective": {
+      "n": 2175,
+      "results": {
+        "burst_adapted": {
+          "by_class": [
+            212,
+            216,
+            215,
+            214,
+            215,
+            220,
+            201,
+            207,
+            216,
+            213
+          ],
+          "correct": 2127,
+          "decisions_sha256": "0bbfd902882b4f85227afbe3458b278014a2d9bd55ef6173930fd81f021c53bb",
+          "forced_correct": 2129,
+          "issued": 2168,
+          "threshold": 0.5327937602996826,
+          "wrong": 41
+        },
+        "matched_sequence_rbf": {
+          "by_class": [
+            208,
+            217,
+            217,
+            219,
+            219,
+            218,
+            212,
+            207,
+            215,
+            212
+          ],
+          "correct": 2141,
+          "decisions_sha256": "62ce7b1cc7c1da3b651c45cc7623d3e191930e09758546bf150d078b22d35fd1",
+          "forced_correct": 2144,
+          "issued": 2172,
+          "threshold": 0.9813753626747133,
+          "wrong": 31
+        },
+        "previous_fixed": {
+          "by_class": [
+            196,
+            216,
+            210,
+            216,
+            216,
+            219,
+            197,
+            191,
+            213,
+            210
+          ],
+          "correct": 2081,
+          "decisions_sha256": "b41116ab8b88f220ab9942906219e04c22fec45b32e3c7d2edb8cbc74a9571da",
+          "forced_correct": 2084,
+          "issued": 2168,
+          "threshold": 0.5144559144973755,
+          "wrong": 87
+        }
+      }
+    }
+  },
+  "source": "3c8c83404289c49631605421830872be337d92d887e61798385aacbe9423010d"
+}

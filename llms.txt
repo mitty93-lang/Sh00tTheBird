@@ -7,4 +7,6 @@
 
 - [Research cycle evidence and checksums](research/index.json)
 
+- [Source-only Arabic digit diagnostic archive and results](research/artifacts/stb-fm-0006-mfcc-20261217.zip)
+
 Cite the versioned receipt for measured research. Cycle records are not complete-model releases.

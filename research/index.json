@@ -465,5 +465,19 @@
     "path": "research/archival-checkpoints.json",
     "sha256": "00a0b1b465e9c1e54bbc2a9a4c1f6e8de57d440637ebb22f7542c1d0b1dbfbab",
     "count": 3
-  }
+  },
+  "public_source_artifacts": [
+    {
+      "title": "Arabic digit missing-feature source, aggregate evidence and tests",
+      "related_cycle_id": "STB-FM-0006-20261217T145321Z",
+      "path": "research/artifacts/stb-fm-0006-mfcc-20261217.zip",
+      "sha256": "0c28bcb3ec84ff553d669c72494d0962bed996cc770ebb01a391210aeb6b7acd",
+      "size_bytes": 15389,
+      "manifest_path": "research/artifacts/stb-fm-0006-mfcc-20261217/SHA256SUMS",
+      "manifest_sha256": "8f1123c6008395a42f774069bf61158c1d3dae4b20193f0d104e1385071579bc",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    }
+  ]
 }

@@ -43,6 +43,25 @@ def verify(old=None):
         d=json.loads(read(None,f));need(d['research_cycle_index']=='research/index.json','bad discovery pointer')
     for f in ('README.md','llms.txt'):
         need(b'research/index.json' in read(None,f),'missing reader navigation')
+    for artifact in idx.get('public_source_artifacts',[]):
+        import zipfile,io
+        ap=artifact['path']; mp=artifact['manifest_path']
+        need(ap.startswith('research/artifacts/') and ap.endswith('.zip') and '..' not in ap,'invalid artifact path')
+        need(mp==ap[:-4]+'/SHA256SUMS' and artifact['related_cycle_id'] in by and not artifact['whole_model_release']
+             and not artifact['contains_source_data'] and not artifact['contains_weights'],'wrong artifact scope or path')
+        binary=read(None,ap); manifest=read(None,mp)
+        need(len(binary)==artifact['size_bytes'] and hashlib.sha256(binary).hexdigest()==artifact['sha256']
+             and hashlib.sha256(manifest).hexdigest()==artifact['manifest_sha256'],'artifact fingerprint mismatch')
+        with zipfile.ZipFile(io.BytesIO(binary)) as z:
+            record={}
+            for line in manifest.decode().splitlines():
+                digest,leaf=line.split('  ',1)
+                need(re.fullmatch(r'[A-Za-z0-9_.-]+',leaf) and not leaf.endswith(('.npz','.pt','.wav','.csv','.mat')),'unexpected artifact asset')
+                data=z.read(leaf);clean(data)
+                need(data==read(None,ap[:-4]+'/'+leaf) and hashlib.sha256(data).hexdigest()==digest,'source/archive byte mismatch')
+                record[leaf]=digest
+            need(len(z.namelist())==1+len(record) and set(z.namelist())=={'SHA256SUMS',*record}
+                 and z.read('SHA256SUMS')==manifest,'unexpected bundle membership')
     if 'historical_anchors' in idx:
         a=idx['historical_anchors']; need(a['path']=='research/archival-checkpoints.json','unexpected archive anchors path')
         b=read(None,a['path']);clean(b);hist=json.loads(b)
@@ -55,6 +74,8 @@ def verify(old=None):
     if old:
         try:prev=json.loads(read(old,'research/index.json'))
         except subprocess.CalledProcessError:prev={'cycles':[]}
+        for a in prev.get('public_source_artifacts',[]):
+            need(a in idx.get('public_source_artifacts',[]),'published source artifact record changed')
         for r in prev['cycles']:
             need(by.get(r['cycle_id'])==r,'prior row edited or removed')
             need(read(old,r['path'])==read(None,r['path']),'prior receipt changed')
