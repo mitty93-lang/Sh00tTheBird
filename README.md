@@ -23,6 +23,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Per-letter versus shared consensus](research/artifacts/stb-fm-0006-letter-class-consensus-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-class-consensus-20261217.zip)): paired retrospective research on missing letter descriptors.
 - [Mask-wise versus pooled confidence constraints](research/artifacts/stb-fm-0006-letter-maskwise-consensus-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-maskwise-consensus-20261217.zip)): paired retrospective research on four missing descriptors.
 - [Split-calibrated confidence and margin](research/artifacts/stb-fm-0006-letter-split-margin-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-split-margin-20261217.zip)): paired retrospective research on four missing uppercase descriptors.
+- [Frozen confidence-margin mask stress](research/artifacts/stb-fm-0006-letter-mask-stress-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-mask-stress-20261217.zip)): eight new descriptor-loss patterns replayed on previous held rows.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

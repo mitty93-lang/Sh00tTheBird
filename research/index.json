@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 68,
+  "cycle_count": 69,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T212321Z",
-    "scheduled_for_utc": "2026-12-17T21:23:21Z",
-    "title": "Split-calibrated confidence and margin for uppercase descriptor consensus",
+    "cycle_id": "STB-FM-0006-20261217T215321Z",
+    "scheduled_for_utc": "2026-12-17T21:53:21Z",
+    "title": "Frozen confidence-margin gate stress-tested across eight descriptor-loss masks",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T212321Z.json",
-    "sha256": "a9806717a164b8120da2fc21f97daeca0aba13457465b2072cd0c91dec82bb46"
+    "path": "research/cycles/STB-FM-0006-20261217T215321Z.json",
+    "sha256": "14bed0de647e1cd5deb0b17eefb597569ebafe2afca430c6ab83889c766672d9"
   },
   "cycles": [
     {
@@ -555,6 +555,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T212321Z.json",
       "sha256": "a9806717a164b8120da2fc21f97daeca0aba13457465b2072cd0c91dec82bb46"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T215321Z",
+      "scheduled_for_utc": "2026-12-17T21:53:21Z",
+      "title": "Frozen confidence-margin gate stress-tested across eight descriptor-loss masks",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T215321Z.json",
+      "sha256": "14bed0de647e1cd5deb0b17eefb597569ebafe2afca430c6ab83889c766672d9"
     }
   ],
   "historical_anchors": {
@@ -703,6 +711,18 @@
       "size_bytes": 6710,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-split-margin-20261217/SHA256SUMS",
       "manifest_sha256": "dd6047902bffe487d3d905435cbf996a8de6b22d8111f6d9291d671f94423042",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Frozen confidence-margin gate stress-tested across eight descriptor-loss masks",
+      "related_cycle_id": "STB-FM-0006-20261217T215321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-mask-stress-20261217.zip",
+      "sha256": "197af45be87e210f38cdcaabdcb115d173343b581359f0256afbae5b89ec9c48",
+      "size_bytes": 6659,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-mask-stress-20261217/SHA256SUMS",
+      "manifest_sha256": "703948b71475c03a57295e005943f49017c39e20a46f46aa44430d38954fdb1a",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

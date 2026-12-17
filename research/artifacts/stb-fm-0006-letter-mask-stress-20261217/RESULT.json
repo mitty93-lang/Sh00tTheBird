@@ -1,0 +1,220 @@
+{
+  "certification_rows": 687,
+  "held_rows": 3597,
+  "input_sha256": {
+    "UCI corpus": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+    "letter-balanced-head.npz": "53e2b4f4480eaebac692e0b24fdc3243acb2d099bcb9a499b7cd200f39e7fc78",
+    "letter-triplet-head.npz": "6701f1e21357518935cd5fa1dc776d3a84c8a4313e400f35f249b0a85ea074f8",
+    "letter_triplet.py": "f8eeffe38f2a2518bb5808be207d9e5c3c4d6b78dc419977b8b56d8d9c01bb4f"
+  },
+  "margin_weight_quarters": 1,
+  "matched_cutoff": 0.9748148322105408,
+  "mixed_cutoff": 0.9699279069900513,
+  "repeat_original": {
+    "prior_full_development": {
+      "correct": 267,
+      "held": 3319,
+      "wrong": 11
+    },
+    "same_cert_confidence": {
+      "correct": 168,
+      "held": 3426,
+      "wrong": 3
+    },
+    "same_cert_margin_mix": {
+      "correct": 175,
+      "held": 3419,
+      "wrong": 3
+    }
+  },
+  "search_rows": 1459,
+  "stress": [
+    {
+      "admission_overlap": {
+        "both": 277,
+        "neither": 3307,
+        "only_confidence": 1,
+        "only_mixed": 12
+      },
+      "confidence": {
+        "correct": 277,
+        "wrong": 1
+      },
+      "margin_mix": {
+        "correct": 288,
+        "wrong": 1
+      },
+      "mask": [
+        0,
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "admission_overlap": {
+        "both": 331,
+        "neither": 3256,
+        "only_confidence": 0,
+        "only_mixed": 10
+      },
+      "confidence": {
+        "correct": 330,
+        "wrong": 1
+      },
+      "margin_mix": {
+        "correct": 340,
+        "wrong": 1
+      },
+      "mask": [
+        1,
+        5,
+        9,
+        13
+      ]
+    },
+    {
+      "admission_overlap": {
+        "both": 355,
+        "neither": 3231,
+        "only_confidence": 0,
+        "only_mixed": 11
+      },
+      "confidence": {
+        "correct": 352,
+        "wrong": 3
+      },
+      "margin_mix": {
+        "correct": 363,
+        "wrong": 3
+      },
+      "mask": [
+        2,
+        6,
+        10,
+        14
+      ]
+    },
+    {
+      "admission_overlap": {
+        "both": 366,
+        "neither": 3220,
+        "only_confidence": 3,
+        "only_mixed": 8
+      },
+      "confidence": {
+        "correct": 368,
+        "wrong": 1
+      },
+      "margin_mix": {
+        "correct": 373,
+        "wrong": 1
+      },
+      "mask": [
+        3,
+        7,
+        11,
+        15
+      ]
+    },
+    {
+      "admission_overlap": {
+        "both": 552,
+        "neither": 3029,
+        "only_confidence": 2,
+        "only_mixed": 14
+      },
+      "confidence": {
+        "correct": 551,
+        "wrong": 3
+      },
+      "margin_mix": {
+        "correct": 563,
+        "wrong": 3
+      },
+      "mask": [
+        0,
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "admission_overlap": {
+        "both": 184,
+        "neither": 3407,
+        "only_confidence": 0,
+        "only_mixed": 6
+      },
+      "confidence": {
+        "correct": 184,
+        "wrong": 0
+      },
+      "margin_mix": {
+        "correct": 190,
+        "wrong": 0
+      },
+      "mask": [
+        1,
+        6,
+        11,
+        12
+      ]
+    },
+    {
+      "admission_overlap": {
+        "both": 263,
+        "neither": 3325,
+        "only_confidence": 0,
+        "only_mixed": 9
+      },
+      "confidence": {
+        "correct": 261,
+        "wrong": 2
+      },
+      "margin_mix": {
+        "correct": 270,
+        "wrong": 2
+      },
+      "mask": [
+        2,
+        7,
+        8,
+        13
+      ]
+    },
+    {
+      "admission_overlap": {
+        "both": 618,
+        "neither": 2969,
+        "only_confidence": 3,
+        "only_mixed": 7
+      },
+      "confidence": {
+        "correct": 610,
+        "wrong": 11
+      },
+      "margin_mix": {
+        "correct": 614,
+        "wrong": 11
+      },
+      "mask": [
+        3,
+        4,
+        9,
+        14
+      ]
+    }
+  ],
+  "stress_exposures": 28776,
+  "totals": {
+    "confidence": {
+      "correct": 2933,
+      "wrong": 22
+    },
+    "margin_mix": {
+      "correct": 3001,
+      "wrong": 22
+    }
+  }
+}

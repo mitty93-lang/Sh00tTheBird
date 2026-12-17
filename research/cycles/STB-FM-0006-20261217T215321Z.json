@@ -1,0 +1,30 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T215321Z",
+  "scheduled_for_utc": "2026-12-17T21:53:21Z",
+  "title": "Frozen confidence-margin gate stress-tested across eight descriptor-loss masks",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal cycle slot, not publication time",
+  "evidence_packaged_at_utc": "2026-12-17T21:53:57Z",
+  "result": "Eight fixed disjoint-from-calibration masks reused 3,597 held UCI rows. Frozen mixed gate returned 3,001 correct and 22 wrong versus 2,933 correct and 22 wrong for the matched confidence-only rule. Every mask gained correct admissions, whereas error counts stayed equal by mask. The exact prior mask reproduced 175 correct/3 wrong versus 168/3. Repeated row-mask exposures are not independent examples.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "confidence.correct": 2933,
+    "confidence.wrong": 22,
+    "margin_mix.correct": 3001,
+    "margin_mix.wrong": 22,
+    "held_rows": 3597,
+    "row_mask_exposures": 28776,
+    "stress_masks": 8,
+    "independent_paired_controls": 256
+  },
+  "evidence_report_sha256": "1be398fab6e0b75cdd69d58deaa01acd28671f08ddeb078af4eb9df87cf9c78b",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original frozen evaluation and pairing source, aggregate evidence and synthetic tests only"
+}
