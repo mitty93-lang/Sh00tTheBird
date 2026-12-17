@@ -1,0 +1,20 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T185321Z",
+  "scheduled_for_utc": "2026-12-17T18:53:21Z",
+  "title": "Fixed-policy cost thresholds for missing letter descriptors",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal cycle slot, not publication time",
+  "result": "Retrospective exact cost comparison of already-fixed policies. A correct issue earns one, abstention earns zero, and a wrong issue costs w. ExtraTrees has more correct and fewer wrong outputs than the continued head on the reserved pair; the continued head never maximizes utility there for w >= 0. On intact and edge-count conditions the continued head ties ExtraTrees at 617/17 and 1289/42 respectively.",
+  "evidence_level": "verified_public_aggregate_analysis",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "trained_new_weights": false,
+  "independent_score_checks": 6003,
+  "substituted_report_rejected": true,
+  "analysis": "research/analyses/stb-fm-0006-fixed-policy-20261217/README.md",
+  "parent_cycle": "research/cycles/STB-FM-0006-20261217T182321Z.json",
+  "parent_evidence_sha256": "e3ec89b5d291d79bd40481b438fbf481b17f1879db286f42f28b4204c10874b4"
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 62,
+  "cycle_count": 63,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T182321Z",
-    "scheduled_for_utc": "2026-12-17T18:23:21Z",
-    "title": "Mask-balanced uppercase descriptors with one unseen missing pair",
+    "cycle_id": "STB-FM-0006-20261217T185321Z",
+    "scheduled_for_utc": "2026-12-17T18:53:21Z",
+    "title": "Fixed-policy cost thresholds for missing letter descriptors",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T182321Z.json",
-    "sha256": "71037da407c256ecda9008e4314a73b81564e8ecd796a4e2202101097f32050b"
+    "path": "research/cycles/STB-FM-0006-20261217T185321Z.json",
+    "sha256": "82e4ee5ea9fdeb150815e5c7a53b416c315d9b5d0d02af0c3d4f3f414591c020"
   },
   "cycles": [
     {
@@ -507,6 +507,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T182321Z.json",
       "sha256": "71037da407c256ecda9008e4314a73b81564e8ecd796a4e2202101097f32050b"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T185321Z",
+      "scheduled_for_utc": "2026-12-17T18:53:21Z",
+      "title": "Fixed-policy cost thresholds for missing letter descriptors",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T185321Z.json",
+      "sha256": "82e4ee5ea9fdeb150815e5c7a53b416c315d9b5d0d02af0c3d4f3f414591c020"
     }
   ],
   "historical_anchors": {
