@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 58,
+  "cycle_count": 59,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T162321Z",
-    "scheduled_for_utc": "2026-12-17T16:23:21Z",
-    "title": "Spoken Arabic digits under a common feature offset",
+    "cycle_id": "STB-FM-0006-20261217T165321Z",
+    "scheduled_for_utc": "2026-12-17T16:53:21Z",
+    "title": "Offset-invariant temporal features for spoken Arabic digits",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T162321Z.json",
-    "sha256": "cce08bd3f825e9a64409ce3045b24c61a89db2cd929c79ab376c62c2bd11ac1d"
+    "path": "research/cycles/STB-FM-0006-20261217T165321Z.json",
+    "sha256": "7e5a8db800a6ee36d31ce9df357493eca36c99ed7fc5b7a763d51798a802e28e"
   },
   "cycles": [
     {
@@ -475,6 +475,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T162321Z.json",
       "sha256": "cce08bd3f825e9a64409ce3045b24c61a89db2cd929c79ab376c62c2bd11ac1d"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T165321Z",
+      "scheduled_for_utc": "2026-12-17T16:53:21Z",
+      "title": "Offset-invariant temporal features for spoken Arabic digits",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T165321Z.json",
+      "sha256": "7e5a8db800a6ee36d31ce9df357493eca36c99ed7fc5b7a763d51798a802e28e"
     }
   ],
   "historical_anchors": {
@@ -515,6 +523,18 @@
       "size_bytes": 6438,
       "manifest_path": "research/artifacts/stb-fm-0006-offset-20261217/SHA256SUMS",
       "manifest_sha256": "219893e7561acff2f362b9919ecf41beb207e7d5b20b8e5b1a07f27dab427c1f",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Offset-invariant temporal features for spoken Arabic digits",
+      "related_cycle_id": "STB-FM-0006-20261217T165321Z",
+      "path": "research/artifacts/stb-fm-0006-center-20261217.zip",
+      "sha256": "6f6a9e1535c705cb02df076b2370bb95a46341e00330d7422b9e4c9ac56a5a1d",
+      "size_bytes": 5395,
+      "manifest_path": "research/artifacts/stb-fm-0006-center-20261217/SHA256SUMS",
+      "manifest_sha256": "5eecbcfafc5e39e3dc4b30e427e3dc535428ecae95e7e926593ce5cc7affbb0d",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
