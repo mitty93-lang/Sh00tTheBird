@@ -1,0 +1,27 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T075321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-17T07:53:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Tetouan three-zone power intervals",
+  "result": "Conditioned coverage 85/91 days vs global 83/91, about 12.5% wider.",
+  "public_source_reference": "https://archive.ics.uci.edu/",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "metrics.conditional.held_weekday": 65,
+    "metrics.conditional.held_weekend": 26,
+    "metrics.global.held_weekday": 65,
+    "metrics.global.held_weekend": 26,
+    "metrics.last_week.held_weekday": 65,
+    "metrics.last_week.held_weekend": 26
+  },
+  "evidence_report_sha256": "0d43376436af0845a6061b7dc5c49c1b41ff83e346a61bc22dfc66b3e11432f4",
+  "checkpoint_content_sha256": "b58c11b4da1992d5d915913b3e462bdf925ea6a486287c0f19c8536dc33f2a1e",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

@@ -20,3 +20,7 @@ The unit of work is a **complete AI model**, not a feature, individual function,
 ## Qualification state
 
 Track reference_identified → researched → specified → training/integration → evaluating → qualified → published_verified. Maintain evidence for transitions. Record frontier benchmark status separately: not_evaluated, below_reference, comparable, or exceeded with supporting measurements. A complete candidate that does not meet the target is not a frontier-qualified release. No first model release is recorded at initialization.
+
+## Per-cycle public evidence
+
+Each actual cycle appends a safe public receipt at its immutable path under research/cycles, whether an experiment improves the result, misses a gate, or is blocked. Update research/index.json without changing earlier receipt bytes. Use the nominal slot for chronology and distinguish publication date, fit/calibration/test roles, baseline, outcome and acceptance state. Historical recovery is additive; never assume an absent event ran. Include redistributable artifacts only when the exact rights and scope are verified, not just because a hash exists. A private or unqualified artifact stays private, and its public evidence receipt does not confer model, default or frontier qualification. The complete-model release catalogue remains separate.

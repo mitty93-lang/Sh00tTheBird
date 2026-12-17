@@ -1,0 +1,20 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T082321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-17T08:23:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Semeion digit adaptation",
+  "result": "Held clean/controlled 200/176 of 314 vs RBF 293/232.",
+  "public_source_reference": "https://archive.ics.uci.edu/",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {},
+  "evidence_report_sha256": "9a491b388e0845dd4185e69c8f9ea2ae2f998086572908fc53509b120e566022",
+  "checkpoint_content_sha256": "88255348f1c793acd76f23645b64f47c6fbab068a87635dc856bc8b019c5584b",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

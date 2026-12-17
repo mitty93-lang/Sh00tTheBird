@@ -1,0 +1,17 @@
+name: Research checkpoint integrity
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  research-integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Validate exact receipts and append-only histories
+        run: python3 -B research/verify_index.py --against "$(git rev-parse HEAD^)"

@@ -1,0 +1,31 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T102321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-17T10:23:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "EMNIST transfer evidence only",
+  "result": "New gate improved retained correct digits but accepted 834/14,800 unknowns, missing 5%. No EMNIST source or derived weights distributed.",
+  "public_source_reference": "https://doi.org/10.26183/zn7s-gh79",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "forced_correct": 2960,
+    "metrics.confidence_only.held_known": 755,
+    "metrics.confidence_only.held_unknown": 785,
+    "metrics.confidence_only.known_correct": 755,
+    "metrics.open_fusion_detector.held_known": 1449,
+    "metrics.open_fusion_detector.held_unknown": 834,
+    "metrics.open_fusion_detector.known_correct": 1087,
+    "metrics.pixel_detector.held_known": 1123,
+    "metrics.pixel_detector.held_unknown": 785,
+    "metrics.pixel_detector.known_correct": 733
+  },
+  "evidence_report_sha256": "5c5c6e0c5edd5f185888fdd982d7b4f42dac2c07134244ee4c3e15c1dd02c8fc",
+  "checkpoint_content_sha256": "993a23f6c268a5b9d70cb1f41343bc4198ef4b4e4eb604d39d8123e18acaf010",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

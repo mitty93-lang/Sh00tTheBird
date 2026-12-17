@@ -27,5 +27,7 @@
   "next_action": "Reconcile authorized compute capable of whole-model training or lawful adaptation and inference; pin model artifact rights and revision; use matched held-out text and image-text tasks, publish complete resulting weights and qualify only after actual comparative measurements. Preserve the full-model objective and resume; do not count this checkpoint as a model release or launch duplicate simultaneous writers.",
   "release_count": 0,
   "catchup_checkpoint": "project/checkpoints/catchup-20261214.json",
-  "catchup_target": 215
+  "catchup_target": 215,
+  "research_cycle_index": "research/index.json",
+  "historical_preflight": true
 }

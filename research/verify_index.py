@@ -1,0 +1,58 @@
+"""Check canonical research receipts and an optional append-only base revision."""
+import argparse,hashlib,json,re,subprocess
+from datetime import datetime
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]
+SCHEMA='sh00tthebird.cycle-index.v1'
+RECEIPT='sh00tthebird.cycle-receipt.v1'
+ID=re.compile(r'STB-FM-[0-9]{4}-[0-9]{8}T[0-9]{6}Z')
+HEX=re.compile(r'[0-9a-f]{64}')
+LINKS=('catalogue/manifest-v0.1.0.json','publication/index.json','project/continuation.json')
+def read(rev,path):
+    return (ROOT/path).read_bytes() if not rev else subprocess.check_output(['git','show',rev+':'+path],cwd=ROOT)
+def need(ok,label):
+    if not ok:raise ValueError(label)
+def clean(b):
+    text=b.decode()
+    need(not re.search(r'(?:libfile_|/tmp/|/workspace/|api[_-]?key|bearer\s|files.oaiusercontent)',text,re.I),'private data marker')
+def verify(old=None):
+    data=read(None,'research/index.json')
+    clean(data); idx=json.loads(data)
+    need(idx['schema']==SCHEMA,'bad index schema')
+    cycles=idx['cycles'];by={}
+    need(len(cycles)>0 and idx['cycle_count']==len(cycles) and idx['latest']==cycles[-1],'wrong count/latest')
+    previous=''
+    for r in cycles:
+        name=r['cycle_id']; p=r['path']
+        need(ID.fullmatch(name) and p=='research/cycles/'+name+'.json','bad receipt identifier/path')
+        need(name not in by and HEX.fullmatch(r['sha256']),'duplicate ID or invalid SHA')
+        b=read(None,p); clean(b); d=json.loads(b)
+        need(hashlib.sha256(b).hexdigest()==r['sha256'] and d['schema']==RECEIPT,'bad fingerprint or schema')
+        ts=r['scheduled_for_utc']; date=datetime.strptime(ts,'%Y-%m-%dT%H:%M:%SZ')
+        need(name==d['objective_id']+'-'+date.strftime('%Y%m%dT%H%M%SZ'),'slot/identifier mismatch')
+        need(ts>previous and all(r[k]==d[k] for k in ('cycle_id','title','state','scheduled_for_utc')),'index mismatch')
+        need(d['state']=='research_evidence_only' and d['whole_model_release'] is False and d['frontier_claim'] is False and
+             d['default_changed'] is False and d['public_model_download'] is None,'unqualified research assertion')
+        need(d['evidence_level'] in ('local_verified_checkpoint','measured_result_no_available_archive'),'invalid evidence state')
+        for k in ('checkpoint_content_sha256','evidence_report_sha256'):
+            need(d[k] is None or HEX.fullmatch(d[k]),'bad source evidence checksum')
+        if d['evidence_level']=='local_verified_checkpoint':need(d['checkpoint_content_sha256'] is not None,'absent checkpoint fingerprint')
+        previous=ts;by[name]=r
+    need({p.name for p in (ROOT/'research/cycles').glob('*.json')}=={Path(r['path']).name for r in cycles},'missing/orphan receipt')
+    for f in LINKS:
+        d=json.loads(read(None,f));need(d['research_cycle_index']=='research/index.json','bad discovery pointer')
+    for f in ('README.md','llms.txt'):
+        need(b'research/index.json' in read(None,f),'missing reader navigation')
+    if old:
+        try:prev=json.loads(read(old,'research/index.json'))
+        except subprocess.CalledProcessError:prev={'cycles':[]}
+        for r in prev['cycles']:
+            need(by.get(r['cycle_id'])==r,'prior row edited or removed')
+            need(read(old,r['path'])==read(None,r['path']),'prior receipt changed')
+        for f,k in (('catalogue/manifest-v0.1.0.json','entries'),('publication/index.json','releases')):
+            before=json.loads(read(old,f))[k];after=json.loads(read(None,f))[k]
+            need(before==after[:len(before)],'existing model/release records changed')
+    print(f'{len(cycles)} pinned cycle receipts; latest {previous}')
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--against')
+    verify(p.parse_args().against)

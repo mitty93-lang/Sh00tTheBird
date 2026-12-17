@@ -1,0 +1,26 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T092321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-17T09:23:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Native MNIST digit head",
+  "result": "Clean/shift 8,534/8,443 of 9,999; RBF 9,526/9,582.",
+  "public_source_reference": "https://storage.googleapis.com/tensorflow/tf-keras-datasets/mnist.npz",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "fit_unique": 6000,
+    "metrics.frozen_calibrated.held_shift": 1377,
+    "metrics.native_adapted.held_shift": 8443,
+    "metrics.rbf.held_shift": 9582,
+    "metrics.trace_parent.held_shift": 1946
+  },
+  "evidence_report_sha256": "228c7084a156a6fe5fc5d03ed2cddb149cbb50b6ac967e6e77eedaa63d27994c",
+  "checkpoint_content_sha256": "66082cd104b4e001bb5f33b3925253e1af2e7e4cec879e90c77297c45009fa92",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

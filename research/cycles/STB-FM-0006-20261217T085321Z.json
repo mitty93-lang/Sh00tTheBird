@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T085321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-17T08:53:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Official writer-held PenDigits",
+  "result": "Adapted 3,194 of 3,498 vs RBF on trajectories 3,443; no camera claim.",
+  "public_source_reference": "https://archive.ics.uci.edu/",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "fit": 6014,
+    "held": 3498,
+    "held_dropped": 0,
+    "metrics.frozen_calibrated.correct": 1835,
+    "metrics.new_moe_adapter.correct": 3194,
+    "metrics.pixel_rbf.correct": 3367,
+    "metrics.prior_semeion.correct": 2273,
+    "metrics.trace_rbf.correct": 3443
+  },
+  "evidence_report_sha256": "a605665dc85a8d215e2b7a2c626a75f09335017f179c27f4478df747f35a088e",
+  "checkpoint_content_sha256": "535235f0eb629c177ea340d732b7cb846ac9753b94c500b7ff16505c231c313c",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

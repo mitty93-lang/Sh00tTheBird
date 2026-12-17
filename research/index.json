@@ -1,0 +1,328 @@
+{
+  "schema": "sh00tthebird.cycle-index.v1",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
+  "cycle_count": 39,
+  "latest": {
+    "cycle_id": "STB-FM-0006-20261217T145321Z",
+    "scheduled_for_utc": "2026-12-17T14:53:21Z",
+    "title": "Spoken Arabic digits under missing-feature stress",
+    "path": "research/cycles/STB-FM-0006-20261217T145321Z.json",
+    "sha256": "fa9e20d7f54596a266b7e0a1c32348359e69cb6bd8bf8d0c47cd4ab7e8ef6086",
+    "state": "research_evidence_only"
+  },
+  "cycles": [
+    {
+      "cycle_id": "STB-FM-0006-20261216T122321Z",
+      "scheduled_for_utc": "2026-12-16T12:23:21Z",
+      "title": "Kuzushiji specialist rejection",
+      "path": "research/cycles/STB-FM-0006-20261216T122321Z.json",
+      "sha256": "971aa41290abbf6c81eb05863076dc503ad3201c9f60b0a882ece39ddd1ff568",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T125321Z",
+      "scheduled_for_utc": "2026-12-16T12:53:21Z",
+      "title": "Spoken English digits: waveform classifier",
+      "path": "research/cycles/STB-FM-0006-20261216T125321Z.json",
+      "sha256": "092a1e1e0eae2c191916df10706f590b25be3edfcba92d366603345f5aea3300",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T132321Z",
+      "scheduled_for_utc": "2026-12-16T13:23:21Z",
+      "title": "Spoken English digits: time-frequency CNN",
+      "path": "research/cycles/STB-FM-0006-20261216T132321Z.json",
+      "sha256": "385e1ab68a634d7cd7e724b82ae739ae4706968ff05e1cf28d41c79236a1cfcb",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T135321Z",
+      "scheduled_for_utc": "2026-12-16T13:53:21Z",
+      "title": "Spoken English digits: prototype classifier",
+      "path": "research/cycles/STB-FM-0006-20261216T135321Z.json",
+      "sha256": "f7664f0b984f9939ce2f93fb7418f014de1b97ae1a688a10049a0f1f05b490d1",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T142321Z",
+      "scheduled_for_utc": "2026-12-16T14:23:21Z",
+      "title": "English causal prose continuation",
+      "path": "research/cycles/STB-FM-0006-20261216T142321Z.json",
+      "sha256": "62df04bcf04b7cc3d1f13c5237a3f5d8ca05cd89d1fb1c09875c93801551f320",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T145321Z",
+      "scheduled_for_utc": "2026-12-16T14:53:21Z",
+      "title": "Language scope on unseen books",
+      "path": "research/cycles/STB-FM-0006-20261216T145321Z.json",
+      "sha256": "b94a11974103674810951e05bc2a15333d6466a10c7cb37373fd2db0cff3115c",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T152321Z",
+      "scheduled_for_utc": "2026-12-16T15:23:21Z",
+      "title": "Historical river discharge forecast",
+      "path": "research/cycles/STB-FM-0006-20261216T152321Z.json",
+      "sha256": "104f9a03db5b3daa568ca8e7113ac05a51946ddb95ab2ce9b1b7f23d53e44afe",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T155321Z",
+      "scheduled_for_utc": "2026-12-16T15:53:21Z",
+      "title": "Transfer between morphology collections",
+      "path": "research/cycles/STB-FM-0006-20261216T155321Z.json",
+      "sha256": "d3daa51dacc79920b24049fee27066b426af1c5b5351c35a0adc8d1ac01dde26",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T162321Z",
+      "scheduled_for_utc": "2026-12-16T16:23:21Z",
+      "title": "Joint historical sensor reconstruction",
+      "path": "research/cycles/STB-FM-0006-20261216T162321Z.json",
+      "sha256": "d5f6d0e92d38fe456743a447ac302dc2d38da28ea1e14b4e2b4ea9f3ecde8f41",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T165321Z",
+      "scheduled_for_utc": "2026-12-16T16:53:21Z",
+      "title": "Writer-held online ink recognition",
+      "path": "research/cycles/STB-FM-0006-20261216T165321Z.json",
+      "sha256": "31f874ffa7192984ae0d2fc9cc7673d8ce74ff41563a3606529b78be1eeb4cfc",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T172321Z",
+      "scheduled_for_utc": "2026-12-16T17:23:21Z",
+      "title": "Historical radio-survey candidate ranking",
+      "path": "research/cycles/STB-FM-0006-20261216T172321Z.json",
+      "sha256": "c895c3d722902d3d26970bee19e404628aac950867fb021a7ec667b0845041b9",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T175321Z",
+      "scheduled_for_utc": "2026-12-16T17:53:21Z",
+      "title": "Causal motion phase classification",
+      "path": "research/cycles/STB-FM-0006-20261216T175321Z.json",
+      "sha256": "72e8b9730914858e6b574d24f23d0f1a5d00683937922cd75a8958054cdfffb5",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T182321Z",
+      "scheduled_for_utc": "2026-12-16T18:23:21Z",
+      "title": "Isolated handwritten Devanagari glyphs",
+      "path": "research/cycles/STB-FM-0006-20261216T182321Z.json",
+      "sha256": "8796de1d086d2731e0714b8092c01ed6fef3df83be07ecb748e61cb73002eb7d",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T185321Z",
+      "scheduled_for_utc": "2026-12-16T18:53:21Z",
+      "title": "Devanagari/Kannada script-scope diagnostic",
+      "path": "research/cycles/STB-FM-0006-20261216T185321Z.json",
+      "sha256": "e5cd71335ba11acaf779cb9009171cf8801f510dcdfa7dc106713493238aa97c",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T192321Z",
+      "scheduled_for_utc": "2026-12-16T19:23:21Z",
+      "title": "Glyph restoration with controlled degradation",
+      "path": "research/cycles/STB-FM-0006-20261216T192321Z.json",
+      "sha256": "6874fdda4d061763da291d608d0949a2f1726831e54f3fa4bb56599c703622eb",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T195321Z",
+      "scheduled_for_utc": "2026-12-16T19:53:21Z",
+      "title": "Glyph robustness to an acquisition shift",
+      "path": "research/cycles/STB-FM-0006-20261216T195321Z.json",
+      "sha256": "4e59e469a315ccb386d9fcaf9e8613a9d88c707dcdccaea0513adca603455851",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T202321Z",
+      "scheduled_for_utc": "2026-12-16T20:23:21Z",
+      "title": "Held-out glyph preprocessing recipes",
+      "path": "research/cycles/STB-FM-0006-20261216T202321Z.json",
+      "sha256": "edd793202f40694e2b4ba85ff0761edf92724630c8b95a0fc3ce5e8c7e6441da",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T205321Z",
+      "scheduled_for_utc": "2026-12-16T20:53:21Z",
+      "title": "Day-ahead demand forecast",
+      "path": "research/cycles/STB-FM-0006-20261216T205321Z.json",
+      "sha256": "8b63ba4f68a3231cfae993f7bc9ed8616f6f08128d01e74311c276167ea26f70",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T212321Z",
+      "scheduled_for_utc": "2026-12-16T21:23:21Z",
+      "title": "City-transfer demand forecasting",
+      "path": "research/cycles/STB-FM-0006-20261216T212321Z.json",
+      "sha256": "a8e0081d13887ecce81abb13151993cc7f393d40f42311a6f7c82124fed55370",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T215321Z",
+      "scheduled_for_utc": "2026-12-16T21:53:21Z",
+      "title": "Seoul demand-forecast transfer",
+      "path": "research/cycles/STB-FM-0006-20261216T215321Z.json",
+      "sha256": "a7e2aee836a7fe00e6285053fb1f5a467618485cc83946b2ef62366627aee675",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261216T222321Z",
+      "scheduled_for_utc": "2026-12-16T22:23:21Z",
+      "title": "Interstate traffic-count interval transfer",
+      "path": "research/cycles/STB-FM-0006-20261216T222321Z.json",
+      "sha256": "5865901d6a53b968359be34276dffb77febdbf66f2ba694a3ff7a84dca4a8cf5",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T062321Z",
+      "scheduled_for_utc": "2026-12-17T06:23:21Z",
+      "title": "Appliance energy interval transfer",
+      "path": "research/cycles/STB-FM-0006-20261217T062321Z.json",
+      "sha256": "71899458be26a22e8f79ad96884c547a83a9a79c7ab7f1325c357287d69d05a2",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T065321Z",
+      "scheduled_for_utc": "2026-12-17T06:53:21Z",
+      "title": "Household power interval transfer",
+      "path": "research/cycles/STB-FM-0006-20261217T065321Z.json",
+      "sha256": "b5b87e7d78fc6ecdb46a03038899b3579dbe368301f7c3b824c6415b040ee100",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T072321Z",
+      "scheduled_for_utc": "2026-12-17T07:23:21Z",
+      "title": "Industrial power L1 adaptation",
+      "path": "research/cycles/STB-FM-0006-20261217T072321Z.json",
+      "sha256": "5067ba98917a66fea07e1a91df4dfab7c76e7c834c3b619555ba8ddba6fb847a",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T075321Z",
+      "scheduled_for_utc": "2026-12-17T07:53:21Z",
+      "title": "Tetouan three-zone power intervals",
+      "path": "research/cycles/STB-FM-0006-20261217T075321Z.json",
+      "sha256": "75be373436a502f7bfc9ca983cbf5f01fb069e0274ba81fdad0f59f97a0d258b",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T082321Z",
+      "scheduled_for_utc": "2026-12-17T08:23:21Z",
+      "title": "Semeion digit adaptation",
+      "path": "research/cycles/STB-FM-0006-20261217T082321Z.json",
+      "sha256": "7573fd495d553515382bf08618762ebf8b289e2f9940e0f2832e1b767704548c",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T085321Z",
+      "scheduled_for_utc": "2026-12-17T08:53:21Z",
+      "title": "Official writer-held PenDigits",
+      "path": "research/cycles/STB-FM-0006-20261217T085321Z.json",
+      "sha256": "6fddf9c76f3c41ecc71bc5720c47d71e6ba1d2b7ededc6b60f37904de9838591",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T092321Z",
+      "scheduled_for_utc": "2026-12-17T09:23:21Z",
+      "title": "Native MNIST digit head",
+      "path": "research/cycles/STB-FM-0006-20261217T092321Z.json",
+      "sha256": "22f26507b862f54740c96f0b766e3a9adb74db5bd9b371c2fc33939a4d9f7d62",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T095321Z",
+      "scheduled_for_utc": "2026-12-17T09:53:21Z",
+      "title": "Dutch map-derived digit features",
+      "path": "research/cycles/STB-FM-0006-20261217T095321Z.json",
+      "sha256": "af1b4e76d275447e05eaaa2635073e11e2ae746c8873bd2a9e32c843b384bb4a",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T102321Z",
+      "scheduled_for_utc": "2026-12-17T10:23:21Z",
+      "title": "EMNIST transfer evidence only",
+      "path": "research/cycles/STB-FM-0006-20261217T102321Z.json",
+      "sha256": "84b14d2e316c7b14ffadbe4c42189b48059a03bd2191cd2435af220cab85cfc6",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T105321Z",
+      "scheduled_for_utc": "2026-12-17T10:53:21Z",
+      "title": "Quick, Draw! shape rejection",
+      "path": "research/cycles/STB-FM-0006-20261217T105321Z.json",
+      "sha256": "830ebdfff5eefbd3ffa27a2ee02db147bf699a1fbf3afb307b35356d9ad0fabb",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T112321Z",
+      "scheduled_for_utc": "2026-12-17T11:23:21Z",
+      "title": "Optical Digits retrospective lineage diagnostic",
+      "path": "research/cycles/STB-FM-0006-20261217T112321Z.json",
+      "sha256": "eee1b41a44844f2eb3be6a472ed4456237cb519f64c26f45d6f3263a5946c113",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T115321Z",
+      "scheduled_for_utc": "2026-12-17T11:53:21Z",
+      "title": "New isolated printed-glyph head",
+      "path": "research/cycles/STB-FM-0006-20261217T115321Z.json",
+      "sha256": "434e4f9be71f4179d39ef962571390241efeca20774b646ba25a1c7563bd772a",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T122321Z",
+      "scheduled_for_utc": "2026-12-17T12:23:21Z",
+      "title": "Printed-glyph translation robustness",
+      "path": "research/cycles/STB-FM-0006-20261217T122321Z.json",
+      "sha256": "e08491a82a32f28875ba33ca8969593a36f88799dc9c06fa0ea945bb55bfe61c",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T125321Z",
+      "scheduled_for_utc": "2026-12-17T12:53:21Z",
+      "title": "Glyph punctuation reliability",
+      "path": "research/cycles/STB-FM-0006-20261217T125321Z.json",
+      "sha256": "e38eb65e78ba2d6764416afd730a95a30688a9e096191d1a0ac679f23c14e64f",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T132321Z",
+      "scheduled_for_utc": "2026-12-17T13:23:21Z",
+      "title": "Three-view glyph correctness",
+      "path": "research/cycles/STB-FM-0006-20261217T132321Z.json",
+      "sha256": "82ce54bafce3be79d67d9b9b665d1c48dae808cdb1f5a310d1b6e67cd6cf031b",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T135321Z",
+      "scheduled_for_utc": "2026-12-17T13:53:21Z",
+      "title": "External DIDA historical digit transfer",
+      "path": "research/cycles/STB-FM-0006-20261217T135321Z.json",
+      "sha256": "f0561ece04be822906a74ca0d79d5339684330c7ce6d83904c2fe5897b3c6e10",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T142321Z",
+      "scheduled_for_utc": "2026-12-17T14:23:21Z",
+      "title": "Spoken Arabic digits from MFCC features",
+      "path": "research/cycles/STB-FM-0006-20261217T142321Z.json",
+      "sha256": "1ab713c842a9101335da3baa5a9dc1429d072c8bf1b7d6d3197ca850b6cf51ab",
+      "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T145321Z",
+      "scheduled_for_utc": "2026-12-17T14:53:21Z",
+      "title": "Spoken Arabic digits under missing-feature stress",
+      "path": "research/cycles/STB-FM-0006-20261217T145321Z.json",
+      "sha256": "fa9e20d7f54596a266b7e0a1c32348359e69cb6bd8bf8d0c47cd4ab7e8ef6086",
+      "state": "research_evidence_only"
+    }
+  ]
+}

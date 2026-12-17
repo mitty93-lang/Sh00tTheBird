@@ -1,0 +1,20 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261216T202321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-16T20:23:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Held-out glyph preprocessing recipes",
+  "result": "Controlled recipe comparisons preserved candidate/default boundaries.",
+  "public_source_reference": "https://archive.ics.uci.edu/",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {},
+  "evidence_report_sha256": null,
+  "checkpoint_content_sha256": "8410817fbc5f757fc5979234248644151f095902a0ee1389db510842526cabcd",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

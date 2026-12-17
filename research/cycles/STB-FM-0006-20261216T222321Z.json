@@ -1,0 +1,26 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261216T222321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-16T22:23:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Interstate traffic-count interval transfer",
+  "result": "6,447 observations; interval coverage 1,820/2,184 (83.33%), below 90%; strongest local point baseline remained ahead.",
+  "public_source_reference": "https://archive.ics.uci.edu/",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "metrics.fitted_scale.mae": 318.39116407171855,
+    "metrics.fixed_band.mae": 318.39116407171855,
+    "metrics.last_week.mae": 340.45059717698155,
+    "metrics.native_boosted.mae": 256.8392068343798,
+    "missing_lag_rows": 8175
+  },
+  "evidence_report_sha256": "4affe5dbc7541d0cdf9d62955ffa2c6423239121aac52ae20278def7d870c09c",
+  "checkpoint_content_sha256": "9f4dc246c623232d073349e3b484c61f1ed02f981158147eebea3b39895f176c",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

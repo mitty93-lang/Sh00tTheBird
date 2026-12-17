@@ -1,0 +1,25 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T095321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-17T09:53:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Dutch map-derived digit features",
+  "result": "Held clean/shift 391/382 of 405; RBF 399/392. No map content or writer identity used.",
+  "public_source_reference": "https://archive.ics.uci.edu/",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "metrics.frozen_logit_fusion.cal_correct": 385,
+    "metrics.frozen_logit_fusion.issued_correct": 391,
+    "metrics.image_only.cal_correct": 385,
+    "metrics.image_only.issued_correct": 391
+  },
+  "evidence_report_sha256": "1ee01c05e47b4753dd96113fcd68e7297e9a622e42a6e76fe6610e892d957d9d",
+  "checkpoint_content_sha256": "e2a4ed2939a6b844899585a7ae99419ca128245486f5345b383506ab729908ee",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

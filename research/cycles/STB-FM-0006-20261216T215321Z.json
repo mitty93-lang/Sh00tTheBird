@@ -1,0 +1,27 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261216T215321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-16T21:53:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Seoul demand-forecast transfer",
+  "result": "Learned point MAE 328.505 vs strongest local comparison 328.432; interval coverage 83.33%.",
+  "public_source_reference": "https://archive.ics.uci.edu/",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "fit": 4032,
+    "stats.fit_blend.covered": 1820,
+    "stats.fit_blend.mae": 328.5048035806526,
+    "stats.fixed_yesterday_week.mae": 367.24313186813185,
+    "stats.frozen_dc.mae": 357.92313224236153,
+    "stats.lag_median.mae": 340.74542124542126
+  },
+  "evidence_report_sha256": "1073df5af0034b9541cc3f3684414991b400750840e1188899b23a32fde78644",
+  "checkpoint_content_sha256": "8bc34f994c5a362647b3fc723c557faee1fdf7a9b30cb766927854ac969ca476",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

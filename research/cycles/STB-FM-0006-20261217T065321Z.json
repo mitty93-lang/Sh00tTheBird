@@ -1,0 +1,20 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T065321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-17T06:53:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Household power interval transfer",
+  "result": "UCI series: adaptive 203/217, fixed 207/217, native 211/217 complete held days.",
+  "public_source_reference": "https://archive.ics.uci.edu/",
+  "evidence_level": "measured_result_no_available_archive",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {},
+  "evidence_report_sha256": null,
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; no durable download was recovered"
+}

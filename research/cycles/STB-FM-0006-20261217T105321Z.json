@@ -1,0 +1,27 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T105321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-17T10:53:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Quick, Draw! shape rejection",
+  "result": "4/1,461 unknown shapes issued for learned fusion and pixel-only; fusion correctly retained 1,133/1,600 known digits vs 970.",
+  "public_source_reference": "https://github.com/googlecreativelab/quickdraw-dataset",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "metrics.confidence_gate.known_accepted": 413,
+    "metrics.confidence_gate.known_correct": 411,
+    "metrics.fusion_gate.known_accepted": 1322,
+    "metrics.fusion_gate.known_correct": 1133,
+    "metrics.pixel_gate.known_accepted": 1148,
+    "metrics.pixel_gate.known_correct": 970
+  },
+  "evidence_report_sha256": "8497e4d4b29eeaa6b2a789defc8db7f125a95490c13f7fc923c63996cfc1587b",
+  "checkpoint_content_sha256": "2d019a7768d5cb9ccd6fff7c059ef7b82b6e5ecbe530859cbff15832436b2601",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

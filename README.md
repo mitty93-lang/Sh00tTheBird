@@ -16,7 +16,8 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 
 - [Current catalogue](catalogue/manifest-v0.1.0.json): 8 initial model references, each with primary-source provenance and a permanent ID.
 - [Full model qualification](RELEASE-PROCESS.md): architecture, lawful data, complete runnable weights, reproducible inference, held-out evaluations, matched frontier baselines, safety, rights and immutable delivery.
-- [Public releases and checksums](publication/index.json): verified complete releases are indexed here.
+- [Research cycle evidence](research/index.json): versioned positive and negative results, scope, sources and exact checkpoint fingerprints.
+- [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
 
@@ -26,7 +27,7 @@ The catalogue grows by named model and version across text, vision, audio, multi
 
 ## Repository status
 
-Initial catalogue established; no complete model has yet qualified or been published. Development checkpoints, smaller research builds and infrastructure work do not count as full-model releases.
+Research cycles are recorded in the [append-only index](research/index.json), including work that missed its target. A cycle receipt is not an installable model or a frontier claim. Complete model releases, when qualified, are recorded separately in the release index.
 
 ## Attribution
 

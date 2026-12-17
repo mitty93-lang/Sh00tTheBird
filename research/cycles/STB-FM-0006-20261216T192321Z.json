@@ -1,0 +1,33 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261216T192321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-16T19:23:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Glyph restoration with controlled degradation",
+  "result": "Learned restoration underperformed; fixed contrast correction helped in the controlled qualification only.",
+  "public_source_reference": "https://archive.ics.uci.edu/",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "outcomes.held_clean.percentile": 1575,
+    "outcomes.held_clean.raw": 1575,
+    "outcomes.held_clean.restorer": 35,
+    "outcomes.held_dim.percentile": 1209,
+    "outcomes.held_dim.raw": 914,
+    "outcomes.held_dim.restorer": 35,
+    "outcomes.held_severe_untrained.percentile": 213,
+    "outcomes.held_severe_untrained.raw": 163,
+    "outcomes.held_severe_untrained.restorer": 35,
+    "roles.fit.n": 4600,
+    "roles.held.n": 1610,
+    "steps": 420
+  },
+  "evidence_report_sha256": "f783d6dc281ed156ffdab611712acf614350c0fece7ee8477efaa69d214c3362",
+  "checkpoint_content_sha256": "a2ada282e8c6b989fba2fd0fcbf16fdf52d95676d87b653529906bb11324d769",
+  "public_model_download": null,
+  "available_publicly": "this versioned evidence receipt; internal files not distributed"
+}

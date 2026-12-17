@@ -5,4 +5,6 @@
 - [Full-model release standard](RELEASE-PROCESS.md)
 - [Verified release index](publication/index.json)
 
-Initial reference queue only; no qualified model release recorded.
+- [Research cycle evidence and checksums](research/index.json)
+
+Cite the versioned receipt for measured research. Cycle records are not complete-model releases.

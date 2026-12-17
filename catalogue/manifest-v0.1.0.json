@@ -117,5 +117,6 @@
       "implementation": null,
       "release": null
     }
-  ]
+  ],
+  "research_cycle_index": "research/index.json"
 }
