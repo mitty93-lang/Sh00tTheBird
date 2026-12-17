@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 61,
+  "cycle_count": 62,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T175321Z",
-    "scheduled_for_utc": "2026-12-17T17:53:21Z",
-    "title": "Uppercase letter descriptors with held-out edge-count loss",
+    "cycle_id": "STB-FM-0006-20261217T182321Z",
+    "scheduled_for_utc": "2026-12-17T18:23:21Z",
+    "title": "Mask-balanced uppercase descriptors with one unseen missing pair",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T175321Z.json",
-    "sha256": "c3c90b046fcde7c816f7e5e0649e86e3b517b68bd40991a867218c6b2f24925f"
+    "path": "research/cycles/STB-FM-0006-20261217T182321Z.json",
+    "sha256": "71037da407c256ecda9008e4314a73b81564e8ecd796a4e2202101097f32050b"
   },
   "cycles": [
     {
@@ -499,6 +499,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T175321Z.json",
       "sha256": "c3c90b046fcde7c816f7e5e0649e86e3b517b68bd40991a867218c6b2f24925f"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T182321Z",
+      "scheduled_for_utc": "2026-12-17T18:23:21Z",
+      "title": "Mask-balanced uppercase descriptors with one unseen missing pair",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T182321Z.json",
+      "sha256": "71037da407c256ecda9008e4314a73b81564e8ecd796a4e2202101097f32050b"
     }
   ],
   "historical_anchors": {
@@ -575,6 +583,18 @@
       "size_bytes": 5615,
       "manifest_path": "research/artifacts/stb-fm-0006-letters-20261217/SHA256SUMS",
       "manifest_sha256": "a812b03cdd97de0021930641b4d7ac89a597b3423c2770d3697fcd0a823bfd19",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Mask-balanced uppercase descriptors with one unseen missing pair",
+      "related_cycle_id": "STB-FM-0006-20261217T182321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-balanced-20261217.zip",
+      "sha256": "32c116c27de5a87fb3c4ccb2e83e454a514c60d1f67dd0c6edf61a5256c8f3ad",
+      "size_bytes": 5966,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-balanced-20261217/SHA256SUMS",
+      "manifest_sha256": "aab1ac2dbbeb389c6105ee9f495245d34ed55a7c3b736002799a9ba784d25d87",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

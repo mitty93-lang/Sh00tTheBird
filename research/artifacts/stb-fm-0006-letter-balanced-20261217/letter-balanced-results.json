@@ -1,0 +1,87 @@
+{
+  "calibration_rows": 2146,
+  "fit_rows": 12925,
+  "fit_updates": 480,
+  "fit_views": 51700,
+  "fresh_pair": [
+    5,
+    13
+  ],
+  "genuine_held_source": true,
+  "held_cohort_previously_measured": true,
+  "held_rows": 3597,
+  "removed_exact_vectors": 1332,
+  "results": {
+    "held_clean_retrospective": {
+      "continued": {
+        "correct": 2592,
+        "forced_correct": 3285,
+        "issued": 2618,
+        "threshold": 0.8838070631027222,
+        "wrong": 26
+      },
+      "frozen_prior": {
+        "correct": 2878,
+        "forced_correct": 3278,
+        "issued": 2934,
+        "threshold": 0.7849916219711304,
+        "wrong": 56
+      },
+      "matched_extra_trees": {
+        "correct": 3209,
+        "forced_correct": 3447,
+        "issued": 3252,
+        "threshold": 0.35,
+        "wrong": 43
+      }
+    },
+    "held_edge_count_loss_retrospective": {
+      "continued": {
+        "correct": 1780,
+        "forced_correct": 2947,
+        "issued": 1824,
+        "threshold": 0.8838070631027222,
+        "wrong": 44
+      },
+      "frozen_prior": {
+        "correct": 412,
+        "forced_correct": 528,
+        "issued": 2084,
+        "threshold": 0.7849916219711304,
+        "wrong": 1672
+      },
+      "matched_extra_trees": {
+        "correct": 3069,
+        "forced_correct": 3343,
+        "issued": 3155,
+        "threshold": 0.35,
+        "wrong": 86
+      }
+    },
+    "held_unseen_pair": {
+      "continued": {
+        "correct": 1737,
+        "forced_correct": 2861,
+        "issued": 1786,
+        "threshold": 0.8838070631027222,
+        "wrong": 49
+      },
+      "frozen_prior": {
+        "correct": 510,
+        "forced_correct": 807,
+        "issued": 1552,
+        "threshold": 0.7849916219711304,
+        "wrong": 1042
+      },
+      "matched_extra_trees": {
+        "correct": 2438,
+        "forced_correct": 3242,
+        "issued": 2467,
+        "threshold": 0.35,
+        "wrong": 29
+      }
+    }
+  },
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "unseen_font_identity_not_asserted": true
+}
