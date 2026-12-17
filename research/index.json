@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 67,
+  "cycle_count": 68,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T205321Z",
-    "scheduled_for_utc": "2026-12-17T20:53:21Z",
-    "title": "Mask-wise development constraints for uppercase descriptor consensus",
+    "cycle_id": "STB-FM-0006-20261217T212321Z",
+    "scheduled_for_utc": "2026-12-17T21:23:21Z",
+    "title": "Split-calibrated confidence and margin for uppercase descriptor consensus",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T205321Z.json",
-    "sha256": "d59088c7913b551eabe9a389b083237ac4c70c4383eec46b9d0d77b31260742a"
+    "path": "research/cycles/STB-FM-0006-20261217T212321Z.json",
+    "sha256": "a9806717a164b8120da2fc21f97daeca0aba13457465b2072cd0c91dec82bb46"
   },
   "cycles": [
     {
@@ -547,6 +547,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T205321Z.json",
       "sha256": "d59088c7913b551eabe9a389b083237ac4c70c4383eec46b9d0d77b31260742a"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T212321Z",
+      "scheduled_for_utc": "2026-12-17T21:23:21Z",
+      "title": "Split-calibrated confidence and margin for uppercase descriptor consensus",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T212321Z.json",
+      "sha256": "a9806717a164b8120da2fc21f97daeca0aba13457465b2072cd0c91dec82bb46"
     }
   ],
   "historical_anchors": {
@@ -683,6 +691,18 @@
       "size_bytes": 4897,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-maskwise-consensus-20261217/SHA256SUMS",
       "manifest_sha256": "dd1867634a62d5832d1314c48e634fea00d278fc79cad33439cba9face639c9a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Split-calibrated confidence and margin for uppercase descriptor consensus",
+      "related_cycle_id": "STB-FM-0006-20261217T212321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-split-margin-20261217.zip",
+      "sha256": "b785975529d7bd84e096f5482a94a57e56a52b7f12b69c4ad0b8643d3e06d4dd",
+      "size_bytes": 6710,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-split-margin-20261217/SHA256SUMS",
+      "manifest_sha256": "dd6047902bffe487d3d905435cbf996a8de6b22d8111f6d9291d671f94423042",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

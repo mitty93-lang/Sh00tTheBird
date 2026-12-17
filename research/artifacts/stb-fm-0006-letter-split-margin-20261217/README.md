@@ -1,0 +1,8 @@
+# Uppercase descriptor loss: split-calibrated confidence plus margin
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+The two frozen heads must agree before the rule considers an answer. We combined their smaller top probability with their smaller first-to-second probability gap. On 1,459 development rows (three masks), a prespecified grid of five mixes chose 75% top probability and 25% gap. On a disjoint set of 687 development rows from the same three masks, an exact shared cutoff was fitted to reach at least 98% empirical precision and 25 admissions separately for each mask. The confidence-only baseline used identical certification rows and constraints.
+
+On the same 3,597 previously evaluated held rows with descriptors 11–14 removed, the mixed rule issued 175 correct and 3 incorrect replies (98.31% precision, 4.95% coverage), versus the matched confidence-only rule’s 168 correct and 3 incorrect (98.25%, 4.75%). The preceding full-development confidence-only rule reproduced 267 correct and 11 incorrect (96.04%, 7.73%). The extra seven correct responses at the same error count are a measured improvement over the matched rule on this previously viewed feature-loss slice. This is not a fresh population or independent coverage guarantee. Defaults and both weights are unchanged.
+
+Original data: David Slate, [UCI Letter Recognition](https://archive.ics.uci.edu/dataset/59/letter), CC BY 4.0. The archive distributes source, aggregate results, and synthetic tests only. Run `python -m unittest -v`; for exact replay use NumPy, PyTorch and scikit-learn and run `python margin_replay.py PARENT_DIRECTORY UCI_ZIP` with inputs pinned in RESULT.json.
