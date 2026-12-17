@@ -1,0 +1,9 @@
+# STB-FM-0006 coefficient-drop qualification
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+This original follow-up fits a separate offline adapter from the previously verified temporal model, with 205 optimizer steps and no primary-source held labels in training or calibration. It masks one of nine approved columns during training. Calibration compares clean and single-column perturbations, targeting at least 98 percent issued precision and at least 100 issued cases in each internal view. The test masks one of coefficient columns 2/5 and one of 9/12 at the same time; these four indices are excluded from the training masks. The mask is defined by sample checksum before any result. The exact old model and RBF trained on identical augmented examples are comparisons. The official clean and speaker split were observed earlier; the new controlled configuration is not a newly acquired speaker or hardware test.
+
+Publisher: Mouldi Bedda and Nacereddine Hammami, Spoken Arabic Digit, UCI, https://doi.org/10.24432/C52C9Q CC BY 4.0. Original source https://archive.ics.uci.edu/static/public/195/spoken+arabic+digit.zip. It documents completely separate official held speakers. This limited diagnostic consumes 13 MFCC coefficients per feature frame and predicts one of ten digit contents or holds. It does not identify a person, synthesize speech, transcribe natural words, or change defaults. No DIDA or EMNIST was used. No source assets are included. The preceding exact STB packages and rights remain unchanged.
+
+This source snapshot has no weights or publisher data. End-to-end replay requires the prior exact local checkpoint, which is not included and not newly relicensed. The current archive separately supplies a fully standalone synthetic test of the exact authored perturbation function. No new software license is asserted by this evidence publication; attribution and any applicable pre-existing terms are preserved.

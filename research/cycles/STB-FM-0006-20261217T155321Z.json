@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T155321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-17T15:53:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Spoken Arabic digits under two held-out coefficient drops",
+  "result": "Updated 2113 correct and 54 wrong among issued stressed cases, frozen prior 2103/64, matched RBF 2108/60. New controlled two-column mask on the existing official held speakers, not a new cohort. No default promotion.",
+  "public_source_reference": "https://doi.org/10.24432/C52C9Q",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_n": 2175,
+    "updated_correct": 2113,
+    "updated_wrong": 54,
+    "updated_forced_correct": 2115,
+    "frozen_correct": 2103,
+    "frozen_wrong": 64,
+    "rbf_correct": 2108,
+    "rbf_wrong": 60
+  },
+  "evidence_report_sha256": "683b80f9797858e7af41acdb905ff38cdb95ccac16d5a28689f0db3ecec74d68",
+  "checkpoint_content_sha256": "a91989fd03cee532a66dc2fa399663be9c367165f630ab374114642765c37fe7",
+  "public_model_download": null,
+  "available_publicly": "this evidence receipt plus attributable source, aggregate results and synthetic tests; internal weights and data not distributed"
+}
