@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 72,
+  "cycle_count": 73,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T232321Z",
-    "scheduled_for_utc": "2026-12-17T23:23:21Z",
-    "title": "Prefix-causal reopening after a nested letter descriptor loss",
+    "cycle_id": "STB-FM-0006-20261217T235321Z",
+    "scheduled_for_utc": "2026-12-17T23:53:21Z",
+    "title": "Matched-terminal path-order sensitivity for causal reopening",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T232321Z.json",
-    "sha256": "feabba430058dbee0b06ff77777316052507930e6ad80955d0fa66d642e39651"
+    "path": "research/cycles/STB-FM-0006-20261217T235321Z.json",
+    "sha256": "b43bae6682f57c09767c41a6024b900e9abf8ed83be2cbbcf98eb89aa96b685a"
   },
   "cycles": [
     {
@@ -587,6 +587,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T232321Z.json",
       "sha256": "feabba430058dbee0b06ff77777316052507930e6ad80955d0fa66d642e39651"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T235321Z",
+      "scheduled_for_utc": "2026-12-17T23:53:21Z",
+      "title": "Matched-terminal path-order sensitivity for causal reopening",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T235321Z.json",
+      "sha256": "b43bae6682f57c09767c41a6024b900e9abf8ed83be2cbbcf98eb89aa96b685a"
     }
   ],
   "historical_anchors": {
@@ -783,6 +791,18 @@
       "size_bytes": 7887,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-prefix-reopen-20261217/SHA256SUMS",
       "manifest_sha256": "9a819b20a342f99151ca37733d49d255470d5a81d338e31607a606e41ebf4a8a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Matched-terminal path-order sensitivity for causal reopening",
+      "related_cycle_id": "STB-FM-0006-20261217T235321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-path-order-20261217.zip",
+      "sha256": "d4600eb994dcc6344eb3bd5f8d54080fdd03d537cccc218d7df13c2ac3ac0001",
+      "size_bytes": 8580,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-path-order-20261217/SHA256SUMS",
+      "manifest_sha256": "d2c9a847757952f2d7017fd35aca2af5d2ff86ce5a3cf000d6d09df4e57b1d76",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
