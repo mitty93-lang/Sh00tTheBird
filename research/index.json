@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 70,
+  "cycle_count": 71,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T222321Z",
-    "scheduled_for_utc": "2026-12-17T22:23:21Z",
-    "title": "Frozen letter consensus under one-level quantization stress",
+    "cycle_id": "STB-FM-0006-20261217T225321Z",
+    "scheduled_for_utc": "2026-12-17T22:53:21Z",
+    "title": "Frozen nested descriptor-loss ladder for uppercase consensus",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T222321Z.json",
-    "sha256": "a3f16a67d4dba16a2efae22cd2151f32ec2b798ffdfab321fab17892fd7c41a9"
+    "path": "research/cycles/STB-FM-0006-20261217T225321Z.json",
+    "sha256": "e28fe94fee38149fe5188516d737b8a3c058ac03acc94b5d900f2e20c46bc3b4"
   },
   "cycles": [
     {
@@ -571,6 +571,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T222321Z.json",
       "sha256": "a3f16a67d4dba16a2efae22cd2151f32ec2b798ffdfab321fab17892fd7c41a9"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T225321Z",
+      "scheduled_for_utc": "2026-12-17T22:53:21Z",
+      "title": "Frozen nested descriptor-loss ladder for uppercase consensus",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T225321Z.json",
+      "sha256": "e28fe94fee38149fe5188516d737b8a3c058ac03acc94b5d900f2e20c46bc3b4"
     }
   ],
   "historical_anchors": {
@@ -743,6 +751,18 @@
       "size_bytes": 7221,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-quantization-stress-20261217/SHA256SUMS",
       "manifest_sha256": "a6394165850b8bd7134381eafb43cafda013ebd66fcb020033a69d9d17d56760",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Frozen nested descriptor-loss ladder for uppercase consensus",
+      "related_cycle_id": "STB-FM-0006-20261217T225321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-loss-ladder-20261217.zip",
+      "sha256": "3af87ed17ab62328da4609f4de6b60a1d1104c7da2126e6a886f06891e87c67d",
+      "size_bytes": 7242,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-loss-ladder-20261217/SHA256SUMS",
+      "manifest_sha256": "47df425c26e187b46b136227535c57c5c372fb89baa50793a3dad86e08c46d5d",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
