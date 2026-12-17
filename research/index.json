@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 59,
+  "cycle_count": 60,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T165321Z",
-    "scheduled_for_utc": "2026-12-17T16:53:21Z",
-    "title": "Offset-invariant temporal features for spoken Arabic digits",
+    "cycle_id": "STB-FM-0006-20261217T172321Z",
+    "scheduled_for_utc": "2026-12-17T17:23:21Z",
+    "title": "Feature-gain invariant trajectories for spoken Arabic digits",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T165321Z.json",
-    "sha256": "7e5a8db800a6ee36d31ce9df357493eca36c99ed7fc5b7a763d51798a802e28e"
+    "path": "research/cycles/STB-FM-0006-20261217T172321Z.json",
+    "sha256": "c70f47902a515f6bfa145af397da339f6ba394b87f8f0bb46a7a60d0ba1d7cf3"
   },
   "cycles": [
     {
@@ -483,6 +483,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T165321Z.json",
       "sha256": "7e5a8db800a6ee36d31ce9df357493eca36c99ed7fc5b7a763d51798a802e28e"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T172321Z",
+      "scheduled_for_utc": "2026-12-17T17:23:21Z",
+      "title": "Feature-gain invariant trajectories for spoken Arabic digits",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T172321Z.json",
+      "sha256": "c70f47902a515f6bfa145af397da339f6ba394b87f8f0bb46a7a60d0ba1d7cf3"
     }
   ],
   "historical_anchors": {
@@ -535,6 +543,18 @@
       "size_bytes": 5395,
       "manifest_path": "research/artifacts/stb-fm-0006-center-20261217/SHA256SUMS",
       "manifest_sha256": "5eecbcfafc5e39e3dc4b30e427e3dc535428ecae95e7e926593ce5cc7affbb0d",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Feature-gain invariant trajectories for spoken Arabic digits",
+      "related_cycle_id": "STB-FM-0006-20261217T172321Z",
+      "path": "research/artifacts/stb-fm-0006-scale-20261217.zip",
+      "sha256": "616009411f9dadfcaf9df3050de59d2f3acf8a8119eaf44b1f973d0e790edef9",
+      "size_bytes": 5791,
+      "manifest_path": "research/artifacts/stb-fm-0006-scale-20261217/SHA256SUMS",
+      "manifest_sha256": "e08d01abf3ed020987db374bdd0104275930e150e59f272a65f52ba686d1d37d",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
