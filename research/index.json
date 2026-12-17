@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 71,
+  "cycle_count": 72,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T225321Z",
-    "scheduled_for_utc": "2026-12-17T22:53:21Z",
-    "title": "Frozen nested descriptor-loss ladder for uppercase consensus",
+    "cycle_id": "STB-FM-0006-20261217T232321Z",
+    "scheduled_for_utc": "2026-12-17T23:23:21Z",
+    "title": "Prefix-causal reopening after a nested letter descriptor loss",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T225321Z.json",
-    "sha256": "e28fe94fee38149fe5188516d737b8a3c058ac03acc94b5d900f2e20c46bc3b4"
+    "path": "research/cycles/STB-FM-0006-20261217T232321Z.json",
+    "sha256": "feabba430058dbee0b06ff77777316052507930e6ad80955d0fa66d642e39651"
   },
   "cycles": [
     {
@@ -579,6 +579,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T225321Z.json",
       "sha256": "e28fe94fee38149fe5188516d737b8a3c058ac03acc94b5d900f2e20c46bc3b4"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T232321Z",
+      "scheduled_for_utc": "2026-12-17T23:23:21Z",
+      "title": "Prefix-causal reopening after a nested letter descriptor loss",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T232321Z.json",
+      "sha256": "feabba430058dbee0b06ff77777316052507930e6ad80955d0fa66d642e39651"
     }
   ],
   "historical_anchors": {
@@ -763,6 +771,18 @@
       "size_bytes": 7242,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-loss-ladder-20261217/SHA256SUMS",
       "manifest_sha256": "47df425c26e187b46b136227535c57c5c372fb89baa50793a3dad86e08c46d5d",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Prefix-causal reopening after a nested letter descriptor loss",
+      "related_cycle_id": "STB-FM-0006-20261217T232321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-prefix-reopen-20261217.zip",
+      "sha256": "8a65a5bb4800ce6231e5bdfa36c146209312bc6cc880be6e02ff290b5821ee5c",
+      "size_bytes": 7887,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-prefix-reopen-20261217/SHA256SUMS",
+      "manifest_sha256": "9a819b20a342f99151ca37733d49d255470d5a81d338e31607a606e41ebf4a8a",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
