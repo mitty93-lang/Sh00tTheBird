@@ -19,6 +19,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Research cycle evidence](research/index.json): versioned positive and negative results, scope, sources and exact checkpoint fingerprints.
 - [Download the Arabic MFCC research source, tests and evidence](research/artifacts/stb-fm-0006-mfcc-20261217.zip). No dataset or weights are included.
 - [Fixed-policy cost analysis for missing letter descriptors](research/analyses/stb-fm-0006-fixed-policy-20261217/README.md): retrospective aggregate evidence, no new model release.
+- [Calibrated agreement for four missing uppercase letter descriptors](research/artifacts/stb-fm-0006-letter-consensus-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-consensus-20261217.zip)): measured research, with no dataset or weights included.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

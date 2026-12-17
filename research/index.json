@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 64,
+  "cycle_count": 65,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T192321Z",
-    "scheduled_for_utc": "2026-12-17T19:23:21Z",
-    "title": "Uppercase descriptors under an unseen three-feature edge loss",
+    "cycle_id": "STB-FM-0006-20261217T195321Z",
+    "scheduled_for_utc": "2026-12-17T19:53:21Z",
+    "title": "Calibrated agreement for four missing uppercase descriptors",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T192321Z.json",
-    "sha256": "b3594d1dbd21ac67a1424399d72ccdd4ea2f3e5275486777346a0335fbdd1d33"
+    "path": "research/cycles/STB-FM-0006-20261217T195321Z.json",
+    "sha256": "76023d9d605dc51628106334158bd6f7b26b1155c4bb558a763fa922f72047dd"
   },
   "cycles": [
     {
@@ -523,6 +523,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T192321Z.json",
       "sha256": "b3594d1dbd21ac67a1424399d72ccdd4ea2f3e5275486777346a0335fbdd1d33"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T195321Z",
+      "scheduled_for_utc": "2026-12-17T19:53:21Z",
+      "title": "Calibrated agreement for four missing uppercase descriptors",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T195321Z.json",
+      "sha256": "76023d9d605dc51628106334158bd6f7b26b1155c4bb558a763fa922f72047dd"
     }
   ],
   "historical_anchors": {
@@ -623,6 +631,18 @@
       "size_bytes": 5929,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-triplet-20261217/SHA256SUMS",
       "manifest_sha256": "e4cc28e568a047615f55c3e0f11df528f5d4cb9e9e93e09c115ce51cab343ad1",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Calibrated agreement for four missing uppercase descriptors",
+      "related_cycle_id": "STB-FM-0006-20261217T195321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-consensus-20261217.zip",
+      "sha256": "8deb6f9d73b2f5cb392cd2a624f2618a18eb973a153266d0c9b8e6fd10eb5d80",
+      "size_bytes": 3631,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-consensus-20261217/SHA256SUMS",
+      "manifest_sha256": "6907e9e224b92737469f6d80dcd3a2e55eb66f24a2026b21ff211166a12988a2",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

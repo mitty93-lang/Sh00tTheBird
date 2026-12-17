@@ -1,0 +1,55 @@
+{
+  "cal_masks": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9,
+      10,
+      15
+    ]
+  ],
+  "cal_rows": 2146,
+  "hold_rows": 3597,
+  "measurements": {
+    "consensus": {
+      "correct": 420,
+      "held": 3154,
+      "wrong": 23
+    },
+    "prior": {
+      "correct": 688,
+      "held": 2815,
+      "wrong": 94
+    },
+    "triplet": {
+      "correct": 944,
+      "held": 2515,
+      "wrong": 138
+    },
+    "uncalibrated_agreement": {
+      "correct": 1523,
+      "held": 1490,
+      "wrong": 584
+    }
+  },
+  "prior_weights_sha256": "53e2b4f4480eaebac692e0b24fdc3243acb2d099bcb9a499b7cd200f39e7fc78",
+  "reserved_mask": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "threshold": 0.9149149060249329,
+  "triplet_weights_sha256": "6701f1e21357518935cd5fa1dc776d3a84c8a4313e400f35f249b0a85ea074f8"
+}
