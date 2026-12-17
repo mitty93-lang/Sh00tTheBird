@@ -1,0 +1,33 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T205321Z",
+  "scheduled_for_utc": "2026-12-17T20:53:21Z",
+  "title": "Mask-wise development constraints for uppercase descriptor consensus",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal cycle slot; execution completed after late delivery",
+  "measurement_result_written_at_utc": "2026-12-17T20:57:33Z",
+  "evidence_packaged_at_utc": "2026-12-17T20:58:04Z",
+  "result": "Paired retrospective replay used the same 3,597 held rows and same four-feature mask. A common cutoff constrained separately on three development masks yielded 267 correct and 11 wrong (96.04% at 7.73% coverage), versus 420 correct and 23 wrong (94.81% at 12.32%) for the reproduced pooled rule. Both missed 98% held precision; no promotion, checkpoint, or default change.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "maskwise.correct": 267,
+    "maskwise.held": 3319,
+    "maskwise.wrong": 11,
+    "pooled.correct": 420,
+    "pooled.held": 3154,
+    "pooled.wrong": 23,
+    "held_rows": 3597,
+    "development_rows": 2146,
+    "calibrated_masks": 3,
+    "independent_selection_controls": 8192
+  },
+  "evidence_report_sha256": "b2a4dde0c2d6040efb6ec0a0d390e81dafc4e83d99e534d4bf4a75ed1a0a3519",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original threshold selection and replay source, aggregate findings and synthetic tests; no model checkpoint, weights or source data"
+}

@@ -1,0 +1,78 @@
+{
+  "calibration_masks": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9,
+      10,
+      15
+    ]
+  ],
+  "development_rows": 2146,
+  "eval_rows": 3597,
+  "input_sha256": {
+    "UCI corpus": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+    "letter-balanced-head.npz": "53e2b4f4480eaebac692e0b24fdc3243acb2d099bcb9a499b7cd200f39e7fc78",
+    "letter-triplet-head.npz": "6701f1e21357518935cd5fa1dc776d3a84c8a4313e400f35f249b0a85ea074f8",
+    "letter_triplet.py": "f8eeffe38f2a2518bb5808be207d9e5c3c4d6b78dc419977b8b56d8d9c01bb4f"
+  },
+  "maskwise_cutoff": 0.9550057053565979,
+  "maskwise_development_by_mask": [
+    {
+      "correct": 905,
+      "wrong": 9
+    },
+    {
+      "correct": 252,
+      "wrong": 2
+    },
+    {
+      "correct": 314,
+      "wrong": 6
+    }
+  ],
+  "measurements": {
+    "maskwise": {
+      "correct": 267,
+      "held": 3319,
+      "wrong": 11
+    },
+    "pooled": {
+      "correct": 420,
+      "held": 3154,
+      "wrong": 23
+    }
+  },
+  "pooled_cutoff": 0.9149149060249329,
+  "pooled_development_by_mask": [
+    {
+      "correct": 1078,
+      "wrong": 16
+    },
+    {
+      "correct": 387,
+      "wrong": 7
+    },
+    {
+      "correct": 415,
+      "wrong": 15
+    }
+  ],
+  "reserved_mask": [
+    11,
+    12,
+    13,
+    14
+  ]
+}

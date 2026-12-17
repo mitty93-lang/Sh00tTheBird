@@ -21,6 +21,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Fixed-policy cost analysis for missing letter descriptors](research/analyses/stb-fm-0006-fixed-policy-20261217/README.md): retrospective aggregate evidence, no new model release.
 - [Calibrated agreement for four missing uppercase letter descriptors](research/artifacts/stb-fm-0006-letter-consensus-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-consensus-20261217.zip)): measured research, with no dataset or weights included.
 - [Per-letter versus shared consensus](research/artifacts/stb-fm-0006-letter-class-consensus-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-class-consensus-20261217.zip)): paired retrospective research on missing letter descriptors.
+- [Mask-wise versus pooled confidence constraints](research/artifacts/stb-fm-0006-letter-maskwise-consensus-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-maskwise-consensus-20261217.zip)): paired retrospective research on four missing descriptors.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

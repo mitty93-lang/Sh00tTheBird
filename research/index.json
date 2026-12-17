@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 66,
+  "cycle_count": 67,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T202321Z",
-    "scheduled_for_utc": "2026-12-17T20:23:21Z",
-    "title": "Per-letter consensus on masked uppercase descriptors",
+    "cycle_id": "STB-FM-0006-20261217T205321Z",
+    "scheduled_for_utc": "2026-12-17T20:53:21Z",
+    "title": "Mask-wise development constraints for uppercase descriptor consensus",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T202321Z.json",
-    "sha256": "a1d8e44e4e25541b33cd7b963ce1de80af3bf34c990a825514cc559bd17200ac"
+    "path": "research/cycles/STB-FM-0006-20261217T205321Z.json",
+    "sha256": "d59088c7913b551eabe9a389b083237ac4c70c4383eec46b9d0d77b31260742a"
   },
   "cycles": [
     {
@@ -539,6 +539,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T202321Z.json",
       "sha256": "a1d8e44e4e25541b33cd7b963ce1de80af3bf34c990a825514cc559bd17200ac"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T205321Z",
+      "scheduled_for_utc": "2026-12-17T20:53:21Z",
+      "title": "Mask-wise development constraints for uppercase descriptor consensus",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T205321Z.json",
+      "sha256": "d59088c7913b551eabe9a389b083237ac4c70c4383eec46b9d0d77b31260742a"
     }
   ],
   "historical_anchors": {
@@ -663,6 +671,18 @@
       "size_bytes": 5287,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-class-consensus-20261217/SHA256SUMS",
       "manifest_sha256": "42b348c61d32ae777ae107791606454c70bbda92ed1abeb3ca8f6f39a8c6ce7e",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Mask-wise development constraints for uppercase descriptor consensus",
+      "related_cycle_id": "STB-FM-0006-20261217T205321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-maskwise-consensus-20261217.zip",
+      "sha256": "acade8ef286937e069ad948b5ce1bf6aafef604c1df155ca80e8b262b273c29a",
+      "size_bytes": 4897,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-maskwise-consensus-20261217/SHA256SUMS",
+      "manifest_sha256": "dd1867634a62d5832d1314c48e634fea00d278fc79cad33439cba9face639c9a",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

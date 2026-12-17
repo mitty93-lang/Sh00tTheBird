@@ -1,0 +1,8 @@
+# Uppercase descriptors: consensus calibrated separately against each development mask
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+A pooled cutoff can satisfy a 98% precision target while one feature-loss scenario falls short. This offline experiment searches for one confidence cutoff that reaches 98% empirical precision on **each** of three predeclared development masks, with at least 25 admitted examples per mask. Both unchanged heads still have to agree; tied confidence scores are treated together. The comparison reproduces the original 98%-precision pooled rule, which required 100 pooled admissions. No held outcomes choose the cutoff.
+
+The weakest development mask increased from 415 correct and 15 wrong (96.51%) to 314 correct and 6 wrong (98.13%). On the same 3,597 retrospectively held rows and four-descriptor mask as the prior runs, the separately constrained cutoff produced 267 correct and 11 wrong (96.04% precision; 7.73% coverage), versus the reproduced pooled comparator's 420 correct and 23 wrong (94.81% precision; 12.32% coverage). It reduced errors and returned fewer answers, but still missed 98% held precision. No policy or model was promoted.
+
+Data source: David Slate, [UCI Letter Recognition](https://archive.ics.uci.edu/dataset/59/letter) (CC BY 4.0). This package contains research source, aggregate results and synthetic tests only. No source rows or model weights are distributed. Run `python -m unittest -v` and use `python mask_replay.py PARENT_DIRECTORY UCI_ZIP` with pinned dependencies listed in RESULT.json. Replay needs NumPy, PyTorch and scikit-learn.
