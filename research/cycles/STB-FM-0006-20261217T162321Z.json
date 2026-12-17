@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261217T162321Z",
+  "objective_id": "STB-FM-0006",
+  "scheduled_for_utc": "2026-12-17T16:23:21Z",
+  "date_role": "nominal cycle slot, not publication time",
+  "title": "Spoken Arabic digits under a common feature offset",
+  "result": "225 paired-consistency updates. Updated 2034 correct and 99 wrong among issued stressed cases, frozen prior 2066/91, matched RBF 2066/99. Complementary coefficient offset on the existing official held speakers, not a new cohort. No default promotion.",
+  "public_source_reference": "https://doi.org/10.24432/C52C9Q",
+  "evidence_level": "local_verified_checkpoint",
+  "state": "research_evidence_only",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_n": 2175,
+    "updated_correct": 2034,
+    "updated_wrong": 99,
+    "updated_forced_correct": 2049,
+    "frozen_correct": 2066,
+    "frozen_wrong": 91,
+    "rbf_correct": 2066,
+    "rbf_wrong": 99
+  },
+  "evidence_report_sha256": "28719fd2c38b63b84489a73cb87ec839e93e93846a0c7fed3885e2fc772f24ce",
+  "checkpoint_content_sha256": "140c753f52943b13f93a71958b439c28fe1b2488665f6199a09c5361828727dc",
+  "public_model_download": null,
+  "available_publicly": "research receipt, original new source, aggregate results and independent synthetic tests; no private weights or corpus data"
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 57,
+  "cycle_count": 58,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T155321Z",
-    "scheduled_for_utc": "2026-12-17T15:53:21Z",
-    "title": "Spoken Arabic digits under two held-out coefficient drops",
-    "path": "research/cycles/STB-FM-0006-20261217T155321Z.json",
-    "sha256": "e7c74306792807bccbecd0bbbff6b7efd89f422bf27aac890f24a0ea56743b4f",
-    "state": "research_evidence_only"
+    "cycle_id": "STB-FM-0006-20261217T162321Z",
+    "scheduled_for_utc": "2026-12-17T16:23:21Z",
+    "title": "Spoken Arabic digits under a common feature offset",
+    "state": "research_evidence_only",
+    "path": "research/cycles/STB-FM-0006-20261217T162321Z.json",
+    "sha256": "cce08bd3f825e9a64409ce3045b24c61a89db2cd929c79ab376c62c2bd11ac1d"
   },
   "cycles": [
     {
@@ -467,6 +467,14 @@
       "path": "research/cycles/STB-FM-0006-20261217T155321Z.json",
       "sha256": "e7c74306792807bccbecd0bbbff6b7efd89f422bf27aac890f24a0ea56743b4f",
       "state": "research_evidence_only"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T162321Z",
+      "scheduled_for_utc": "2026-12-17T16:23:21Z",
+      "title": "Spoken Arabic digits under a common feature offset",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T162321Z.json",
+      "sha256": "cce08bd3f825e9a64409ce3045b24c61a89db2cd929c79ab376c62c2bd11ac1d"
     }
   ],
   "historical_anchors": {
@@ -495,6 +503,18 @@
       "size_bytes": 6404,
       "manifest_path": "research/artifacts/stb-fm-0006-coefficients-20261217/SHA256SUMS",
       "manifest_sha256": "5cb52decd9ff0d655b8006a27ada47f0c91a6e5ed6b6a64d6a884409dc1d8d2a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Common feature offset source and aggregate evidence",
+      "related_cycle_id": "STB-FM-0006-20261217T162321Z",
+      "path": "research/artifacts/stb-fm-0006-offset-20261217.zip",
+      "sha256": "cf1055bfb28a82a7cd05d0caa53d4eec82c2e76ad9406403cb95d87d13801eb4",
+      "size_bytes": 6438,
+      "manifest_path": "research/artifacts/stb-fm-0006-offset-20261217/SHA256SUMS",
+      "manifest_sha256": "219893e7561acff2f362b9919ecf41beb207e7d5b20b8e5b1a07f27dab427c1f",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

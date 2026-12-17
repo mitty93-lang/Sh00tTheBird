@@ -1,0 +1,9 @@
+# STB-FM-0006 utterance-wide feature offset
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+This opt-in isolated spoken-digit diagnostic uses an original paired consistency loss beside ordinary digit cross-entropy. An earlier exact known-digit model is the immutable starting point. Training fits only official fit examples, exposing clean and an even-indexed coefficient offset. Inner calibration contains clean and larger even-indexed offset examples; the announced selective operating gate is 98 percent precision and 100 issues in each calibration view. Before either held comparison, the calibrated threshold and all model parameters are fixed. The held stress places a larger constant offset across time on the complementary odd-indexed coefficient subset. Earlier clean and held speakers were already measured: the altered regime is new controlled evidence, not independent people or hardware. RBF uses the exact same original and altered fit matrices; both tree/default and inherited original branches remain unchanged.
+
+Publisher: Mouldi Bedda and Nacereddine Hammami, Spoken Arabic Digit, UCI, DOI https://doi.org/10.24432/C52C9Q , CC BY 4.0. Publisher archive https://archive.ics.uci.edu/static/public/195/spoken+arabic+digit.zip. The declared official test contains different speakers from officially supplied training; no identity outputs or person attributes are computed. This diagnostic consumes 13 precomputed MFCCs per frame, not waveforms or real devices. DIDA and EMNIST not used; no third-party corpus inputs are bundled.
+
+This source-history archive excludes all weights, restricted/private assets and public source features. The authored adapter source requires the exact earlier internal model files for full experiment replay; the included synthetic function test is standalone. The original source/data provenance is credited without a new software license declaration.
