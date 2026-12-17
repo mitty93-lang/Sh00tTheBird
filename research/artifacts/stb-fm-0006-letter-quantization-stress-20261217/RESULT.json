@@ -1,0 +1,292 @@
+{
+  "frozen_cutoff": 0.9699279069900513,
+  "held_rows": 3597,
+  "input_sha256": {
+    "UCI corpus": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+    "letter-balanced-head.npz": "53e2b4f4480eaebac692e0b24fdc3243acb2d099bcb9a499b7cd200f39e7fc78",
+    "letter-triplet-head.npz": "6701f1e21357518935cd5fa1dc776d3a84c8a4313e400f35f249b0a85ea074f8",
+    "letter_triplet.py": "f8eeffe38f2a2518bb5808be207d9e5c3c4d6b78dc419977b8b56d8d9c01bb4f"
+  },
+  "per_mask": [
+    {
+      "counts": {
+        "negative": {
+          "correct": 315,
+          "held": 3279,
+          "wrong": 3
+        },
+        "nominal": {
+          "correct": 288,
+          "held": 3308,
+          "wrong": 1
+        },
+        "positive": {
+          "correct": 155,
+          "held": 3442,
+          "wrong": 0
+        },
+        "stability_guard": {
+          "correct": 102,
+          "held": 3495,
+          "wrong": 0
+        }
+      },
+      "mask": [
+        0,
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "counts": {
+        "negative": {
+          "correct": 234,
+          "held": 3356,
+          "wrong": 7
+        },
+        "nominal": {
+          "correct": 340,
+          "held": 3256,
+          "wrong": 1
+        },
+        "positive": {
+          "correct": 147,
+          "held": 3445,
+          "wrong": 5
+        },
+        "stability_guard": {
+          "correct": 29,
+          "held": 3568,
+          "wrong": 0
+        }
+      },
+      "mask": [
+        1,
+        5,
+        9,
+        13
+      ]
+    },
+    {
+      "counts": {
+        "negative": {
+          "correct": 193,
+          "held": 3399,
+          "wrong": 5
+        },
+        "nominal": {
+          "correct": 363,
+          "held": 3231,
+          "wrong": 3
+        },
+        "positive": {
+          "correct": 280,
+          "held": 3302,
+          "wrong": 15
+        },
+        "stability_guard": {
+          "correct": 55,
+          "held": 3542,
+          "wrong": 0
+        }
+      },
+      "mask": [
+        2,
+        6,
+        10,
+        14
+      ]
+    },
+    {
+      "counts": {
+        "negative": {
+          "correct": 269,
+          "held": 3326,
+          "wrong": 2
+        },
+        "nominal": {
+          "correct": 373,
+          "held": 3223,
+          "wrong": 1
+        },
+        "positive": {
+          "correct": 273,
+          "held": 3321,
+          "wrong": 3
+        },
+        "stability_guard": {
+          "correct": 113,
+          "held": 3483,
+          "wrong": 1
+        }
+      },
+      "mask": [
+        3,
+        7,
+        11,
+        15
+      ]
+    },
+    {
+      "counts": {
+        "negative": {
+          "correct": 300,
+          "held": 3288,
+          "wrong": 9
+        },
+        "nominal": {
+          "correct": 563,
+          "held": 3031,
+          "wrong": 3
+        },
+        "positive": {
+          "correct": 325,
+          "held": 3258,
+          "wrong": 14
+        },
+        "stability_guard": {
+          "correct": 93,
+          "held": 3504,
+          "wrong": 0
+        }
+      },
+      "mask": [
+        0,
+        5,
+        10,
+        15
+      ]
+    },
+    {
+      "counts": {
+        "negative": {
+          "correct": 107,
+          "held": 3487,
+          "wrong": 3
+        },
+        "nominal": {
+          "correct": 190,
+          "held": 3407,
+          "wrong": 0
+        },
+        "positive": {
+          "correct": 216,
+          "held": 3368,
+          "wrong": 13
+        },
+        "stability_guard": {
+          "correct": 34,
+          "held": 3563,
+          "wrong": 0
+        }
+      },
+      "mask": [
+        1,
+        6,
+        11,
+        12
+      ]
+    },
+    {
+      "counts": {
+        "negative": {
+          "correct": 186,
+          "held": 3402,
+          "wrong": 9
+        },
+        "nominal": {
+          "correct": 270,
+          "held": 3325,
+          "wrong": 2
+        },
+        "positive": {
+          "correct": 132,
+          "held": 3461,
+          "wrong": 4
+        },
+        "stability_guard": {
+          "correct": 53,
+          "held": 3544,
+          "wrong": 0
+        }
+      },
+      "mask": [
+        2,
+        7,
+        8,
+        13
+      ]
+    },
+    {
+      "counts": {
+        "negative": {
+          "correct": 474,
+          "held": 3112,
+          "wrong": 11
+        },
+        "nominal": {
+          "correct": 614,
+          "held": 2972,
+          "wrong": 11
+        },
+        "positive": {
+          "correct": 372,
+          "held": 3193,
+          "wrong": 32
+        },
+        "stability_guard": {
+          "correct": 115,
+          "held": 3480,
+          "wrong": 2
+        }
+      },
+      "mask": [
+        3,
+        4,
+        9,
+        14
+      ]
+    }
+  ],
+  "repeat_original": {
+    "prior_full_development": {
+      "correct": 267,
+      "held": 3319,
+      "wrong": 11
+    },
+    "same_cert_confidence": {
+      "correct": 168,
+      "held": 3426,
+      "wrong": 3
+    },
+    "same_cert_margin_mix": {
+      "correct": 175,
+      "held": 3419,
+      "wrong": 3
+    }
+  },
+  "row_mask_exposures": 28776,
+  "totals": {
+    "negative": {
+      "correct": 2078,
+      "held": 26649,
+      "wrong": 49
+    },
+    "nominal": {
+      "correct": 3001,
+      "held": 25753,
+      "wrong": 22
+    },
+    "positive": {
+      "correct": 1900,
+      "held": 26790,
+      "wrong": 86
+    },
+    "stability_guard": {
+      "correct": 594,
+      "held": 28179,
+      "wrong": 3
+    }
+  }
+}

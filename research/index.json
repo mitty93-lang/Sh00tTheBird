@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 69,
+  "cycle_count": 70,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T215321Z",
-    "scheduled_for_utc": "2026-12-17T21:53:21Z",
-    "title": "Frozen confidence-margin gate stress-tested across eight descriptor-loss masks",
+    "cycle_id": "STB-FM-0006-20261217T222321Z",
+    "scheduled_for_utc": "2026-12-17T22:23:21Z",
+    "title": "Frozen letter consensus under one-level quantization stress",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T215321Z.json",
-    "sha256": "14bed0de647e1cd5deb0b17eefb597569ebafe2afca430c6ab83889c766672d9"
+    "path": "research/cycles/STB-FM-0006-20261217T222321Z.json",
+    "sha256": "a3f16a67d4dba16a2efae22cd2151f32ec2b798ffdfab321fab17892fd7c41a9"
   },
   "cycles": [
     {
@@ -563,6 +563,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T215321Z.json",
       "sha256": "14bed0de647e1cd5deb0b17eefb597569ebafe2afca430c6ab83889c766672d9"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T222321Z",
+      "scheduled_for_utc": "2026-12-17T22:23:21Z",
+      "title": "Frozen letter consensus under one-level quantization stress",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T222321Z.json",
+      "sha256": "a3f16a67d4dba16a2efae22cd2151f32ec2b798ffdfab321fab17892fd7c41a9"
     }
   ],
   "historical_anchors": {
@@ -723,6 +731,18 @@
       "size_bytes": 6659,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-mask-stress-20261217/SHA256SUMS",
       "manifest_sha256": "703948b71475c03a57295e005943f49017c39e20a46f46aa44430d38954fdb1a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Frozen letter consensus under one-level quantization stress",
+      "related_cycle_id": "STB-FM-0006-20261217T222321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-quantization-stress-20261217.zip",
+      "sha256": "23e787c4a65acce3d21e801e9432dc49043edb4b745e06f43d4c68c1a1fb839e",
+      "size_bytes": 7221,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-quantization-stress-20261217/SHA256SUMS",
+      "manifest_sha256": "a6394165850b8bd7134381eafb43cafda013ebd66fcb020033a69d9d17d56760",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
