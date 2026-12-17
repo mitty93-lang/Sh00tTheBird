@@ -1,0 +1,88 @@
+{
+  "calibration_rows": 2146,
+  "fit_rows": 12925,
+  "fit_updates": 360,
+  "fit_views": 38775,
+  "fresh_triplet": [
+    12,
+    13,
+    14
+  ],
+  "genuine_held_source": true,
+  "held_cohort_previously_measured": true,
+  "held_rows": 3597,
+  "removed_exact_vectors": 1332,
+  "results": {
+    "held_clean_retrospective": {
+      "continued": {
+        "correct": 2838,
+        "forced_correct": 3340,
+        "issued": 2871,
+        "threshold": 0.8469393253326416,
+        "wrong": 33
+      },
+      "frozen_prior": {
+        "correct": 2592,
+        "forced_correct": 3285,
+        "issued": 2618,
+        "threshold": 0.8838070631027222,
+        "wrong": 26
+      },
+      "matched_extra_trees": {
+        "correct": 3215,
+        "forced_correct": 3436,
+        "issued": 3256,
+        "threshold": 0.359375,
+        "wrong": 41
+      }
+    },
+    "held_edge_count_loss_retrospective": {
+      "continued": {
+        "correct": 1823,
+        "forced_correct": 2826,
+        "issued": 1926,
+        "threshold": 0.8469393253326416,
+        "wrong": 103
+      },
+      "frozen_prior": {
+        "correct": 1780,
+        "forced_correct": 2947,
+        "issued": 1824,
+        "threshold": 0.8838070631027222,
+        "wrong": 44
+      },
+      "matched_extra_trees": {
+        "correct": 1910,
+        "forced_correct": 2849,
+        "issued": 1955,
+        "threshold": 0.359375,
+        "wrong": 45
+      }
+    },
+    "held_unseen_edge_triplet": {
+      "continued": {
+        "correct": 1430,
+        "forced_correct": 2501,
+        "issued": 1602,
+        "threshold": 0.8469393253326416,
+        "wrong": 172
+      },
+      "frozen_prior": {
+        "correct": 1068,
+        "forced_correct": 2476,
+        "issued": 1156,
+        "threshold": 0.8838070631027222,
+        "wrong": 88
+      },
+      "matched_extra_trees": {
+        "correct": 1493,
+        "forced_correct": 2623,
+        "issued": 1530,
+        "threshold": 0.359375,
+        "wrong": 37
+      }
+    }
+  },
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "unseen_font_identity_not_asserted": true
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 63,
+  "cycle_count": 64,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T185321Z",
-    "scheduled_for_utc": "2026-12-17T18:53:21Z",
-    "title": "Fixed-policy cost thresholds for missing letter descriptors",
+    "cycle_id": "STB-FM-0006-20261217T192321Z",
+    "scheduled_for_utc": "2026-12-17T19:23:21Z",
+    "title": "Uppercase descriptors under an unseen three-feature edge loss",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T185321Z.json",
-    "sha256": "82e4ee5ea9fdeb150815e5c7a53b416c315d9b5d0d02af0c3d4f3f414591c020"
+    "path": "research/cycles/STB-FM-0006-20261217T192321Z.json",
+    "sha256": "b3594d1dbd21ac67a1424399d72ccdd4ea2f3e5275486777346a0335fbdd1d33"
   },
   "cycles": [
     {
@@ -515,6 +515,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T185321Z.json",
       "sha256": "82e4ee5ea9fdeb150815e5c7a53b416c315d9b5d0d02af0c3d4f3f414591c020"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261217T192321Z",
+      "scheduled_for_utc": "2026-12-17T19:23:21Z",
+      "title": "Uppercase descriptors under an unseen three-feature edge loss",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261217T192321Z.json",
+      "sha256": "b3594d1dbd21ac67a1424399d72ccdd4ea2f3e5275486777346a0335fbdd1d33"
     }
   ],
   "historical_anchors": {
@@ -603,6 +611,18 @@
       "size_bytes": 5966,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-balanced-20261217/SHA256SUMS",
       "manifest_sha256": "aab1ac2dbbeb389c6105ee9f495245d34ed55a7c3b736002799a9ba784d25d87",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Uppercase descriptors under an unseen three-feature edge loss",
+      "related_cycle_id": "STB-FM-0006-20261217T192321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-triplet-20261217.zip",
+      "sha256": "2590465902e162cdb8748acdb5c829ffa1db60450b408cea0d06975713e7e882",
+      "size_bytes": 5929,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-triplet-20261217/SHA256SUMS",
+      "manifest_sha256": "e4cc28e568a047615f55c3e0f11df528f5d4cb9e9e93e09c115ce51cab343ad1",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
