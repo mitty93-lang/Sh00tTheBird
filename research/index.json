@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 116,
+  "cycle_count": 117,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T212321Z",
-    "scheduled_for_utc": "2026-12-18T21:23:21Z",
-    "title": "Within-class tied covariance on frozen letters",
+    "cycle_id": "STB-FM-0006-20261218T215321Z",
+    "scheduled_for_utc": "2026-12-18T21:53:21Z",
+    "title": "Equal density and tree score pooling on frozen letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T212321Z.json",
-    "sha256": "1a1ba2be15d08abd67f9cb0b8b6c99db83f871cb31a8e9610d6550b26ff890c5"
+    "path": "research/cycles/STB-FM-0006-20261218T215321Z.json",
+    "sha256": "31ca82c251198f4c177738dd1bc62376ea359bf055f3b03c32ac7487cf716f71"
   },
   "cycles": [
     {
@@ -939,6 +939,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T212321Z.json",
       "sha256": "1a1ba2be15d08abd67f9cb0b8b6c99db83f871cb31a8e9610d6550b26ff890c5"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T215321Z",
+      "scheduled_for_utc": "2026-12-18T21:53:21Z",
+      "title": "Equal density and tree score pooling on frozen letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T215321Z.json",
+      "sha256": "31ca82c251198f4c177738dd1bc62376ea359bf055f3b03c32ac7487cf716f71"
     }
   ],
   "historical_anchors": {
@@ -1663,6 +1671,18 @@
       "size_bytes": 38119,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-tied-covariance-20261218/SHA256SUMS",
       "manifest_sha256": "0db9785c126d7df803a40a6079a448bd3e49a80baebb1c2a62ee0208a0f83af2",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Equal density and tree score pooling on frozen letters",
+      "related_cycle_id": "STB-FM-0006-20261218T215321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-density-tree-pool-20261218.zip",
+      "sha256": "149de7a6605d2d1b2427d3cfafc44e0d171bc5bd8fede50d7dde4c8c13421f81",
+      "size_bytes": 39366,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-density-tree-pool-20261218/SHA256SUMS",
+      "manifest_sha256": "5532ea08a6798306ef82b022582433d0c270312ee7e5ca977e88aa443e45b93a",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
