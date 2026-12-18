@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 106,
+  "cycle_count": 107,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T162321Z",
-    "scheduled_for_utc": "2026-12-18T16:23:21Z",
-    "title": "Distance-weighted neighbor comparator on frozen letters",
+    "cycle_id": "STB-FM-0006-20261218T165321Z",
+    "scheduled_for_utc": "2026-12-18T16:53:21Z",
+    "title": "Shrinkage linear discriminant versus frozen letter weighted margin",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T162321Z.json",
-    "sha256": "b8a975d30bcc2c8a00338124101e92a7793c8dfb777cd046ce43f518a6dbef1b"
+    "path": "research/cycles/STB-FM-0006-20261218T165321Z.json",
+    "sha256": "8cb9cfe815429342916fb6c75bc205f543d4921e34f0996becae4253cc07ae94"
   },
   "cycles": [
     {
@@ -859,6 +859,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T162321Z.json",
       "sha256": "b8a975d30bcc2c8a00338124101e92a7793c8dfb777cd046ce43f518a6dbef1b"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T165321Z",
+      "scheduled_for_utc": "2026-12-18T16:53:21Z",
+      "title": "Shrinkage linear discriminant versus frozen letter weighted margin",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T165321Z.json",
+      "sha256": "8cb9cfe815429342916fb6c75bc205f543d4921e34f0996becae4253cc07ae94"
     }
   ],
   "historical_anchors": {
@@ -1463,6 +1471,18 @@
       "size_bytes": 36773,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-distance-neighbors-20261218/SHA256SUMS",
       "manifest_sha256": "f37e686d49929046500541612635c5273a5d40f2bbe87dc438e517ffc3268644",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Shrinkage linear discriminant versus frozen letter weighted margin",
+      "related_cycle_id": "STB-FM-0006-20261218T165321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-shrinkage-discriminant-20261218.zip",
+      "sha256": "870e2d8bfe21c9c31d7c0c4573c3c5e154b3e0803f01379db4ed2c20cf51bd5a",
+      "size_bytes": 29775,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-shrinkage-discriminant-20261218/SHA256SUMS",
+      "manifest_sha256": "939a7f4a99cbdde8b438f50f110850fe4918871688c78bee57f35725b27efc1c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
