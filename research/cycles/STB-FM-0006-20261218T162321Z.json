@@ -1,0 +1,32 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T162321Z",
+  "scheduled_for_utc": "2026-12-18T16:23:21Z",
+  "title": "Distance-weighted neighbor comparator on frozen letters",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T16:28:13.614075+00:00",
+  "result": "Late measured fixed seven-neighbor Euclidean model and independent development cutoff. Dense jitter2 700 correct/11 wrong vs weighted margin 720/6, complete clean 3075/37 vs 3132/20. No default promotion or training examples packaged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dev_rows": 2146,
+    "fit_rows": 12925,
+    "neighbors": 7,
+    "dense_jitter2_knn_correct": 700,
+    "dense_jitter2_knn_wrong": 11,
+    "dense_jitter2_weighted_correct": 720,
+    "dense_jitter2_weighted_wrong": 6,
+    "clean_knn_wrong": 37,
+    "clean_weighted_wrong": 20
+  },
+  "evidence_report_sha256": "30e4e333381ff83153397b85562a407847f4da8474be2d1187812c7d168b9ce7",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

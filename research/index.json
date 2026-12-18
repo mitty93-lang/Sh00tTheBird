@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 105,
+  "cycle_count": 106,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T155321Z",
-    "scheduled_for_utc": "2026-12-18T15:53:21Z",
-    "title": "Capped histogram boosting on separately calibrated held letters",
+    "cycle_id": "STB-FM-0006-20261218T162321Z",
+    "scheduled_for_utc": "2026-12-18T16:23:21Z",
+    "title": "Distance-weighted neighbor comparator on frozen letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T155321Z.json",
-    "sha256": "404c48d8456bc5c06b3f5c46ae7299bf046ee06d2a893346e91ef35b9d11c242"
+    "path": "research/cycles/STB-FM-0006-20261218T162321Z.json",
+    "sha256": "b8a975d30bcc2c8a00338124101e92a7793c8dfb777cd046ce43f518a6dbef1b"
   },
   "cycles": [
     {
@@ -851,6 +851,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T155321Z.json",
       "sha256": "404c48d8456bc5c06b3f5c46ae7299bf046ee06d2a893346e91ef35b9d11c242"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T162321Z",
+      "scheduled_for_utc": "2026-12-18T16:23:21Z",
+      "title": "Distance-weighted neighbor comparator on frozen letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T162321Z.json",
+      "sha256": "b8a975d30bcc2c8a00338124101e92a7793c8dfb777cd046ce43f518a6dbef1b"
     }
   ],
   "historical_anchors": {
@@ -1443,6 +1451,18 @@
       "size_bytes": 35493,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-histogram-boosted-20261218/SHA256SUMS",
       "manifest_sha256": "fccdd6017d1e472648201d17c69e435a70a43b141026aee6d555a50aaf7f316c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Distance-weighted neighbor comparator on frozen letters",
+      "related_cycle_id": "STB-FM-0006-20261218T162321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-distance-neighbors-20261218.zip",
+      "sha256": "6770692112bdd05eccd3c25b3c3b6be3a3bb8bda4b74b28a2696ed95fc317c9f",
+      "size_bytes": 36773,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-distance-neighbors-20261218/SHA256SUMS",
+      "manifest_sha256": "f37e686d49929046500541612635c5273a5d40f2bbe87dc438e517ffc3268644",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

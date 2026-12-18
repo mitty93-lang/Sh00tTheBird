@@ -60,6 +60,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Matched-budget bootstrap forest on held letter pairs](research/artifacts/stb-fm-0006-letter-bootstrap-forest-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-bootstrap-forest-20261218.zip)): measured research evidence.
 - [Full-row forest versus matched bootstrap letters](research/artifacts/stb-fm-0006-letter-full-row-forest-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-full-row-forest-20261218.zip)): measured research evidence.
 - [Capped histogram boosting on separately calibrated held letters](research/artifacts/stb-fm-0006-letter-histogram-boosted-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-histogram-boosted-20261218.zip)): measured research evidence.
+- [Distance-weighted neighbor comparator on frozen letters](research/artifacts/stb-fm-0006-letter-distance-neighbors-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-distance-neighbors-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
