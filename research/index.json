@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 79,
+  "cycle_count": 80,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T025321Z",
-    "scheduled_for_utc": "2026-12-18T02:53:21Z",
-    "title": "Pooled model versus separate known-layout letter specialists",
+    "cycle_id": "STB-FM-0006-20261218T032321Z",
+    "scheduled_for_utc": "2026-12-18T03:23:21Z",
+    "title": "Pooled versus layout-specific abstention on pinned letter holdout",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T025321Z.json",
-    "sha256": "2b9d9ce59d5235cc8eb9f5a8b01337aacabe3704983c77b50e735e9353a14c37"
+    "path": "research/cycles/STB-FM-0006-20261218T032321Z.json",
+    "sha256": "079f270f1fac146f5417dc0b8ccabe57cc4fd3f35c003eeb270ccb729be63063"
   },
   "cycles": [
     {
@@ -643,6 +643,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T025321Z.json",
       "sha256": "2b9d9ce59d5235cc8eb9f5a8b01337aacabe3704983c77b50e735e9353a14c37"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T032321Z",
+      "scheduled_for_utc": "2026-12-18T03:23:21Z",
+      "title": "Pooled versus layout-specific abstention on pinned letter holdout",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T032321Z.json",
+      "sha256": "079f270f1fac146f5417dc0b8ccabe57cc4fd3f35c003eeb270ccb729be63063"
     }
   ],
   "historical_anchors": {
@@ -923,6 +931,18 @@
       "size_bytes": 6322,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-pooled-layout-20261218/SHA256SUMS",
       "manifest_sha256": "a8ed0500a49d80c293c3898e5ea18ed3c2ffadb93638cf227090f1844c2ff859",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Pooled versus layout-specific abstention on pinned letter holdout",
+      "related_cycle_id": "STB-FM-0006-20261218T032321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-layout-abstention-20261218.zip",
+      "sha256": "30f0a0f573786441964b29bf330ab43bc52ad29651f1d86f59302b18004ca4fe",
+      "size_bytes": 6631,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-layout-abstention-20261218/SHA256SUMS",
+      "manifest_sha256": "9e181e87b4fa9042834fc12dc4b463b8dd904f8bbb15490d27b52d47aa4205d1",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

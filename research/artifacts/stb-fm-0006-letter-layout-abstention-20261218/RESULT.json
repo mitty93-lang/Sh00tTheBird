@@ -1,0 +1,72 @@
+{
+  "calibration_rows": 2146,
+  "held_rows": 3597,
+  "measurements": {
+    "A": {
+      "always": {
+        "correct": 3204,
+        "held": 0,
+        "wrong": 393
+      },
+      "pooled": {
+        "correct": 3027,
+        "held": 371,
+        "wrong": 199
+      },
+      "pooled_dev": {
+        "correct": 1849,
+        "held": 178,
+        "wrong": 119
+      },
+      "separate": {
+        "correct": 2902,
+        "held": 561,
+        "wrong": 134
+      },
+      "separate_dev": {
+        "correct": 1772,
+        "held": 290,
+        "wrong": 84
+      }
+    },
+    "B": {
+      "always": {
+        "correct": 3357,
+        "held": 0,
+        "wrong": 240
+      },
+      "pooled": {
+        "correct": 3224,
+        "held": 247,
+        "wrong": 126
+      },
+      "pooled_dev": {
+        "correct": 1948,
+        "held": 131,
+        "wrong": 67
+      },
+      "separate": {
+        "correct": 3336,
+        "held": 52,
+        "wrong": 209
+      },
+      "separate_dev": {
+        "correct": 2007,
+        "held": 35,
+        "wrong": 104
+      }
+    }
+  },
+  "minimum_per_layout": 100,
+  "minimum_pooled": 200,
+  "numpy": "2.3.5",
+  "pooled_cut": 16,
+  "separate_cut": {
+    "A": 19,
+    "B": 11
+  },
+  "sklearn": "1.8.0",
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "target": "95% empirical precision",
+  "train_rows": 12925
+}

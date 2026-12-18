@@ -1,0 +1,33 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T032321Z",
+  "scheduled_for_utc": "2026-12-18T03:23:21Z",
+  "title": "Pooled versus layout-specific abstention on pinned letter holdout",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T03:20:59.371075+00:00",
+  "result": "Calibrated each cutoff on disjoint 2146 development rows only. Held A pooled 3027 correct/199 wrong vs separate 2902/134; held B pooled 3224/126 vs separate 3336/209. Separate A met 95% empirical precision on held; separate B missed. Prior always-answer controls 3204 and 3357 exactly reproduced. No deployment or default/model promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "development_rows": 2146,
+    "threshold_oracle_cases": 5184,
+    "A_pooled_correct": 3027,
+    "A_pooled_wrong": 199,
+    "A_separate_correct": 2902,
+    "A_separate_wrong": 134,
+    "B_pooled_correct": 3224,
+    "B_pooled_wrong": 126,
+    "B_separate_correct": 3336,
+    "B_separate_wrong": 209
+  },
+  "evidence_report_sha256": "1b8993d01a7f44ab0f9c445fbcf2f91810b00267dc067923ecc14c58763c4d11",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
