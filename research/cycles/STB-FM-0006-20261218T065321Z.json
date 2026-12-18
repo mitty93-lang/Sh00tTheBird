@@ -1,0 +1,32 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T065321Z",
+  "scheduled_for_utc": "2026-12-18T06:53:21Z",
+  "title": "Label-free capture-block offset calibration for letter pairing",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T06:55:51.069597+00:00",
+  "result": "Late execution: dense-dropout alternating 24-unit capture shift recovered 63 of 63 block offsets, 1,213 correct pairs and 1,162 correct classifications. Fixed 24-unit interval accepted 1,212 pairs with one mispair. The off-grid 17-unit control returned no calibrated offsets. No raw records, weights or default changes.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dense_alt24_correct_offsets": 63,
+    "dense_alt24_blocks": 63,
+    "dense_alt24_calibrated_pairs": 1213,
+    "dense_alt24_calibrated_correct": 1162,
+    "dense_alt24_calibrated_mispairs": 0,
+    "dense_alt24_fixed_pairs": 1212,
+    "dense_alt24_fixed_mispairs": 1,
+    "dense_off_grid17_calibrated_offsets": 0,
+    "independent_oracle_cases": 4000
+  },
+  "evidence_report_sha256": "1c6afaa0db84b23ba355dd234a9841347194ae76aca9448314e239339dec2392",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

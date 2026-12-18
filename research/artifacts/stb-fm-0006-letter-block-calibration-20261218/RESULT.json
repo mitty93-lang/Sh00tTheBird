@@ -1,0 +1,283 @@
+{
+  "held_rows": 3597,
+  "measurements": {
+    "complete": {
+      "block_calibration": {
+        "17": {
+          "blocks": 63,
+          "correct": 0,
+          "reported": 0
+        },
+        "24": {
+          "blocks": 63,
+          "correct": 63,
+          "reported": 63
+        },
+        "8": {
+          "blocks": 63,
+          "correct": 63,
+          "reported": 63
+        },
+        "96": {
+          "blocks": 63,
+          "correct": 63,
+          "reported": 63
+        }
+      },
+      "joins": {
+        "calibrated_17": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "calibrated_24": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "calibrated_8": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "calibrated_96": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "identity": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "overlap": {
+          "correct": 3271,
+          "mispaired": 0,
+          "pairs": 3424,
+          "wrong": 153
+        },
+        "wide_17": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "wide_24": {
+          "correct": 3432,
+          "mispaired": 0,
+          "pairs": 3591,
+          "wrong": 159
+        },
+        "wide_8": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "wide_96": {
+          "correct": 3426,
+          "mispaired": 0,
+          "pairs": 3585,
+          "wrong": 159
+        }
+      },
+      "left_rows": 3597,
+      "right_rows": 3597
+    },
+    "dense_dropout": {
+      "block_calibration": {
+        "17": {
+          "blocks": 63,
+          "correct": 0,
+          "reported": 0
+        },
+        "24": {
+          "blocks": 63,
+          "correct": 63,
+          "reported": 63
+        },
+        "8": {
+          "blocks": 63,
+          "correct": 63,
+          "reported": 63
+        },
+        "96": {
+          "blocks": 63,
+          "correct": 63,
+          "reported": 63
+        }
+      },
+      "joins": {
+        "calibrated_17": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "calibrated_24": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "calibrated_8": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "calibrated_96": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "identity": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "overlap": {
+          "correct": 1120,
+          "mispaired": 7,
+          "pairs": 1171,
+          "wrong": 51
+        },
+        "wide_17": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "wide_24": {
+          "correct": 1161,
+          "mispaired": 1,
+          "pairs": 1212,
+          "wrong": 51
+        },
+        "wide_8": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "wide_96": {
+          "correct": 1160,
+          "mispaired": 1,
+          "pairs": 1211,
+          "wrong": 51
+        }
+      },
+      "left_rows": 1812,
+      "right_rows": 2415
+    },
+    "mild_dropout": {
+      "block_calibration": {
+        "17": {
+          "blocks": 63,
+          "correct": 0,
+          "reported": 0
+        },
+        "24": {
+          "blocks": 63,
+          "correct": 63,
+          "reported": 63
+        },
+        "8": {
+          "blocks": 63,
+          "correct": 63,
+          "reported": 63
+        },
+        "96": {
+          "blocks": 63,
+          "correct": 63,
+          "reported": 63
+        }
+      },
+      "joins": {
+        "calibrated_17": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "calibrated_24": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "calibrated_8": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "calibrated_96": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "identity": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "overlap": {
+          "correct": 2239,
+          "mispaired": 3,
+          "pairs": 2351,
+          "wrong": 112
+        },
+        "wide_17": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "wide_24": {
+          "correct": 2350,
+          "mispaired": 0,
+          "pairs": 2466,
+          "wrong": 116
+        },
+        "wide_8": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "wide_96": {
+          "correct": 2347,
+          "mispaired": 0,
+          "pairs": 2463,
+          "wrong": 116
+        }
+      },
+      "left_rows": 2885,
+      "right_rows": 3086
+    }
+  },
+  "numpy": "2.3.5",
+  "overlap_coordinates": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sklearn": "1.8.0",
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925
+}

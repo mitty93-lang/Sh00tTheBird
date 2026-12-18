@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 86,
+  "cycle_count": 87,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T062321Z",
-    "scheduled_for_utc": "2026-12-18T06:23:21Z",
-    "title": "Letter pairing abstention under variable capture skew",
+    "cycle_id": "STB-FM-0006-20261218T065321Z",
+    "scheduled_for_utc": "2026-12-18T06:53:21Z",
+    "title": "Label-free capture-block offset calibration for letter pairing",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T062321Z.json",
-    "sha256": "fe05ad0f254f1230c11187551254157052fb44b37965ffd7191dd058c61ddcc6"
+    "path": "research/cycles/STB-FM-0006-20261218T065321Z.json",
+    "sha256": "dbcfb56676e1ef168833b41914f51fe00775a077ebe956ae68b681d796f21b8e"
   },
   "cycles": [
     {
@@ -699,6 +699,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T062321Z.json",
       "sha256": "fe05ad0f254f1230c11187551254157052fb44b37965ffd7191dd058c61ddcc6"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T065321Z",
+      "scheduled_for_utc": "2026-12-18T06:53:21Z",
+      "title": "Label-free capture-block offset calibration for letter pairing",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T065321Z.json",
+      "sha256": "dbcfb56676e1ef168833b41914f51fe00775a077ebe956ae68b681d796f21b8e"
     }
   ],
   "historical_anchors": {
@@ -1063,6 +1071,18 @@
       "size_bytes": 9513,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-variable-skew-20261218/SHA256SUMS",
       "manifest_sha256": "79f4116b94c97d37f018b2314d77fb730d5775820bfe41fac9b08466aacaefeb",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Label-free capture-block offset calibration for letter pairing",
+      "related_cycle_id": "STB-FM-0006-20261218T065321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-block-calibration-20261218.zip",
+      "sha256": "073f734984f79c7a4f510d760e443b3cde3fefcfaf27fcd8edfccb27037e3647",
+      "size_bytes": 10146,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-block-calibration-20261218/SHA256SUMS",
+      "manifest_sha256": "30d3a4066fac6c452977d1799a1f0bdca7d781fdb7a767f62f689191d22c6a5a",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

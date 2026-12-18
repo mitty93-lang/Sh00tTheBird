@@ -41,6 +41,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Paired view capture-window phase stress on held letter data](research/artifacts/stb-fm-0006-letter-capture-phase-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-capture-phase-20261218.zip)): measured research evidence.
 - [Letter descriptor pairing with bounded clock skew](research/artifacts/stb-fm-0006-letter-skew-interval-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-skew-interval-20261218.zip)): measured research evidence.
 - [Letter pairing abstention under variable capture skew](research/artifacts/stb-fm-0006-letter-variable-skew-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-variable-skew-20261218.zip)): measured research evidence.
+- [Label-free capture-block offset calibration for letter pairing](research/artifacts/stb-fm-0006-letter-block-calibration-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-block-calibration-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
