@@ -1,0 +1,2741 @@
+{
+  "cross_confirm_cutoff": 0.19444444444444445,
+  "density_tree_cutoff": 0.5039054727146025,
+  "dev_agreement_count": 2039,
+  "dev_brier_cutoff": 0.6526814926462893,
+  "dev_brier_density_weight": 0.8559996913349578,
+  "dev_rows": 2146,
+  "discriminant_cutoff": 0.08370971093558446,
+  "full_mixture_cutoff": 0.6940606641108125,
+  "held_rows": 3597,
+  "log_pool_cutoff": 0.5797328502646123,
+  "measurements": {
+    "complete": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "cross_confirm": {
+            "accepted": 3136,
+            "correct": 3120,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "density_tree_pool": {
+            "accepted": 3104,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 3124,
+            "correct": 3098,
+            "mispairs": 0,
+            "wrong": 26
+          },
+          "full_mixture": {
+            "accepted": 3126,
+            "correct": 3093,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "log_pool": {
+            "accepted": 3105,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 3383,
+            "correct": 3327,
+            "mispairs": 0,
+            "wrong": 56
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "exact_mixed_jitter_1": {
+          "cross_confirm": {
+            "accepted": 549,
+            "correct": 548,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 540,
+            "correct": 539,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "dev_brier_pool": {
+            "accepted": 540,
+            "correct": 537,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "full_mixture": {
+            "accepted": 540,
+            "correct": 537,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "log_pool": {
+            "accepted": 542,
+            "correct": 541,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "rank_pool": {
+            "accepted": 586,
+            "correct": 579,
+            "mispairs": 0,
+            "wrong": 7
+          },
+          "shrinkage_discriminant": {
+            "accepted": 530,
+            "correct": 385,
+            "mispairs": 0,
+            "wrong": 145
+          },
+          "weighted_margin": {
+            "accepted": 555,
+            "correct": 554,
+            "mispairs": 0,
+            "wrong": 1
+          }
+        },
+        "exact_mixed_jitter_2": {
+          "cross_confirm": {
+            "accepted": 250,
+            "correct": 250,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 250,
+            "correct": 250,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 255,
+            "correct": 254,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 254,
+            "correct": 253,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 253,
+            "correct": 253,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 276,
+            "correct": 273,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "shrinkage_discriminant": {
+            "accepted": 264,
+            "correct": 171,
+            "mispairs": 0,
+            "wrong": 93
+          },
+          "weighted_margin": {
+            "accepted": 257,
+            "correct": 257,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "exact_mixed_jitter_5": {
+          "cross_confirm": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "full_mixture": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "log_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "shrinkage_discriminant": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "weighted_margin": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "guarded_jitter_0": {
+          "cross_confirm": {
+            "accepted": 3136,
+            "correct": 3120,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "density_tree_pool": {
+            "accepted": 3104,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 3124,
+            "correct": 3098,
+            "mispairs": 0,
+            "wrong": 26
+          },
+          "full_mixture": {
+            "accepted": 3126,
+            "correct": 3093,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "log_pool": {
+            "accepted": 3105,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 3383,
+            "correct": 3327,
+            "mispairs": 0,
+            "wrong": 56
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "guarded_jitter_1": {
+          "cross_confirm": {
+            "accepted": 2789,
+            "correct": 2774,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2758,
+            "correct": 2745,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2778,
+            "correct": 2756,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2778,
+            "correct": 2749,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "log_pool": {
+            "accepted": 2762,
+            "correct": 2748,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 3009,
+            "correct": 2956,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2751,
+            "correct": 1980,
+            "mispairs": 0,
+            "wrong": 771
+          },
+          "weighted_margin": {
+            "accepted": 2808,
+            "correct": 2789,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "guarded_jitter_2": {
+          "cross_confirm": {
+            "accepted": 2753,
+            "correct": 2738,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2724,
+            "correct": 2711,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2747,
+            "correct": 2725,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2748,
+            "correct": 2719,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "log_pool": {
+            "accepted": 2729,
+            "correct": 2715,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 2974,
+            "correct": 2921,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2720,
+            "correct": 1952,
+            "mispairs": 0,
+            "wrong": 768
+          },
+          "weighted_margin": {
+            "accepted": 2771,
+            "correct": 2752,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "guarded_jitter_5": {
+          "cross_confirm": {
+            "accepted": 203,
+            "correct": 202,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 199,
+            "correct": 198,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 200,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 199,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 221,
+            "correct": 219,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "shrinkage_discriminant": {
+            "accepted": 197,
+            "correct": 139,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "weighted_margin": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "identity": {
+          "cross_confirm": {
+            "accepted": 3136,
+            "correct": 3120,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "density_tree_pool": {
+            "accepted": 3104,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 3124,
+            "correct": 3098,
+            "mispairs": 0,
+            "wrong": 26
+          },
+          "full_mixture": {
+            "accepted": 3126,
+            "correct": 3093,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "log_pool": {
+            "accepted": 3105,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 3383,
+            "correct": 3327,
+            "mispairs": 0,
+            "wrong": 56
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "interval_mixed_jitter_0": {
+          "cross_confirm": {
+            "accepted": 2733,
+            "correct": 2718,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2703,
+            "correct": 2690,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2724,
+            "correct": 2702,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2725,
+            "correct": 2696,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "log_pool": {
+            "accepted": 2707,
+            "correct": 2693,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 2949,
+            "correct": 2896,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2695,
+            "correct": 1936,
+            "mispairs": 0,
+            "wrong": 759
+          },
+          "weighted_margin": {
+            "accepted": 2750,
+            "correct": 2731,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "interval_mixed_jitter_1": {
+          "cross_confirm": {
+            "accepted": 2733,
+            "correct": 2718,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2703,
+            "correct": 2690,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2724,
+            "correct": 2702,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2725,
+            "correct": 2696,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "log_pool": {
+            "accepted": 2707,
+            "correct": 2693,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 2949,
+            "correct": 2896,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2695,
+            "correct": 1936,
+            "mispairs": 0,
+            "wrong": 759
+          },
+          "weighted_margin": {
+            "accepted": 2750,
+            "correct": 2731,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "interval_mixed_jitter_2": {
+          "cross_confirm": {
+            "accepted": 2733,
+            "correct": 2718,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2703,
+            "correct": 2690,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2724,
+            "correct": 2702,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2725,
+            "correct": 2696,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "log_pool": {
+            "accepted": 2707,
+            "correct": 2693,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 2949,
+            "correct": 2896,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2695,
+            "correct": 1936,
+            "mispairs": 0,
+            "wrong": 759
+          },
+          "weighted_margin": {
+            "accepted": 2750,
+            "correct": 2731,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "interval_mixed_jitter_5": {
+          "cross_confirm": {
+            "accepted": 203,
+            "correct": 202,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 199,
+            "correct": 198,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 200,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 199,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 221,
+            "correct": 219,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "shrinkage_discriminant": {
+            "accepted": 197,
+            "correct": 139,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "weighted_margin": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "overlap": {
+          "cross_confirm": {
+            "accepted": 2976,
+            "correct": 2961,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2945,
+            "correct": 2934,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "dev_brier_pool": {
+            "accepted": 2965,
+            "correct": 2941,
+            "mispairs": 0,
+            "wrong": 24
+          },
+          "full_mixture": {
+            "accepted": 2968,
+            "correct": 2937,
+            "mispairs": 0,
+            "wrong": 31
+          },
+          "log_pool": {
+            "accepted": 2946,
+            "correct": 2934,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "rank_pool": {
+            "accepted": 3216,
+            "correct": 3162,
+            "mispairs": 0,
+            "wrong": 54
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2952,
+            "correct": 2108,
+            "mispairs": 0,
+            "wrong": 844
+          },
+          "weighted_margin": {
+            "accepted": 2991,
+            "correct": 2972,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "reconciled_jitter_0": {
+          "cross_confirm": {
+            "accepted": 3136,
+            "correct": 3120,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "density_tree_pool": {
+            "accepted": 3104,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 3124,
+            "correct": 3098,
+            "mispairs": 0,
+            "wrong": 26
+          },
+          "full_mixture": {
+            "accepted": 3126,
+            "correct": 3093,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "log_pool": {
+            "accepted": 3105,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 3383,
+            "correct": 3327,
+            "mispairs": 0,
+            "wrong": 56
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "reconciled_jitter_1": {
+          "cross_confirm": {
+            "accepted": 2791,
+            "correct": 2776,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2760,
+            "correct": 2747,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2780,
+            "correct": 2758,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2780,
+            "correct": 2751,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "log_pool": {
+            "accepted": 2764,
+            "correct": 2750,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 3011,
+            "correct": 2958,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2753,
+            "correct": 1982,
+            "mispairs": 0,
+            "wrong": 771
+          },
+          "weighted_margin": {
+            "accepted": 2810,
+            "correct": 2791,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "reconciled_jitter_2": {
+          "cross_confirm": {
+            "accepted": 2754,
+            "correct": 2739,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2725,
+            "correct": 2712,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2748,
+            "correct": 2726,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2749,
+            "correct": 2720,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "log_pool": {
+            "accepted": 2730,
+            "correct": 2716,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "rank_pool": {
+            "accepted": 2975,
+            "correct": 2922,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2721,
+            "correct": 1953,
+            "mispairs": 0,
+            "wrong": 768
+          },
+          "weighted_margin": {
+            "accepted": 2772,
+            "correct": 2753,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "reconciled_jitter_5": {
+          "cross_confirm": {
+            "accepted": 203,
+            "correct": 202,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 199,
+            "correct": 198,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 200,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 199,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 221,
+            "correct": 219,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "shrinkage_discriminant": {
+            "accepted": 197,
+            "correct": 139,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "weighted_margin": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "left_rows": 3597,
+      "right_rows": 3597
+    },
+    "dense_dropout": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "cross_confirm": {
+            "accepted": 1058,
+            "correct": 1055,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 1045,
+            "correct": 1041,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 1054,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 1053,
+            "correct": 1047,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "log_pool": {
+            "accepted": 1048,
+            "correct": 1044,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 1147,
+            "correct": 1122,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "exact_mixed_jitter_1": {
+          "cross_confirm": {
+            "accepted": 208,
+            "correct": 207,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 206,
+            "correct": 206,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 209,
+            "correct": 208,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 209,
+            "correct": 208,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 209,
+            "correct": 209,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 229,
+            "correct": 222,
+            "mispairs": 0,
+            "wrong": 7
+          },
+          "shrinkage_discriminant": {
+            "accepted": 212,
+            "correct": 154,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "weighted_margin": {
+            "accepted": 215,
+            "correct": 213,
+            "mispairs": 0,
+            "wrong": 2
+          }
+        },
+        "exact_mixed_jitter_2": {
+          "cross_confirm": {
+            "accepted": 154,
+            "correct": 153,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 149,
+            "correct": 149,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 152,
+            "correct": 151,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 153,
+            "correct": 152,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 152,
+            "correct": 152,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 163,
+            "correct": 161,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "shrinkage_discriminant": {
+            "accepted": 157,
+            "correct": 115,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "weighted_margin": {
+            "accepted": 156,
+            "correct": 154,
+            "mispairs": 0,
+            "wrong": 2
+          }
+        },
+        "exact_mixed_jitter_5": {
+          "cross_confirm": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "full_mixture": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "log_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "shrinkage_discriminant": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "weighted_margin": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "guarded_jitter_0": {
+          "cross_confirm": {
+            "accepted": 1058,
+            "correct": 1055,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 1045,
+            "correct": 1041,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 1054,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 1053,
+            "correct": 1047,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "log_pool": {
+            "accepted": 1048,
+            "correct": 1044,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 1147,
+            "correct": 1122,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "guarded_jitter_1": {
+          "cross_confirm": {
+            "accepted": 787,
+            "correct": 784,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 780,
+            "correct": 776,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 785,
+            "correct": 780,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "full_mixture": {
+            "accepted": 785,
+            "correct": 780,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "log_pool": {
+            "accepted": 783,
+            "correct": 779,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 858,
+            "correct": 838,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "shrinkage_discriminant": {
+            "accepted": 788,
+            "correct": 575,
+            "mispairs": 0,
+            "wrong": 213
+          },
+          "weighted_margin": {
+            "accepted": 795,
+            "correct": 789,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "guarded_jitter_2": {
+          "cross_confirm": {
+            "accepted": 722,
+            "correct": 719,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 713,
+            "correct": 709,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 721,
+            "correct": 715,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 722,
+            "correct": 716,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "log_pool": {
+            "accepted": 715,
+            "correct": 711,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 783,
+            "correct": 766,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "shrinkage_discriminant": {
+            "accepted": 724,
+            "correct": 525,
+            "mispairs": 0,
+            "wrong": 199
+          },
+          "weighted_margin": {
+            "accepted": 726,
+            "correct": 720,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "guarded_jitter_5": {
+          "cross_confirm": {
+            "accepted": 165,
+            "correct": 165,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 164,
+            "correct": 164,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "full_mixture": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "log_pool": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 174,
+            "correct": 169,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "shrinkage_discriminant": {
+            "accepted": 158,
+            "correct": 124,
+            "mispairs": 0,
+            "wrong": 34
+          },
+          "weighted_margin": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "identity": {
+          "cross_confirm": {
+            "accepted": 1058,
+            "correct": 1055,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 1045,
+            "correct": 1041,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 1054,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 1053,
+            "correct": 1047,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "log_pool": {
+            "accepted": 1048,
+            "correct": 1044,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 1147,
+            "correct": 1122,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "interval_mixed_jitter_0": {
+          "cross_confirm": {
+            "accepted": 659,
+            "correct": 657,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "density_tree_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 657,
+            "correct": 652,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "full_mixture": {
+            "accepted": 658,
+            "correct": 653,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "log_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 718,
+            "correct": 702,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "shrinkage_discriminant": {
+            "accepted": 664,
+            "correct": 481,
+            "mispairs": 0,
+            "wrong": 183
+          },
+          "weighted_margin": {
+            "accepted": 662,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "interval_mixed_jitter_1": {
+          "cross_confirm": {
+            "accepted": 659,
+            "correct": 657,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "density_tree_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 657,
+            "correct": 652,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "full_mixture": {
+            "accepted": 658,
+            "correct": 653,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "log_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 718,
+            "correct": 702,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "shrinkage_discriminant": {
+            "accepted": 664,
+            "correct": 481,
+            "mispairs": 0,
+            "wrong": 183
+          },
+          "weighted_margin": {
+            "accepted": 662,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "interval_mixed_jitter_2": {
+          "cross_confirm": {
+            "accepted": 659,
+            "correct": 657,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "density_tree_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 657,
+            "correct": 652,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "full_mixture": {
+            "accepted": 658,
+            "correct": 653,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "log_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 718,
+            "correct": 702,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "shrinkage_discriminant": {
+            "accepted": 664,
+            "correct": 481,
+            "mispairs": 0,
+            "wrong": 183
+          },
+          "weighted_margin": {
+            "accepted": 662,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "interval_mixed_jitter_5": {
+          "cross_confirm": {
+            "accepted": 165,
+            "correct": 165,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 164,
+            "correct": 164,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "full_mixture": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "log_pool": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 174,
+            "correct": 169,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "shrinkage_discriminant": {
+            "accepted": 158,
+            "correct": 124,
+            "mispairs": 0,
+            "wrong": 34
+          },
+          "weighted_margin": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "overlap": {
+          "cross_confirm": {
+            "accepted": 1019,
+            "correct": 1017,
+            "mispairs": 5,
+            "wrong": 2
+          },
+          "density_tree_pool": {
+            "accepted": 1004,
+            "correct": 1002,
+            "mispairs": 4,
+            "wrong": 2
+          },
+          "dev_brier_pool": {
+            "accepted": 1014,
+            "correct": 1010,
+            "mispairs": 4,
+            "wrong": 4
+          },
+          "full_mixture": {
+            "accepted": 1014,
+            "correct": 1010,
+            "mispairs": 4,
+            "wrong": 4
+          },
+          "log_pool": {
+            "accepted": 1007,
+            "correct": 1005,
+            "mispairs": 4,
+            "wrong": 2
+          },
+          "rank_pool": {
+            "accepted": 1105,
+            "correct": 1082,
+            "mispairs": 6,
+            "wrong": 23
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1016,
+            "correct": 736,
+            "mispairs": 6,
+            "wrong": 280
+          },
+          "weighted_margin": {
+            "accepted": 1029,
+            "correct": 1023,
+            "mispairs": 6,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_0": {
+          "cross_confirm": {
+            "accepted": 1058,
+            "correct": 1055,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 1045,
+            "correct": 1041,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 1054,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 1053,
+            "correct": 1047,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "log_pool": {
+            "accepted": 1048,
+            "correct": 1044,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 1147,
+            "correct": 1122,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_1": {
+          "cross_confirm": {
+            "accepted": 788,
+            "correct": 785,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 781,
+            "correct": 777,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 786,
+            "correct": 781,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "full_mixture": {
+            "accepted": 786,
+            "correct": 781,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "log_pool": {
+            "accepted": 784,
+            "correct": 780,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 859,
+            "correct": 839,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "shrinkage_discriminant": {
+            "accepted": 789,
+            "correct": 576,
+            "mispairs": 0,
+            "wrong": 213
+          },
+          "weighted_margin": {
+            "accepted": 796,
+            "correct": 790,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_2": {
+          "cross_confirm": {
+            "accepted": 723,
+            "correct": 720,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 714,
+            "correct": 710,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 722,
+            "correct": 716,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 723,
+            "correct": 717,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "log_pool": {
+            "accepted": 716,
+            "correct": 712,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 784,
+            "correct": 767,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "shrinkage_discriminant": {
+            "accepted": 725,
+            "correct": 526,
+            "mispairs": 0,
+            "wrong": 199
+          },
+          "weighted_margin": {
+            "accepted": 727,
+            "correct": 721,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_5": {
+          "cross_confirm": {
+            "accepted": 165,
+            "correct": 165,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 164,
+            "correct": 164,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "full_mixture": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "log_pool": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 174,
+            "correct": 169,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "shrinkage_discriminant": {
+            "accepted": 158,
+            "correct": 124,
+            "mispairs": 0,
+            "wrong": 34
+          },
+          "weighted_margin": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "left_rows": 1812,
+      "right_rows": 2415
+    },
+    "mild_dropout": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "cross_confirm": {
+            "accepted": 2154,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "density_tree_pool": {
+            "accepted": 2135,
+            "correct": 2124,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "dev_brier_pool": {
+            "accepted": 2138,
+            "correct": 2119,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "full_mixture": {
+            "accepted": 2141,
+            "correct": 2118,
+            "mispairs": 0,
+            "wrong": 23
+          },
+          "log_pool": {
+            "accepted": 2128,
+            "correct": 2116,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "rank_pool": {
+            "accepted": 2320,
+            "correct": 2278,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "exact_mixed_jitter_1": {
+          "cross_confirm": {
+            "accepted": 387,
+            "correct": 384,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 383,
+            "correct": 380,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "dev_brier_pool": {
+            "accepted": 377,
+            "correct": 373,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "full_mixture": {
+            "accepted": 374,
+            "correct": 370,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "log_pool": {
+            "accepted": 384,
+            "correct": 381,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "rank_pool": {
+            "accepted": 412,
+            "correct": 406,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "shrinkage_discriminant": {
+            "accepted": 373,
+            "correct": 280,
+            "mispairs": 0,
+            "wrong": 93
+          },
+          "weighted_margin": {
+            "accepted": 390,
+            "correct": 387,
+            "mispairs": 0,
+            "wrong": 3
+          }
+        },
+        "exact_mixed_jitter_2": {
+          "cross_confirm": {
+            "accepted": 239,
+            "correct": 238,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 233,
+            "correct": 232,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "dev_brier_pool": {
+            "accepted": 238,
+            "correct": 234,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "full_mixture": {
+            "accepted": 240,
+            "correct": 236,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "log_pool": {
+            "accepted": 236,
+            "correct": 235,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "rank_pool": {
+            "accepted": 259,
+            "correct": 257,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "shrinkage_discriminant": {
+            "accepted": 244,
+            "correct": 173,
+            "mispairs": 0,
+            "wrong": 71
+          },
+          "weighted_margin": {
+            "accepted": 245,
+            "correct": 244,
+            "mispairs": 0,
+            "wrong": 1
+          }
+        },
+        "exact_mixed_jitter_5": {
+          "cross_confirm": {
+            "accepted": 55,
+            "correct": 54,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 55,
+            "correct": 55,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 59,
+            "correct": 57,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "full_mixture": {
+            "accepted": 59,
+            "correct": 56,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "log_pool": {
+            "accepted": 58,
+            "correct": 57,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "rank_pool": {
+            "accepted": 66,
+            "correct": 63,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "shrinkage_discriminant": {
+            "accepted": 60,
+            "correct": 38,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "weighted_margin": {
+            "accepted": 60,
+            "correct": 59,
+            "mispairs": 0,
+            "wrong": 1
+          }
+        },
+        "guarded_jitter_0": {
+          "cross_confirm": {
+            "accepted": 2154,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "density_tree_pool": {
+            "accepted": 2135,
+            "correct": 2124,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "dev_brier_pool": {
+            "accepted": 2138,
+            "correct": 2119,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "full_mixture": {
+            "accepted": 2141,
+            "correct": 2118,
+            "mispairs": 0,
+            "wrong": 23
+          },
+          "log_pool": {
+            "accepted": 2128,
+            "correct": 2116,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "rank_pool": {
+            "accepted": 2320,
+            "correct": 2278,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "guarded_jitter_1": {
+          "cross_confirm": {
+            "accepted": 1917,
+            "correct": 1907,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1900,
+            "correct": 1892,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1905,
+            "correct": 1891,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "full_mixture": {
+            "accepted": 1907,
+            "correct": 1890,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "log_pool": {
+            "accepted": 1893,
+            "correct": 1884,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "rank_pool": {
+            "accepted": 2060,
+            "correct": 2024,
+            "mispairs": 0,
+            "wrong": 36
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1881,
+            "correct": 1344,
+            "mispairs": 0,
+            "wrong": 537
+          },
+          "weighted_margin": {
+            "accepted": 1928,
+            "correct": 1917,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "guarded_jitter_2": {
+          "cross_confirm": {
+            "accepted": 1849,
+            "correct": 1839,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1831,
+            "correct": 1823,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1838,
+            "correct": 1825,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "full_mixture": {
+            "accepted": 1842,
+            "correct": 1826,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "log_pool": {
+            "accepted": 1825,
+            "correct": 1816,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "rank_pool": {
+            "accepted": 1989,
+            "correct": 1954,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1812,
+            "correct": 1283,
+            "mispairs": 0,
+            "wrong": 529
+          },
+          "weighted_margin": {
+            "accepted": 1862,
+            "correct": 1851,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "guarded_jitter_5": {
+          "cross_confirm": {
+            "accepted": 301,
+            "correct": 298,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 298,
+            "correct": 295,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "dev_brier_pool": {
+            "accepted": 302,
+            "correct": 296,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 302,
+            "correct": 294,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "log_pool": {
+            "accepted": 299,
+            "correct": 295,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 331,
+            "correct": 322,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "shrinkage_discriminant": {
+            "accepted": 305,
+            "correct": 220,
+            "mispairs": 0,
+            "wrong": 85
+          },
+          "weighted_margin": {
+            "accepted": 305,
+            "correct": 301,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "identity": {
+          "cross_confirm": {
+            "accepted": 2154,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "density_tree_pool": {
+            "accepted": 2135,
+            "correct": 2124,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "dev_brier_pool": {
+            "accepted": 2138,
+            "correct": 2119,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "full_mixture": {
+            "accepted": 2141,
+            "correct": 2118,
+            "mispairs": 0,
+            "wrong": 23
+          },
+          "log_pool": {
+            "accepted": 2128,
+            "correct": 2116,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "rank_pool": {
+            "accepted": 2320,
+            "correct": 2278,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "interval_mixed_jitter_0": {
+          "cross_confirm": {
+            "accepted": 1818,
+            "correct": 1808,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1800,
+            "correct": 1792,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1807,
+            "correct": 1794,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "full_mixture": {
+            "accepted": 1811,
+            "correct": 1795,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "log_pool": {
+            "accepted": 1794,
+            "correct": 1785,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "rank_pool": {
+            "accepted": 1957,
+            "correct": 1922,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1784,
+            "correct": 1264,
+            "mispairs": 0,
+            "wrong": 520
+          },
+          "weighted_margin": {
+            "accepted": 1830,
+            "correct": 1819,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "interval_mixed_jitter_1": {
+          "cross_confirm": {
+            "accepted": 1818,
+            "correct": 1808,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1800,
+            "correct": 1792,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1807,
+            "correct": 1794,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "full_mixture": {
+            "accepted": 1811,
+            "correct": 1795,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "log_pool": {
+            "accepted": 1794,
+            "correct": 1785,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "rank_pool": {
+            "accepted": 1957,
+            "correct": 1922,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1784,
+            "correct": 1264,
+            "mispairs": 0,
+            "wrong": 520
+          },
+          "weighted_margin": {
+            "accepted": 1830,
+            "correct": 1819,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "interval_mixed_jitter_2": {
+          "cross_confirm": {
+            "accepted": 1818,
+            "correct": 1808,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1800,
+            "correct": 1792,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1807,
+            "correct": 1794,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "full_mixture": {
+            "accepted": 1811,
+            "correct": 1795,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "log_pool": {
+            "accepted": 1794,
+            "correct": 1785,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "rank_pool": {
+            "accepted": 1957,
+            "correct": 1922,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1784,
+            "correct": 1264,
+            "mispairs": 0,
+            "wrong": 520
+          },
+          "weighted_margin": {
+            "accepted": 1830,
+            "correct": 1819,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "interval_mixed_jitter_5": {
+          "cross_confirm": {
+            "accepted": 252,
+            "correct": 249,
+            "mispairs": 1,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 249,
+            "correct": 245,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 248,
+            "correct": 244,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "full_mixture": {
+            "accepted": 248,
+            "correct": 243,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "log_pool": {
+            "accepted": 247,
+            "correct": 243,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "rank_pool": {
+            "accepted": 272,
+            "correct": 265,
+            "mispairs": 1,
+            "wrong": 7
+          },
+          "shrinkage_discriminant": {
+            "accepted": 251,
+            "correct": 185,
+            "mispairs": 1,
+            "wrong": 66
+          },
+          "weighted_margin": {
+            "accepted": 251,
+            "correct": 247,
+            "mispairs": 1,
+            "wrong": 4
+          }
+        },
+        "overlap": {
+          "cross_confirm": {
+            "accepted": 2042,
+            "correct": 2031,
+            "mispairs": 2,
+            "wrong": 11
+          },
+          "density_tree_pool": {
+            "accepted": 2022,
+            "correct": 2013,
+            "mispairs": 2,
+            "wrong": 9
+          },
+          "dev_brier_pool": {
+            "accepted": 2026,
+            "correct": 2009,
+            "mispairs": 2,
+            "wrong": 17
+          },
+          "full_mixture": {
+            "accepted": 2030,
+            "correct": 2009,
+            "mispairs": 2,
+            "wrong": 21
+          },
+          "log_pool": {
+            "accepted": 2015,
+            "correct": 2005,
+            "mispairs": 2,
+            "wrong": 10
+          },
+          "rank_pool": {
+            "accepted": 2204,
+            "correct": 2164,
+            "mispairs": 2,
+            "wrong": 40
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2008,
+            "correct": 1428,
+            "mispairs": 3,
+            "wrong": 580
+          },
+          "weighted_margin": {
+            "accepted": 2053,
+            "correct": 2041,
+            "mispairs": 2,
+            "wrong": 12
+          }
+        },
+        "reconciled_jitter_0": {
+          "cross_confirm": {
+            "accepted": 2154,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "density_tree_pool": {
+            "accepted": 2135,
+            "correct": 2124,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "dev_brier_pool": {
+            "accepted": 2138,
+            "correct": 2119,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "full_mixture": {
+            "accepted": 2141,
+            "correct": 2118,
+            "mispairs": 0,
+            "wrong": 23
+          },
+          "log_pool": {
+            "accepted": 2128,
+            "correct": 2116,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "rank_pool": {
+            "accepted": 2320,
+            "correct": 2278,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "reconciled_jitter_1": {
+          "cross_confirm": {
+            "accepted": 1918,
+            "correct": 1908,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1901,
+            "correct": 1893,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1906,
+            "correct": 1892,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "full_mixture": {
+            "accepted": 1908,
+            "correct": 1891,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "log_pool": {
+            "accepted": 1894,
+            "correct": 1885,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "rank_pool": {
+            "accepted": 2061,
+            "correct": 2025,
+            "mispairs": 0,
+            "wrong": 36
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1882,
+            "correct": 1345,
+            "mispairs": 0,
+            "wrong": 537
+          },
+          "weighted_margin": {
+            "accepted": 1929,
+            "correct": 1918,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "reconciled_jitter_2": {
+          "cross_confirm": {
+            "accepted": 1850,
+            "correct": 1840,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1832,
+            "correct": 1824,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1839,
+            "correct": 1826,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "full_mixture": {
+            "accepted": 1843,
+            "correct": 1827,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "log_pool": {
+            "accepted": 1826,
+            "correct": 1817,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "rank_pool": {
+            "accepted": 1990,
+            "correct": 1955,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1813,
+            "correct": 1284,
+            "mispairs": 0,
+            "wrong": 529
+          },
+          "weighted_margin": {
+            "accepted": 1863,
+            "correct": 1852,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "reconciled_jitter_5": {
+          "cross_confirm": {
+            "accepted": 302,
+            "correct": 298,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "density_tree_pool": {
+            "accepted": 299,
+            "correct": 295,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 302,
+            "correct": 296,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 302,
+            "correct": 294,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "log_pool": {
+            "accepted": 300,
+            "correct": 295,
+            "mispairs": 1,
+            "wrong": 5
+          },
+          "rank_pool": {
+            "accepted": 332,
+            "correct": 322,
+            "mispairs": 1,
+            "wrong": 10
+          },
+          "shrinkage_discriminant": {
+            "accepted": 306,
+            "correct": 220,
+            "mispairs": 1,
+            "wrong": 86
+          },
+          "weighted_margin": {
+            "accepted": 306,
+            "correct": 301,
+            "mispairs": 1,
+            "wrong": 5
+          }
+        }
+      },
+      "left_rows": 2885,
+      "right_rows": 3086
+    }
+  },
+  "rank_pool_cutoff": 0.5,
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925,
+  "weighted_margin_cutoff": 69,
+  "weights": [
+    3,
+    1,
+    2
+  ]
+}

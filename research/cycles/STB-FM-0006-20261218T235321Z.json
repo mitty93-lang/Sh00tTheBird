@@ -1,0 +1,81 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T235321Z",
+  "scheduled_for_utc": "2026-12-18T23:53:21Z",
+  "title": "STB-FM-0006: Letter Cross-Model Confirmation",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T23:53:33.481047+00:00",
+  "result": "A unique-class agreement gate using the weaker of weighted-tree and class-density margins reduced dense-jitter errors 6 to 3 versus weighted trees, with 719 versus 720 correct. Clean and mild coverage also trade down. No model promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "confirmation": [
+        719,
+        3
+      ],
+      "rank": [
+        766,
+        17
+      ],
+      "log": [
+        711,
+        4
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "confirmation": [
+        3120,
+        16
+      ],
+      "rank": [
+        3327,
+        56
+      ],
+      "log": [
+        3091,
+        14
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "confirmation": [
+        1839,
+        10
+      ],
+      "rank": [
+        1954,
+        35
+      ],
+      "log": [
+        1816,
+        9
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 59,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "9c38303c30952f30c5e799441cae2819a8f4bc9e0220f5743cb635a2f0c504e9",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

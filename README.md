@@ -75,6 +75,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006: Letter Proper-Score Probability Pool](research/artifacts/stb-fm-0006-letter-proper-score-pool-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-proper-score-pool-20261218.zip)): measured research evidence.
 - [STB-FM-0006: Letter Logarithmic Opinion Pool](research/artifacts/stb-fm-0006-letter-log-pool-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-log-pool-20261218.zip)): measured research evidence.
 - [STB-FM-0006: Letter Reciprocal-Rank Fusion](research/artifacts/stb-fm-0006-letter-rank-pool-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-rank-pool-20261218.zip)): measured research evidence.
+- [STB-FM-0006: Letter Cross-Model Confirmation](research/artifacts/stb-fm-0006-letter-cross-confirm-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-cross-confirm-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

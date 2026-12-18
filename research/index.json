@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 120,
+  "cycle_count": 121,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T232321Z",
-    "scheduled_for_utc": "2026-12-18T23:23:21Z",
-    "title": "STB-FM-0006: Letter Reciprocal-Rank Fusion",
+    "cycle_id": "STB-FM-0006-20261218T235321Z",
+    "scheduled_for_utc": "2026-12-18T23:53:21Z",
+    "title": "STB-FM-0006: Letter Cross-Model Confirmation",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T232321Z.json",
-    "sha256": "db8588d7804784f703cf484512ae190fde9d0f7f4a68fbe6ac05b3a80142c5bd"
+    "path": "research/cycles/STB-FM-0006-20261218T235321Z.json",
+    "sha256": "e4d4ede2fe46e5381bdf22afc37863916557c7af0c4d226a8e25091f3a84c8b8"
   },
   "cycles": [
     {
@@ -971,6 +971,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T232321Z.json",
       "sha256": "db8588d7804784f703cf484512ae190fde9d0f7f4a68fbe6ac05b3a80142c5bd"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T235321Z",
+      "scheduled_for_utc": "2026-12-18T23:53:21Z",
+      "title": "STB-FM-0006: Letter Cross-Model Confirmation",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T235321Z.json",
+      "sha256": "e4d4ede2fe46e5381bdf22afc37863916557c7af0c4d226a8e25091f3a84c8b8"
     }
   ],
   "historical_anchors": {
@@ -1743,6 +1751,18 @@
       "size_bytes": 43796,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-rank-pool-20261218/SHA256SUMS",
       "manifest_sha256": "c44f24db70201a9a11154a31664ac6eed2eaa5f015a5db42d6cba4320d10af57",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Cross-Model Confirmation",
+      "related_cycle_id": "STB-FM-0006-20261218T235321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-cross-confirm-20261218.zip",
+      "sha256": "eb9ba99ed2d045e58f65b5a7f9da1e2c22399cba7437aaf5d140040207dc3aed",
+      "size_bytes": 45285,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-cross-confirm-20261218/SHA256SUMS",
+      "manifest_sha256": "89459118b32c53157b08d46dd4722d2088548e33b036ebba749a4411e825c7c7",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
