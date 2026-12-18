@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 74,
+  "cycle_count": 75,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T002321Z",
-    "scheduled_for_utc": "2026-12-18T00:23:21Z",
-    "title": "Exact terminal outcome certificate for causal reopening",
+    "cycle_id": "STB-FM-0006-20261218T005321Z",
+    "scheduled_for_utc": "2026-12-18T00:53:21Z",
+    "title": "Coupled terminal reopening certificate with exact history witnesses",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T002321Z.json",
-    "sha256": "b0c3e2fdeda4f9289ad3464c2279fdf8c4a1b9825dd9cf445f84d8a9149f46a5"
+    "path": "research/cycles/STB-FM-0006-20261218T005321Z.json",
+    "sha256": "f06470e4b70536eeb19d3f8df1ab8b10608a4387b77eca4b4318fffc268fef8f"
   },
   "cycles": [
     {
@@ -603,6 +603,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T002321Z.json",
       "sha256": "b0c3e2fdeda4f9289ad3464c2279fdf8c4a1b9825dd9cf445f84d8a9149f46a5"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T005321Z",
+      "scheduled_for_utc": "2026-12-18T00:53:21Z",
+      "title": "Coupled terminal reopening certificate with exact history witnesses",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T005321Z.json",
+      "sha256": "f06470e4b70536eeb19d3f8df1ab8b10608a4387b77eca4b4318fffc268fef8f"
     }
   ],
   "historical_anchors": {
@@ -823,6 +831,18 @@
       "size_bytes": 2603,
       "manifest_path": "research/artifacts/stb-fm-0006-reopening-certificate-20261218/SHA256SUMS",
       "manifest_sha256": "aecccbe8b291da0ce4113e6adea1049e0c82f702586b9cf380b8a08bc998c453",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Coupled terminal reopening certificate with exact history witnesses",
+      "related_cycle_id": "STB-FM-0006-20261218T005321Z",
+      "path": "research/artifacts/stb-fm-0006-coupled-reopening-20261218.zip",
+      "sha256": "1b96f02e30e8b6cb4f354570e176691dcbd772180b6cdba8ae2a222eb8b25b37",
+      "size_bytes": 2815,
+      "manifest_path": "research/artifacts/stb-fm-0006-coupled-reopening-20261218/SHA256SUMS",
+      "manifest_sha256": "840d8048a8aaa4fae93f09fd5fbad2496e9edda71ff8740ef201859da2bf5d31",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

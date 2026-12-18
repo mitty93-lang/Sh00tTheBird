@@ -1,0 +1,23 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T005321Z",
+  "scheduled_for_utc": "2026-12-18T00:53:21Z",
+  "title": "Coupled terminal reopening certificate with exact history witnesses",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal schedule slot; actual verification after late delivery",
+  "verification_evidence_written_at_utc": "2026-12-18T00:55:08.095114+00:00",
+  "result": "Layered finite-state certificate excludes inadmissible transitions and returns each reachable terminal outcome with its first witness history. Full-path oracle against the exact published reopening guard matched all 4096 synthetic coupled graph topologies. No model inference or holdout replay; graph provenance and coverage depend on the caller.",
+  "public_source_reference": "https://github.com/mitty93-lang/Sh00tTheBird/commit/63bf39d85c1597dc3a67b1f65d03b16fe0429160",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "synthetic_graph_topologies": 4096
+  },
+  "evidence_report_sha256": "0ad17cd256fe139b5adad3f01a51875e94b41df32a4730658cb8fb7294a044c1",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "certificate source, exact public guard reference, synthetic oracle and aggregate test count"
+}
