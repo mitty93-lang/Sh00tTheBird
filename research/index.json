@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 93,
+  "cycle_count": 94,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T095321Z",
-    "scheduled_for_utc": "2026-12-18T09:53:21Z",
-    "title": "Cross-view model consensus on guarded held letter pairing",
+    "cycle_id": "STB-FM-0006-20261218T102321Z",
+    "scheduled_for_utc": "2026-12-18T10:23:21Z",
+    "title": "Development-only per-class vote qualification for held letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T095321Z.json",
-    "sha256": "35d5871fe05123469331cb7dbb6f0c2da69591de30459faaeecd3e2446e3fca3"
+    "path": "research/cycles/STB-FM-0006-20261218T102321Z.json",
+    "sha256": "2bdefa088dfbc4cfb504fa6ecbc776c0cac03c042058e1c489b874e0aa75083e"
   },
   "cycles": [
     {
@@ -755,6 +755,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T095321Z.json",
       "sha256": "35d5871fe05123469331cb7dbb6f0c2da69591de30459faaeecd3e2446e3fca3"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T102321Z",
+      "scheduled_for_utc": "2026-12-18T10:23:21Z",
+      "title": "Development-only per-class vote qualification for held letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T102321Z.json",
+      "sha256": "2bdefa088dfbc4cfb504fa6ecbc776c0cac03c042058e1c489b874e0aa75083e"
     }
   ],
   "historical_anchors": {
@@ -1203,6 +1211,18 @@
       "size_bytes": 17509,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-cross-view-votes-20261218/SHA256SUMS",
       "manifest_sha256": "cefb73873780cff87d55620dd3a0a16cae95e1add6ac2766992c75bf44ab92e0",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Development-only per-class vote qualification for held letters",
+      "related_cycle_id": "STB-FM-0006-20261218T102321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-dev-vote-calibration-20261218.zip",
+      "sha256": "1fdabd6d03c5d467fcd57fc3c553ecbbaaf662a98a13a0eacf5974e3484a4745",
+      "size_bytes": 19577,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-dev-vote-calibration-20261218/SHA256SUMS",
+      "manifest_sha256": "f291e63ea09321b2fbcf1bb5e34822f8b9bc32a26b1c0179f13d9c4cc74e0edd",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

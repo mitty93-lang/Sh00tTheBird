@@ -48,6 +48,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Reconcile exact and jitter-tolerant letter pair proposals](research/artifacts/stb-fm-0006-letter-reconcile-jitter-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-reconcile-jitter-20261218.zip)): measured research evidence.
 - [Descriptor collision guard for jittered letter pairing](research/artifacts/stb-fm-0006-letter-collision-guard-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-collision-guard-20261218.zip)): measured research evidence.
 - [Cross-view model consensus on guarded held letter pairing](research/artifacts/stb-fm-0006-letter-cross-view-votes-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-cross-view-votes-20261218.zip)): measured research evidence.
+- [Development-only per-class vote qualification for held letters](research/artifacts/stb-fm-0006-letter-dev-vote-calibration-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-dev-vote-calibration-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

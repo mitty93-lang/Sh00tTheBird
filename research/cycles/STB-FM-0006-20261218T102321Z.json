@@ -1,0 +1,30 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T102321Z",
+  "scheduled_for_utc": "2026-12-18T10:23:21Z",
+  "title": "Development-only per-class vote qualification for held letters",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T10:27:24.701251+00:00",
+  "result": "Late measured: fixed 98% development target/40 minimum chose global unanimity on a disjoint clean development split. Class-specific calibration regressed held dense jitter2 from 702 correct/8 wrong to 601 correct/14 wrong. No promotion, weights or defaults changed.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dev_rows": 2146,
+    "global_vote_threshold": 3,
+    "dense_jitter2_global_correct": 702,
+    "dense_jitter2_global_wrong": 8,
+    "dense_jitter2_predicted_class_correct": 601,
+    "dense_jitter2_predicted_class_wrong": 14,
+    "independent_threshold_cases": 1296
+  },
+  "evidence_report_sha256": "50d75abc950cf7e8335ff7138b4fa2e0b4c54010a262169651ff0950ff0ca8b6",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
