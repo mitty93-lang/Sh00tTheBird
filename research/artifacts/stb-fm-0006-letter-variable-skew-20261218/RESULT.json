@@ -1,0 +1,289 @@
+{
+  "held_rows": 3597,
+  "measurements": {
+    "complete": {
+      "joins": {
+        "guard_8_24_drift_24": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "guard_8_24_drift_8": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "guard_8_24_drift_96": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "identity": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "interval_24_drift_24": {
+          "correct": 3432,
+          "mispaired": 0,
+          "pairs": 3591,
+          "wrong": 159
+        },
+        "interval_24_drift_8": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "interval_24_drift_96": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "interval_8_drift_24": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "interval_8_drift_8": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "interval_8_drift_96": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "interval_96_drift_24": {
+          "correct": 3430,
+          "mispaired": 0,
+          "pairs": 3589,
+          "wrong": 159
+        },
+        "interval_96_drift_8": {
+          "correct": 3430,
+          "mispaired": 0,
+          "pairs": 3589,
+          "wrong": 159
+        },
+        "interval_96_drift_96": {
+          "correct": 3426,
+          "mispaired": 0,
+          "pairs": 3585,
+          "wrong": 159
+        },
+        "overlap": {
+          "correct": 3271,
+          "mispaired": 0,
+          "pairs": 3424,
+          "wrong": 153
+        }
+      },
+      "left_rows": 3597,
+      "right_rows": 3597
+    },
+    "dense_dropout": {
+      "joins": {
+        "guard_8_24_drift_24": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "guard_8_24_drift_8": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "guard_8_24_drift_96": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "identity": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "interval_24_drift_24": {
+          "correct": 1161,
+          "mispaired": 1,
+          "pairs": 1212,
+          "wrong": 51
+        },
+        "interval_24_drift_8": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "interval_24_drift_96": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "interval_8_drift_24": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "interval_8_drift_8": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "interval_8_drift_96": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "interval_96_drift_24": {
+          "correct": 1159,
+          "mispaired": 1,
+          "pairs": 1210,
+          "wrong": 51
+        },
+        "interval_96_drift_8": {
+          "correct": 1159,
+          "mispaired": 1,
+          "pairs": 1210,
+          "wrong": 51
+        },
+        "interval_96_drift_96": {
+          "correct": 1160,
+          "mispaired": 1,
+          "pairs": 1211,
+          "wrong": 51
+        },
+        "overlap": {
+          "correct": 1120,
+          "mispaired": 7,
+          "pairs": 1171,
+          "wrong": 51
+        }
+      },
+      "left_rows": 1812,
+      "right_rows": 2415
+    },
+    "mild_dropout": {
+      "joins": {
+        "guard_8_24_drift_24": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "guard_8_24_drift_8": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "guard_8_24_drift_96": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "identity": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "interval_24_drift_24": {
+          "correct": 2350,
+          "mispaired": 0,
+          "pairs": 2466,
+          "wrong": 116
+        },
+        "interval_24_drift_8": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "interval_24_drift_96": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "interval_8_drift_24": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "interval_8_drift_8": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "interval_8_drift_96": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "interval_96_drift_24": {
+          "correct": 2349,
+          "mispaired": 0,
+          "pairs": 2465,
+          "wrong": 116
+        },
+        "interval_96_drift_8": {
+          "correct": 2349,
+          "mispaired": 0,
+          "pairs": 2465,
+          "wrong": 116
+        },
+        "interval_96_drift_96": {
+          "correct": 2347,
+          "mispaired": 0,
+          "pairs": 2463,
+          "wrong": 116
+        },
+        "overlap": {
+          "correct": 2239,
+          "mispaired": 3,
+          "pairs": 2351,
+          "wrong": 112
+        }
+      },
+      "left_rows": 2885,
+      "right_rows": 3086
+    }
+  },
+  "numpy": "2.3.5",
+  "overlap_coordinates": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sklearn": "1.8.0",
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925
+}

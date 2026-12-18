@@ -1,0 +1,30 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T062321Z",
+  "scheduled_for_utc": "2026-12-18T06:23:21Z",
+  "title": "Letter pairing abstention under variable capture skew",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T06:27:16.055101+00:00",
+  "result": "Late execution: a predeclared two-bound guard under alternating 8-unit drift paired 1,213 dense-dropout held rows with 1,162 correct labels and zero mispairs. At 24-unit drift the guard abstained on all rows, while unrestricted 24-unit matching paired 1,212 with one mispair. No raw records, weights or default changes.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dense_alt8_guard_pairs": 1213,
+    "dense_alt8_guard_correct": 1162,
+    "dense_alt8_guard_mispairs": 0,
+    "dense_alt24_guard_pairs": 0,
+    "dense_alt24_wide_pairs": 1212,
+    "dense_alt24_wide_mispairs": 1,
+    "independent_oracle_cases": 3888
+  },
+  "evidence_report_sha256": "ef4b1ead770c061b0a00b2db6802549587243dfd1a1695cf8dd1b4dea75101a7",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
