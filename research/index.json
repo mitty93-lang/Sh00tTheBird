@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 100,
+  "cycle_count": 101,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T132321Z",
-    "scheduled_for_utc": "2026-12-18T13:23:21Z",
-    "title": "Weakest-view rival gap qualification on frozen held letters",
+    "cycle_id": "STB-FM-0006-20261218T135321Z",
+    "scheduled_for_utc": "2026-12-18T13:53:21Z",
+    "title": "Independent-fit logistic stacking for held letter pairs",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T132321Z.json",
-    "sha256": "3d607a0dff61c270f47b951c243ba0a25722c7e51cd6d2b8ac9e0a92b5d19285"
+    "path": "research/cycles/STB-FM-0006-20261218T135321Z.json",
+    "sha256": "0ce5eb0c8ba1adaf5afac604dbe838edd922a3520777abb7d88266b62b76512e"
   },
   "cycles": [
     {
@@ -811,6 +811,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T132321Z.json",
       "sha256": "3d607a0dff61c270f47b951c243ba0a25722c7e51cd6d2b8ac9e0a92b5d19285"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T135321Z",
+      "scheduled_for_utc": "2026-12-18T13:53:21Z",
+      "title": "Independent-fit logistic stacking for held letter pairs",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T135321Z.json",
+      "sha256": "0ce5eb0c8ba1adaf5afac604dbe838edd922a3520777abb7d88266b62b76512e"
     }
   ],
   "historical_anchors": {
@@ -1343,6 +1351,18 @@
       "size_bytes": 28303,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-weakest-rival-gap-20261218/SHA256SUMS",
       "manifest_sha256": "f0214ab0d46822546dc939ec390abf9732813d75b69f6e70b3006f790c5d06c6",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Independent-fit logistic stacking for held letter pairs",
+      "related_cycle_id": "STB-FM-0006-20261218T135321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-independent-stack-20261218.zip",
+      "sha256": "d4378e8940c9119729bb30ba65a00ac2511d7d5d9664b08f2bef029efe731707",
+      "size_bytes": 30174,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-independent-stack-20261218/SHA256SUMS",
+      "manifest_sha256": "47e69878a3910122e6b0b52f97a7561928abcba3a43c5b6ebc22a2fb70d546d8",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

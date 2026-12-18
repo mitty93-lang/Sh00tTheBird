@@ -1,0 +1,31 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T135321Z",
+  "scheduled_for_utc": "2026-12-18T13:53:21Z",
+  "title": "Independent-fit logistic stacking for held letter pairs",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T13:51:37.365555+00:00",
+  "result": "A separate logistic stack fit on 1420 development IDs and calibrated on 726 different IDs. Held complete clean 3072 correct/24 wrong versus margin 3132/20; dense jitter2 708/6 vs 720/6. No promotion, weights, raw rows or defaults modified.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "base_fit": 12925,
+    "stack_fit": 1420,
+    "cutoff_fit": 726,
+    "dense_jitter2_stack_correct": 708,
+    "dense_jitter2_stack_wrong": 6,
+    "dense_jitter2_raw_correct": 720,
+    "clean_stack_wrong": 24,
+    "clean_raw_wrong": 20
+  },
+  "evidence_report_sha256": "1cf17f545534b48233ed70de1559f5ee81534a3e98903ef7cee70c9219b78de2",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
