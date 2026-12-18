@@ -1,0 +1,1114 @@
+{
+  "dev_rows": 2146,
+  "discriminant_cutoff": 0.08370971093558446,
+  "held_rows": 3597,
+  "measurements": {
+    "complete": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "robust_prototype": {
+            "accepted": 3143,
+            "correct": 1771,
+            "mispairs": 0,
+            "wrong": 1372
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "exact_mixed_jitter_1": {
+          "robust_prototype": {
+            "accepted": 541,
+            "correct": 300,
+            "mispairs": 0,
+            "wrong": 241
+          },
+          "shrinkage_discriminant": {
+            "accepted": 530,
+            "correct": 385,
+            "mispairs": 0,
+            "wrong": 145
+          },
+          "weighted_margin": {
+            "accepted": 555,
+            "correct": 554,
+            "mispairs": 0,
+            "wrong": 1
+          }
+        },
+        "exact_mixed_jitter_2": {
+          "robust_prototype": {
+            "accepted": 252,
+            "correct": 117,
+            "mispairs": 0,
+            "wrong": 135
+          },
+          "shrinkage_discriminant": {
+            "accepted": 264,
+            "correct": 171,
+            "mispairs": 0,
+            "wrong": 93
+          },
+          "weighted_margin": {
+            "accepted": 257,
+            "correct": 257,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "exact_mixed_jitter_5": {
+          "robust_prototype": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "shrinkage_discriminant": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "weighted_margin": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "guarded_jitter_0": {
+          "robust_prototype": {
+            "accepted": 3143,
+            "correct": 1771,
+            "mispairs": 0,
+            "wrong": 1372
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "guarded_jitter_1": {
+          "robust_prototype": {
+            "accepted": 2796,
+            "correct": 1563,
+            "mispairs": 0,
+            "wrong": 1233
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2751,
+            "correct": 1980,
+            "mispairs": 0,
+            "wrong": 771
+          },
+          "weighted_margin": {
+            "accepted": 2808,
+            "correct": 2789,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "guarded_jitter_2": {
+          "robust_prototype": {
+            "accepted": 2768,
+            "correct": 1542,
+            "mispairs": 0,
+            "wrong": 1226
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2720,
+            "correct": 1952,
+            "mispairs": 0,
+            "wrong": 768
+          },
+          "weighted_margin": {
+            "accepted": 2771,
+            "correct": 2752,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "guarded_jitter_5": {
+          "robust_prototype": {
+            "accepted": 204,
+            "correct": 109,
+            "mispairs": 0,
+            "wrong": 95
+          },
+          "shrinkage_discriminant": {
+            "accepted": 197,
+            "correct": 139,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "weighted_margin": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "identity": {
+          "robust_prototype": {
+            "accepted": 3143,
+            "correct": 1771,
+            "mispairs": 0,
+            "wrong": 1372
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "interval_mixed_jitter_0": {
+          "robust_prototype": {
+            "accepted": 2745,
+            "correct": 1531,
+            "mispairs": 0,
+            "wrong": 1214
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2695,
+            "correct": 1936,
+            "mispairs": 0,
+            "wrong": 759
+          },
+          "weighted_margin": {
+            "accepted": 2750,
+            "correct": 2731,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "interval_mixed_jitter_1": {
+          "robust_prototype": {
+            "accepted": 2745,
+            "correct": 1531,
+            "mispairs": 0,
+            "wrong": 1214
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2695,
+            "correct": 1936,
+            "mispairs": 0,
+            "wrong": 759
+          },
+          "weighted_margin": {
+            "accepted": 2750,
+            "correct": 2731,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "interval_mixed_jitter_2": {
+          "robust_prototype": {
+            "accepted": 2745,
+            "correct": 1531,
+            "mispairs": 0,
+            "wrong": 1214
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2695,
+            "correct": 1936,
+            "mispairs": 0,
+            "wrong": 759
+          },
+          "weighted_margin": {
+            "accepted": 2750,
+            "correct": 2731,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "interval_mixed_jitter_5": {
+          "robust_prototype": {
+            "accepted": 204,
+            "correct": 109,
+            "mispairs": 0,
+            "wrong": 95
+          },
+          "shrinkage_discriminant": {
+            "accepted": 197,
+            "correct": 139,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "weighted_margin": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "overlap": {
+          "robust_prototype": {
+            "accepted": 2989,
+            "correct": 1675,
+            "mispairs": 0,
+            "wrong": 1314
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2952,
+            "correct": 2108,
+            "mispairs": 0,
+            "wrong": 844
+          },
+          "weighted_margin": {
+            "accepted": 2991,
+            "correct": 2972,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "reconciled_jitter_0": {
+          "robust_prototype": {
+            "accepted": 3143,
+            "correct": 1771,
+            "mispairs": 0,
+            "wrong": 1372
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "reconciled_jitter_1": {
+          "robust_prototype": {
+            "accepted": 2798,
+            "correct": 1563,
+            "mispairs": 0,
+            "wrong": 1235
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2753,
+            "correct": 1982,
+            "mispairs": 0,
+            "wrong": 771
+          },
+          "weighted_margin": {
+            "accepted": 2810,
+            "correct": 2791,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "reconciled_jitter_2": {
+          "robust_prototype": {
+            "accepted": 2769,
+            "correct": 1542,
+            "mispairs": 0,
+            "wrong": 1227
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2721,
+            "correct": 1953,
+            "mispairs": 0,
+            "wrong": 768
+          },
+          "weighted_margin": {
+            "accepted": 2772,
+            "correct": 2753,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "reconciled_jitter_5": {
+          "robust_prototype": {
+            "accepted": 204,
+            "correct": 109,
+            "mispairs": 0,
+            "wrong": 95
+          },
+          "shrinkage_discriminant": {
+            "accepted": 197,
+            "correct": 139,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "weighted_margin": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "left_rows": 3597,
+      "right_rows": 3597
+    },
+    "dense_dropout": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "robust_prototype": {
+            "accepted": 1061,
+            "correct": 595,
+            "mispairs": 0,
+            "wrong": 466
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "exact_mixed_jitter_1": {
+          "robust_prototype": {
+            "accepted": 212,
+            "correct": 115,
+            "mispairs": 0,
+            "wrong": 97
+          },
+          "shrinkage_discriminant": {
+            "accepted": 212,
+            "correct": 154,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "weighted_margin": {
+            "accepted": 215,
+            "correct": 213,
+            "mispairs": 0,
+            "wrong": 2
+          }
+        },
+        "exact_mixed_jitter_2": {
+          "robust_prototype": {
+            "accepted": 151,
+            "correct": 91,
+            "mispairs": 0,
+            "wrong": 60
+          },
+          "shrinkage_discriminant": {
+            "accepted": 157,
+            "correct": 115,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "weighted_margin": {
+            "accepted": 156,
+            "correct": 154,
+            "mispairs": 0,
+            "wrong": 2
+          }
+        },
+        "exact_mixed_jitter_5": {
+          "robust_prototype": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "shrinkage_discriminant": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "weighted_margin": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "guarded_jitter_0": {
+          "robust_prototype": {
+            "accepted": 1061,
+            "correct": 595,
+            "mispairs": 0,
+            "wrong": 466
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "guarded_jitter_1": {
+          "robust_prototype": {
+            "accepted": 795,
+            "correct": 448,
+            "mispairs": 0,
+            "wrong": 347
+          },
+          "shrinkage_discriminant": {
+            "accepted": 788,
+            "correct": 575,
+            "mispairs": 0,
+            "wrong": 213
+          },
+          "weighted_margin": {
+            "accepted": 795,
+            "correct": 789,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "guarded_jitter_2": {
+          "robust_prototype": {
+            "accepted": 729,
+            "correct": 414,
+            "mispairs": 0,
+            "wrong": 315
+          },
+          "shrinkage_discriminant": {
+            "accepted": 724,
+            "correct": 525,
+            "mispairs": 0,
+            "wrong": 199
+          },
+          "weighted_margin": {
+            "accepted": 726,
+            "correct": 720,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "guarded_jitter_5": {
+          "robust_prototype": {
+            "accepted": 160,
+            "correct": 98,
+            "mispairs": 0,
+            "wrong": 62
+          },
+          "shrinkage_discriminant": {
+            "accepted": 158,
+            "correct": 124,
+            "mispairs": 0,
+            "wrong": 34
+          },
+          "weighted_margin": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "identity": {
+          "robust_prototype": {
+            "accepted": 1061,
+            "correct": 595,
+            "mispairs": 0,
+            "wrong": 466
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "interval_mixed_jitter_0": {
+          "robust_prototype": {
+            "accepted": 669,
+            "correct": 374,
+            "mispairs": 0,
+            "wrong": 295
+          },
+          "shrinkage_discriminant": {
+            "accepted": 664,
+            "correct": 481,
+            "mispairs": 0,
+            "wrong": 183
+          },
+          "weighted_margin": {
+            "accepted": 662,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "interval_mixed_jitter_1": {
+          "robust_prototype": {
+            "accepted": 669,
+            "correct": 374,
+            "mispairs": 0,
+            "wrong": 295
+          },
+          "shrinkage_discriminant": {
+            "accepted": 664,
+            "correct": 481,
+            "mispairs": 0,
+            "wrong": 183
+          },
+          "weighted_margin": {
+            "accepted": 662,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "interval_mixed_jitter_2": {
+          "robust_prototype": {
+            "accepted": 669,
+            "correct": 374,
+            "mispairs": 0,
+            "wrong": 295
+          },
+          "shrinkage_discriminant": {
+            "accepted": 664,
+            "correct": 481,
+            "mispairs": 0,
+            "wrong": 183
+          },
+          "weighted_margin": {
+            "accepted": 662,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "interval_mixed_jitter_5": {
+          "robust_prototype": {
+            "accepted": 160,
+            "correct": 98,
+            "mispairs": 0,
+            "wrong": 62
+          },
+          "shrinkage_discriminant": {
+            "accepted": 158,
+            "correct": 124,
+            "mispairs": 0,
+            "wrong": 34
+          },
+          "weighted_margin": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "overlap": {
+          "robust_prototype": {
+            "accepted": 1025,
+            "correct": 569,
+            "mispairs": 7,
+            "wrong": 456
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1016,
+            "correct": 736,
+            "mispairs": 6,
+            "wrong": 280
+          },
+          "weighted_margin": {
+            "accepted": 1029,
+            "correct": 1023,
+            "mispairs": 6,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_0": {
+          "robust_prototype": {
+            "accepted": 1061,
+            "correct": 595,
+            "mispairs": 0,
+            "wrong": 466
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_1": {
+          "robust_prototype": {
+            "accepted": 796,
+            "correct": 448,
+            "mispairs": 0,
+            "wrong": 348
+          },
+          "shrinkage_discriminant": {
+            "accepted": 789,
+            "correct": 576,
+            "mispairs": 0,
+            "wrong": 213
+          },
+          "weighted_margin": {
+            "accepted": 796,
+            "correct": 790,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_2": {
+          "robust_prototype": {
+            "accepted": 730,
+            "correct": 414,
+            "mispairs": 0,
+            "wrong": 316
+          },
+          "shrinkage_discriminant": {
+            "accepted": 725,
+            "correct": 526,
+            "mispairs": 0,
+            "wrong": 199
+          },
+          "weighted_margin": {
+            "accepted": 727,
+            "correct": 721,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_5": {
+          "robust_prototype": {
+            "accepted": 160,
+            "correct": 98,
+            "mispairs": 0,
+            "wrong": 62
+          },
+          "shrinkage_discriminant": {
+            "accepted": 158,
+            "correct": 124,
+            "mispairs": 0,
+            "wrong": 34
+          },
+          "weighted_margin": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "left_rows": 1812,
+      "right_rows": 2415
+    },
+    "mild_dropout": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "robust_prototype": {
+            "accepted": 2170,
+            "correct": 1232,
+            "mispairs": 0,
+            "wrong": 938
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "exact_mixed_jitter_1": {
+          "robust_prototype": {
+            "accepted": 383,
+            "correct": 223,
+            "mispairs": 0,
+            "wrong": 160
+          },
+          "shrinkage_discriminant": {
+            "accepted": 373,
+            "correct": 280,
+            "mispairs": 0,
+            "wrong": 93
+          },
+          "weighted_margin": {
+            "accepted": 390,
+            "correct": 387,
+            "mispairs": 0,
+            "wrong": 3
+          }
+        },
+        "exact_mixed_jitter_2": {
+          "robust_prototype": {
+            "accepted": 248,
+            "correct": 137,
+            "mispairs": 0,
+            "wrong": 111
+          },
+          "shrinkage_discriminant": {
+            "accepted": 244,
+            "correct": 173,
+            "mispairs": 0,
+            "wrong": 71
+          },
+          "weighted_margin": {
+            "accepted": 245,
+            "correct": 244,
+            "mispairs": 0,
+            "wrong": 1
+          }
+        },
+        "exact_mixed_jitter_5": {
+          "robust_prototype": {
+            "accepted": 65,
+            "correct": 30,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 60,
+            "correct": 38,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "weighted_margin": {
+            "accepted": 60,
+            "correct": 59,
+            "mispairs": 0,
+            "wrong": 1
+          }
+        },
+        "guarded_jitter_0": {
+          "robust_prototype": {
+            "accepted": 2170,
+            "correct": 1232,
+            "mispairs": 0,
+            "wrong": 938
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "guarded_jitter_1": {
+          "robust_prototype": {
+            "accepted": 1923,
+            "correct": 1089,
+            "mispairs": 0,
+            "wrong": 834
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1881,
+            "correct": 1344,
+            "mispairs": 0,
+            "wrong": 537
+          },
+          "weighted_margin": {
+            "accepted": 1928,
+            "correct": 1917,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "guarded_jitter_2": {
+          "robust_prototype": {
+            "accepted": 1863,
+            "correct": 1045,
+            "mispairs": 0,
+            "wrong": 818
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1812,
+            "correct": 1283,
+            "mispairs": 0,
+            "wrong": 529
+          },
+          "weighted_margin": {
+            "accepted": 1862,
+            "correct": 1851,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "guarded_jitter_5": {
+          "robust_prototype": {
+            "accepted": 307,
+            "correct": 175,
+            "mispairs": 0,
+            "wrong": 132
+          },
+          "shrinkage_discriminant": {
+            "accepted": 305,
+            "correct": 220,
+            "mispairs": 0,
+            "wrong": 85
+          },
+          "weighted_margin": {
+            "accepted": 305,
+            "correct": 301,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "identity": {
+          "robust_prototype": {
+            "accepted": 2170,
+            "correct": 1232,
+            "mispairs": 0,
+            "wrong": 938
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "interval_mixed_jitter_0": {
+          "robust_prototype": {
+            "accepted": 1830,
+            "correct": 1024,
+            "mispairs": 0,
+            "wrong": 806
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1784,
+            "correct": 1264,
+            "mispairs": 0,
+            "wrong": 520
+          },
+          "weighted_margin": {
+            "accepted": 1830,
+            "correct": 1819,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "interval_mixed_jitter_1": {
+          "robust_prototype": {
+            "accepted": 1830,
+            "correct": 1024,
+            "mispairs": 0,
+            "wrong": 806
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1784,
+            "correct": 1264,
+            "mispairs": 0,
+            "wrong": 520
+          },
+          "weighted_margin": {
+            "accepted": 1830,
+            "correct": 1819,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "interval_mixed_jitter_2": {
+          "robust_prototype": {
+            "accepted": 1830,
+            "correct": 1024,
+            "mispairs": 0,
+            "wrong": 806
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1784,
+            "correct": 1264,
+            "mispairs": 0,
+            "wrong": 520
+          },
+          "weighted_margin": {
+            "accepted": 1830,
+            "correct": 1819,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "interval_mixed_jitter_5": {
+          "robust_prototype": {
+            "accepted": 249,
+            "correct": 147,
+            "mispairs": 1,
+            "wrong": 102
+          },
+          "shrinkage_discriminant": {
+            "accepted": 251,
+            "correct": 185,
+            "mispairs": 1,
+            "wrong": 66
+          },
+          "weighted_margin": {
+            "accepted": 251,
+            "correct": 247,
+            "mispairs": 1,
+            "wrong": 4
+          }
+        },
+        "overlap": {
+          "robust_prototype": {
+            "accepted": 2065,
+            "correct": 1164,
+            "mispairs": 3,
+            "wrong": 901
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2008,
+            "correct": 1428,
+            "mispairs": 3,
+            "wrong": 580
+          },
+          "weighted_margin": {
+            "accepted": 2053,
+            "correct": 2041,
+            "mispairs": 2,
+            "wrong": 12
+          }
+        },
+        "reconciled_jitter_0": {
+          "robust_prototype": {
+            "accepted": 2170,
+            "correct": 1232,
+            "mispairs": 0,
+            "wrong": 938
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "reconciled_jitter_1": {
+          "robust_prototype": {
+            "accepted": 1924,
+            "correct": 1089,
+            "mispairs": 0,
+            "wrong": 835
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1882,
+            "correct": 1345,
+            "mispairs": 0,
+            "wrong": 537
+          },
+          "weighted_margin": {
+            "accepted": 1929,
+            "correct": 1918,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "reconciled_jitter_2": {
+          "robust_prototype": {
+            "accepted": 1864,
+            "correct": 1045,
+            "mispairs": 0,
+            "wrong": 819
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1813,
+            "correct": 1284,
+            "mispairs": 0,
+            "wrong": 529
+          },
+          "weighted_margin": {
+            "accepted": 1863,
+            "correct": 1852,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "reconciled_jitter_5": {
+          "robust_prototype": {
+            "accepted": 308,
+            "correct": 175,
+            "mispairs": 1,
+            "wrong": 133
+          },
+          "shrinkage_discriminant": {
+            "accepted": 306,
+            "correct": 220,
+            "mispairs": 1,
+            "wrong": 86
+          },
+          "weighted_margin": {
+            "accepted": 306,
+            "correct": 301,
+            "mispairs": 1,
+            "wrong": 5
+          }
+        }
+      },
+      "left_rows": 2885,
+      "right_rows": 3086
+    }
+  },
+  "robust_prototype_cutoff": 0.012055325598546038,
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925,
+  "weighted_margin_cutoff": 69,
+  "weights": [
+    3,
+    1,
+    2
+  ]
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 111,
+  "cycle_count": 112,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T185321Z",
-    "scheduled_for_utc": "2026-12-18T18:53:21Z",
-    "title": "Bounded hidden-layer model on frozen held letters",
+    "cycle_id": "STB-FM-0006-20261218T192321Z",
+    "scheduled_for_utc": "2026-12-18T19:23:21Z",
+    "title": "Median prototype comparator on frozen letter pairs",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T185321Z.json",
-    "sha256": "415d25e805c32ec3432076c46c6d8eb457875634114d80fd23c95294c5616d7c"
+    "path": "research/cycles/STB-FM-0006-20261218T192321Z.json",
+    "sha256": "048ad6a9797a3c1880c24da58f0981665d14441f6b6ca11c2b34264fa7c3a66b"
   },
   "cycles": [
     {
@@ -899,6 +899,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T185321Z.json",
       "sha256": "415d25e805c32ec3432076c46c6d8eb457875634114d80fd23c95294c5616d7c"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T192321Z",
+      "scheduled_for_utc": "2026-12-18T19:23:21Z",
+      "title": "Median prototype comparator on frozen letter pairs",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T192321Z.json",
+      "sha256": "048ad6a9797a3c1880c24da58f0981665d14441f6b6ca11c2b34264fa7c3a66b"
     }
   ],
   "historical_anchors": {
@@ -1563,6 +1571,18 @@
       "size_bytes": 33232,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-bounded-mlp-20261218/SHA256SUMS",
       "manifest_sha256": "fa58fa9123b8b1320eb35287d00bfcd01dc15de241160a9838b815e522a17eda",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Median prototype comparator on frozen letter pairs",
+      "related_cycle_id": "STB-FM-0006-20261218T192321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-robust-prototype-20261218.zip",
+      "sha256": "2e1f7f2a8b4f4da83e633a50b98d358135ee529acf8686c05d459271b6bc944b",
+      "size_bytes": 34229,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-robust-prototype-20261218/SHA256SUMS",
+      "manifest_sha256": "3e74419bd7a09ec93dc5a957a656b01e4274cb6154c1a455018a99571347180b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
