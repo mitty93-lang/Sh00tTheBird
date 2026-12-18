@@ -1,0 +1,31 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T045321Z",
+  "scheduled_for_utc": "2026-12-18T04:53:21Z",
+  "title": "Reciprocal unique overlap joins under missing view records",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T04:51:41.611134+00:00",
+  "result": "On exact pinned UCI held data, complete overlap uniqueness joins 3424 with no identity errors; deterministic separate record dropout leaves 2351 overlap joins with 3 mispairs and 1171 with 7. Fixture identity yields 2471 and 1213 correct-identity pairs. This measures controlled record loss, not deployment or identity authentication. Clean exact refit and no weights/default promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "independent_dropout_oracle_cases": 4096,
+    "complete_overlap_pairs": 3424,
+    "mild_overlap_pairs": 2351,
+    "mild_overlap_mispairs": 3,
+    "dense_overlap_pairs": 1171,
+    "dense_overlap_mispairs": 7,
+    "mild_id_pairs": 2471,
+    "dense_id_pairs": 1213
+  },
+  "evidence_report_sha256": "e38822c199b23a8a1388efadf83f99291868a35c62bd8858ffc1495d73702521",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 82,
+  "cycle_count": 83,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T042321Z",
-    "scheduled_for_utc": "2026-12-18T04:23:21Z",
-    "title": "Descriptor pairing identity under overlap collisions",
+    "cycle_id": "STB-FM-0006-20261218T045321Z",
+    "scheduled_for_utc": "2026-12-18T04:53:21Z",
+    "title": "Reciprocal unique overlap joins under missing view records",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T042321Z.json",
-    "sha256": "bd91fdeb4320ea06b0bc32d5df6c2322fd36839bb1d5ea28e05e50d736b6af58"
+    "path": "research/cycles/STB-FM-0006-20261218T045321Z.json",
+    "sha256": "5570a8957ecab0fb428d3c9924c369b6a1ad6702aa0694984ffe56e2b2f9053d"
   },
   "cycles": [
     {
@@ -667,6 +667,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T042321Z.json",
       "sha256": "bd91fdeb4320ea06b0bc32d5df6c2322fd36839bb1d5ea28e05e50d736b6af58"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T045321Z",
+      "scheduled_for_utc": "2026-12-18T04:53:21Z",
+      "title": "Reciprocal unique overlap joins under missing view records",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T045321Z.json",
+      "sha256": "5570a8957ecab0fb428d3c9924c369b6a1ad6702aa0694984ffe56e2b2f9053d"
     }
   ],
   "historical_anchors": {
@@ -983,6 +991,18 @@
       "size_bytes": 7139,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-pairing-identity-20261218/SHA256SUMS",
       "manifest_sha256": "91cc50af92e54dd0a0a78f3db31804c23567e1ecb3ab04fc2a37398e8e406625",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Reciprocal unique overlap joins under missing view records",
+      "related_cycle_id": "STB-FM-0006-20261218T045321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-sparse-view-join-20261218.zip",
+      "sha256": "343ad6a5d89e942d61a95d3740d4c0891359833efff45b1ec03043171aac7fd3",
+      "size_bytes": 7262,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-sparse-view-join-20261218/SHA256SUMS",
+      "manifest_sha256": "9c2440f8cf55c4565327f99fe9f6c64e7bb281361b7b14cc274b1cd198d4cb5e",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
