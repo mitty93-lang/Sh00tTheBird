@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T175321Z",
+  "scheduled_for_utc": "2026-12-18T17:53:21Z",
+  "title": "Regularized quadratic discriminant on frozen held letters",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T17:50:09.917053+00:00",
+  "result": "New QDA regularization 0.2 with separate development calibration. Held dense jitter2 406 correct/327 wrong versus LDA 525/199 and weighted trees 720/6. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dev_rows": 2146,
+    "fit_rows": 12925,
+    "dense_jitter2_qda_correct": 406,
+    "dense_jitter2_qda_wrong": 327,
+    "clean_qda_correct": 1764,
+    "clean_qda_wrong": 1392
+  },
+  "evidence_report_sha256": "383d2197049e0f4a8ee19f387d3e5a28143698bea4f4e28ad7b2d19aca32732f",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

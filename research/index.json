@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 108,
+  "cycle_count": 109,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T172321Z",
-    "scheduled_for_utc": "2026-12-18T17:23:21Z",
-    "title": "Second-order logistic versus linear and weighted letter baselines",
+    "cycle_id": "STB-FM-0006-20261218T175321Z",
+    "scheduled_for_utc": "2026-12-18T17:53:21Z",
+    "title": "Regularized quadratic discriminant on frozen held letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T172321Z.json",
-    "sha256": "b484dbe2a9456529dedc654cab1634d1b83b2c24dcf961bfb2a0e4dd400a5ccc"
+    "path": "research/cycles/STB-FM-0006-20261218T175321Z.json",
+    "sha256": "17157fb15b1e0e123e5e17b67f5c08ea681e9aa3650f0e2054a79c7cc36dfced"
   },
   "cycles": [
     {
@@ -875,6 +875,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T172321Z.json",
       "sha256": "b484dbe2a9456529dedc654cab1634d1b83b2c24dcf961bfb2a0e4dd400a5ccc"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T175321Z",
+      "scheduled_for_utc": "2026-12-18T17:53:21Z",
+      "title": "Regularized quadratic discriminant on frozen held letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T175321Z.json",
+      "sha256": "17157fb15b1e0e123e5e17b67f5c08ea681e9aa3650f0e2054a79c7cc36dfced"
     }
   ],
   "historical_anchors": {
@@ -1503,6 +1511,18 @@
       "size_bytes": 31088,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-quadratic-logistic-20261218/SHA256SUMS",
       "manifest_sha256": "2f309901301ab5e8a5beb7340b7571b6c46aa6ba7a3d97c8cd5c5215071300a8",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Regularized quadratic discriminant on frozen held letters",
+      "related_cycle_id": "STB-FM-0006-20261218T175321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-regularized-qda-20261218.zip",
+      "sha256": "b91b1e36915ba792a15d171533c7bb5c05a8a84a582245db9bc27a2bff9c4200",
+      "size_bytes": 31663,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-regularized-qda-20261218/SHA256SUMS",
+      "manifest_sha256": "3caab5e9472fd8469d1747066850daac4ecf5544c271a290789c317dea29bdbd",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
