@@ -32,6 +32,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Coupled terminal reopening certificate](research/artifacts/stb-fm-0006-coupled-reopening-20261218/README.md) ([download](research/artifacts/stb-fm-0006-coupled-reopening-20261218.zip)): reachable outcomes and exact witness histories.
 - [Fresh tree descriptor-loss transfer](research/artifacts/stb-fm-0006-letter-tree-transfer-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-tree-transfer-20261218.zip)): matched training comparison on exact pinned UCI data.
 - [Known-layout letter specialist](research/artifacts/stb-fm-0006-letter-layout-specialist-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-layout-specialist-20261218.zip)): matched exact-layout training evidence on held UCI rows.
+- [Cross-layout specialist routing](research/artifacts/stb-fm-0006-letter-cross-layout-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-cross-layout-20261218.zip)): exact held matrix for correct and deliberately mismatched specialist dispatch.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

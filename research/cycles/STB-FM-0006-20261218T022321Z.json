@@ -1,0 +1,30 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T022321Z",
+  "scheduled_for_utc": "2026-12-18T02:23:21Z",
+  "title": "Matched held letter cross-layout specialist routing",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement reported independently",
+  "measurement_result_written_at_utc": "2026-12-18T02:23:00.770420+00:00",
+  "result": "Paired held known layouts A,B give correct matrix [3204,589;608,3357] by actual layout and forced specialist. Complete baseline 3438. Both trained only on the same exact grouped training rows; wrong routing solely an offline diagnostic. No held selection, population generalization, defaults or weights promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "actual_A.served_A.correct": 3204,
+    "actual_A.served_B.correct": 589,
+    "actual_B.served_A.correct": 608,
+    "actual_B.served_B.correct": 3357,
+    "train_rows": 12925,
+    "held_rows": 3597,
+    "independent_routing_masks": 65536,
+    "clean_correct": 3438
+  },
+  "evidence_report_sha256": "6be246f1835038d97b0f6474f2d5e44fde74c67e5bb1de4c9f3c06f1d0a1c77a",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original matched offline training, aggregate cross-layout matrix and routing tests"
+}

@@ -1,0 +1,33 @@
+{
+  "clean_correct": 3438,
+  "correct_matrix_by_actual_then_assumed": {
+    "A": {
+      "A": 3204,
+      "B": 589
+    },
+    "B": {
+      "A": 608,
+      "B": 3357
+    }
+  },
+  "held_rows": 3597,
+  "layouts": {
+    "A": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "B": [
+      0,
+      5,
+      10,
+      15
+    ]
+  },
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925,
+  "unused_dev_rows": 2146
+}

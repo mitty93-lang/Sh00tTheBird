@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 77,
+  "cycle_count": 78,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T015321Z",
-    "scheduled_for_utc": "2026-12-18T01:53:21Z",
-    "title": "Known-layout letter specialist on the matched held split",
+    "cycle_id": "STB-FM-0006-20261218T022321Z",
+    "scheduled_for_utc": "2026-12-18T02:23:21Z",
+    "title": "Matched held letter cross-layout specialist routing",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T015321Z.json",
-    "sha256": "12bec2ee43c776c7d27858ec33ccdb07c885e6cda5c0e6b892ba8d2b1521a997"
+    "path": "research/cycles/STB-FM-0006-20261218T022321Z.json",
+    "sha256": "fddc837bb5a34d92a7c8638ed189d577b03d6942065da96c13d8cd3796a93de0"
   },
   "cycles": [
     {
@@ -627,6 +627,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T015321Z.json",
       "sha256": "12bec2ee43c776c7d27858ec33ccdb07c885e6cda5c0e6b892ba8d2b1521a997"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T022321Z",
+      "scheduled_for_utc": "2026-12-18T02:23:21Z",
+      "title": "Matched held letter cross-layout specialist routing",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T022321Z.json",
+      "sha256": "fddc837bb5a34d92a7c8638ed189d577b03d6942065da96c13d8cd3796a93de0"
     }
   ],
   "historical_anchors": {
@@ -883,6 +891,18 @@
       "size_bytes": 4595,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-layout-specialist-20261218/SHA256SUMS",
       "manifest_sha256": "b992e2c72ec7ba5f8f3ca723c77b1bbb4f188a7f3d133e8bbfbebde95e7e6726",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Matched held letter cross-layout specialist routing",
+      "related_cycle_id": "STB-FM-0006-20261218T022321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-cross-layout-20261218.zip",
+      "sha256": "0c371e0897eebabbe659df88a502fffb726adef0bf60144314756ba82a6def06",
+      "size_bytes": 4723,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-cross-layout-20261218/SHA256SUMS",
+      "manifest_sha256": "01f92c07e3a873f4254e680920bf91d9ba7b50270ee08e7d2f56bf6c6e53caea",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
