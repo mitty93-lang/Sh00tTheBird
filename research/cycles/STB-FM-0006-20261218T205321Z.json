@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T205321Z",
+  "scheduled_for_utc": "2026-12-18T20:53:21Z",
+  "title": "Full covariance class mixtures on pinned held letter views",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T20:55:06.914085+00:00",
+  "result": "Matched four-component full-vs-diagonal covariance. Dense jitter2 716/6 vs diagonal 597/137 and weighted 720/6. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "fit_rows": 12925,
+    "dev_rows": 2146,
+    "dense_full_correct": 716,
+    "dense_full_wrong": 6,
+    "clean_full_correct": 3093,
+    "clean_full_wrong": 33
+  },
+  "evidence_report_sha256": "8437d7044f923c2b28df3dc185fe772bc2cfb391c7adc3ea2bc27837e91cba35",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

@@ -1,0 +1,114 @@
+"""Fresh fixed clean model; measure synthetic mispairing of exact held letter descriptors."""
+import argparse,hashlib,json,zipfile
+from pathlib import Path
+import numpy as np
+import sklearn
+from sklearn.ensemble import ExtraTreesClassifier
+from transfer import PIN,grouped
+from cross_layout import LAYOUTS,project
+from pairing import union
+from sparse_join import unique_pairs
+from window import window_rows
+from interval import unique_interval
+from calibrate import blocks
+from adaptive import blocks as adaptive_blocks
+from mixed import blocks as mixed_blocks
+from jitter import blocks as jitter_blocks
+from reconcile import reconcile
+from collision import guarded
+from audit_votes import accepts,support
+from vote_calibrate import calibrate
+from fusion import fused,threshold
+from weighted import choose,infer
+from margin import margin
+from normalized import normalized
+from floor_vote import floor_vote
+from rival import rival_gap
+from stacking import folds,features,fit as fit_stack
+from blend import blend
+from forest import make_forest,gaps
+from forest_full import full_forest
+from histogram import fit as fit_histogram
+from lda import fit as fit_lda
+from full_mix import fit as fit_poly
+def run(src):
+    if hashlib.sha256(src.read_bytes()).hexdigest()!=PIN:raise ValueError('original corpus pin mismatch')
+    with zipfile.ZipFile(src) as z:raw=z.read('letter-recognition.data')
+    rows=[(ord(c[0])-65,*map(int,c[1:])) for c in (l.split(',') for l in raw.decode().splitlines() if l)]
+    train,dev,held=grouped(rows);assert (len(train),len(dev),len(held))==(12925,2146,3597)
+    x=np.asarray([rows[i][1:] for i in train],dtype=np.float32)/15
+    clean=ExtraTreesClassifier(n_estimators=48,min_samples_leaf=1,random_state=12321,n_jobs=1).fit(np.column_stack((x,np.ones_like(x))),[rows[i][0] for i in train])
+    specialists={m:ExtraTreesClassifier(n_estimators=48,min_samples_leaf=1,random_state=12321,n_jobs=1)
+                 .fit(project(x,(),mask),[rows[i][0] for i in train]) for m,mask in LAYOUTS.items()}
+    def view(row,mode):return [None if j in LAYOUTS[mode] else v for j,v in enumerate(row)]
+    attributes=[rows[i][1:] for i in held];labels=[rows[i][0] for i in held]
+    a=[view(row,'A') for row in attributes];b=[view(row,'B') for row in attributes]
+    overlap=tuple(sorted(set(range(16))-set(LAYOUTS['A'])-set(LAYOUTS['B'])))
+    keys=[tuple(r[j] for j in overlap) for r in attributes]
+    h=np.asarray(attributes,dtype=np.float32)/15
+    specialists_labels={m:specialists[m].predict(project(h,(),mask)) for m,mask in LAYOUTS.items()}
+    d=np.asarray([rows[i][1:] for i in dev],dtype=np.float32)/15
+    dp=clean.predict(np.column_stack((d,np.ones_like(d))))
+    da,db=[specialists[m].predict(project(d,(),LAYOUTS[m])) for m in ('A','B')]
+    global_q,class_q=calibrate([(int(p),support(p,a,b),int(p==rows[i][0]))
+                               for p,a,b,i in zip(dp,da,db,dev)],range(26))
+    def counts(model,matrix):return np.rint(model.predict_proba(matrix)*48).astype(int)
+    hp={m:counts(specialists[m],project(h,(),LAYOUTS[m])) for m in ('A','B')}
+    dv=[counts(clean,np.column_stack((d,np.ones_like(d)))),
+        *[counts(specialists[m],project(d,(),LAYOUTS[m])) for m in ('A','B')]]
+    nref=sum(support(p,a,b)==3 for p,a,b in zip(dp,da,db))
+    d_vectors=[[v[i].tolist() for v in dv] for i in range(len(dev))]
+    weight,loss=choose(d_vectors,[rows[i][0] for i in dev])
+    mc=threshold([margin(v,weight)[1] for v in d_vectors],nref)
+    lda=fit_lda(x,[rows[i][0] for i in train])
+    _,ld=gaps(lda.predict_proba(d))
+    lc=threshold(ld.tolist(),nref)
+    poly=fit_poly(x,[rows[i][0] for i in train])
+    _,pd=gaps(poly.predict_proba(d))
+    pc=threshold(pd.tolist(),nref)
+    out={}
+    for name,lmod,rmod in [('complete',None,None),('mild_dropout',5,7),('dense_dropout',2,3)]:
+        left=[i for i,rowid in enumerate(held) if lmod is None or rowid%lmod!=0]
+        right=[i for i,rowid in reversed(list(enumerate(held))) if rmod is None or rowid%rmod!=1]
+        candidates={'overlap':unique_pairs([(i,keys[i]) for i in left],[(i,keys[i]) for i in right]),
+                    'identity':unique_pairs([(i,held[i]) for i in left],[(i,held[i]) for i in right])}
+        # Fixed per-record deterministic time perturbation; never fits to labels.
+        for magnitude in (0,1,2,5):
+            lv=[(held[i]//64,(i,keys[i],held[i])) for i in left]
+            rv=[(held[i]//64,(i,keys[i],held[i]+(17,-24)[(held[i]%64)//32]+
+                 ((held[i]*7)%(magnitude*2+1)-magnitude))) for i in right]
+            exact=mixed_blocks(lv,rv)
+            interval=jitter_blocks(lv,rv)
+            candidates[f'exact_mixed_jitter_{magnitude}']=exact
+            candidates[f'interval_mixed_jitter_{magnitude}']=interval
+            candidates[f'reconciled_jitter_{magnitude}']=reconcile(exact,interval)
+            candidates[f'guarded_jitter_{magnitude}']=guarded(exact,interval,
+                [(i,(g,k)) for g,(i,k,t) in lv],[(i,(g,k)) for g,(i,k,t) in rv])
+        report={}
+        for k,pairs in candidates.items():
+            values=[union(a[i],b[j],'strict',held[i],held[j]) for i,j in pairs]
+            x2=np.asarray(values,dtype=np.float32)/15
+            baseline=[];compare=[]
+            if values:
+                cp=counts(clean,np.column_stack((x2,np.ones_like(x2))))
+                for v,(i,j) in zip(cp,pairs):
+                    p,q=margin([v.tolist(),hp['A'][i].tolist(),hp['B'][j].tolist()],weight)
+                    if q>=mc:baseline.append((p,i,j))
+                kk,gg=gaps(lda.predict_proba(x2))
+                compare=[(int(lda.classes_[z]),i,j) for z,g,(i,j) in zip(kk,gg,pairs) if g>=lc]
+            def stats(tx):
+                correct=sum(p==labels[i] for p,i,j in tx)
+                return dict(accepted=len(tx),correct=correct,wrong=len(tx)-correct,mispairs=sum(i!=j for p,i,j in tx))
+            mixed=[]
+            if values:
+                pk,pg=gaps(poly.predict_proba(x2))
+                mixed=[(int(poly.classes_[z]),i,j) for z,g,(i,j) in zip(pk,pg,pairs) if g>=pc]
+            report[k]=dict(weighted_margin=stats(baseline),shrinkage_discriminant=stats(compare),full_mixture=stats(mixed))
+        out[name]=dict(left_rows=len(left),right_rows=len(right),joins=report)
+    control=out['complete']['joins']['guarded_jitter_0']['weighted_margin']
+    assert control['correct']==3132 and control['wrong']==20
+    return dict(source_sha256=PIN,train_rows=len(train),dev_rows=len(dev),held_rows=len(held),
+                weighted_margin_cutoff=mc,weights=weight,discriminant_cutoff=lc,full_mixture_cutoff=pc,measurements=out)
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('archive',type=Path)
+    print(json.dumps(run(p.parse_args().archive),sort_keys=True,indent=2))

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 114,
+  "cycle_count": 115,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T202321Z",
-    "scheduled_for_utc": "2026-12-18T20:23:21Z",
-    "title": "Diagonal class density mixture on frozen held letters",
+    "cycle_id": "STB-FM-0006-20261218T205321Z",
+    "scheduled_for_utc": "2026-12-18T20:53:21Z",
+    "title": "Full covariance class mixtures on pinned held letter views",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T202321Z.json",
-    "sha256": "64237ff66e173c2e2ed6483c1a638b451b39786a1b49ddd0ffa1bd40902099ec"
+    "path": "research/cycles/STB-FM-0006-20261218T205321Z.json",
+    "sha256": "fa47090bb2f8c2afb2bac7976f765dd8030c48b2838582c5e71a5e47724edf10"
   },
   "cycles": [
     {
@@ -923,6 +923,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T202321Z.json",
       "sha256": "64237ff66e173c2e2ed6483c1a638b451b39786a1b49ddd0ffa1bd40902099ec"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T205321Z",
+      "scheduled_for_utc": "2026-12-18T20:53:21Z",
+      "title": "Full covariance class mixtures on pinned held letter views",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T205321Z.json",
+      "sha256": "fa47090bb2f8c2afb2bac7976f765dd8030c48b2838582c5e71a5e47724edf10"
     }
   ],
   "historical_anchors": {
@@ -1623,6 +1631,18 @@
       "size_bytes": 36092,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-diagonal-mixture-20261218/SHA256SUMS",
       "manifest_sha256": "2140f1957757e7b22317ace6beab0be40072901be26bba35e91152dfcb4000ac",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Full covariance class mixtures on pinned held letter views",
+      "related_cycle_id": "STB-FM-0006-20261218T205321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-full-covariance-mixture-20261218.zip",
+      "sha256": "a290073a9568eafb764eba32ba4b6b3572aad5b1e9d844cf3808d0dce4e33734",
+      "size_bytes": 37081,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-full-covariance-mixture-20261218/SHA256SUMS",
+      "manifest_sha256": "26324c364b6b279fc25741f12e4d8d088ced370b36d96b9919d5c91b8cff7686",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
