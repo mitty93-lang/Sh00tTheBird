@@ -28,6 +28,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Nested descriptor-loss ladder](research/artifacts/stb-fm-0006-letter-loss-ladder-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-loss-ladder-20261217.zip)): measured admission continuity under increasing missingness.
 - [Prefix-causal re-admission](research/artifacts/stb-fm-0006-letter-prefix-reopen-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-prefix-reopen-20261217.zip)): frozen matched continuation for nested letter-descriptor loss.
 - [Matched terminal path-order audit](research/artifacts/stb-fm-0006-letter-path-order-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-path-order-20261217.zip)): test whether prior losses change terminal admissions.
+- [Terminal reopening certificate](research/artifacts/stb-fm-0006-reopening-certificate-20261218/README.md) ([download](research/artifacts/stb-fm-0006-reopening-certificate-20261218.zip)): exact finite-state verification against the published guard.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

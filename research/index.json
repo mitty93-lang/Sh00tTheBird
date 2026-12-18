@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 73,
+  "cycle_count": 74,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261217T235321Z",
-    "scheduled_for_utc": "2026-12-17T23:53:21Z",
-    "title": "Matched-terminal path-order sensitivity for causal reopening",
+    "cycle_id": "STB-FM-0006-20261218T002321Z",
+    "scheduled_for_utc": "2026-12-18T00:23:21Z",
+    "title": "Exact terminal outcome certificate for causal reopening",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261217T235321Z.json",
-    "sha256": "b43bae6682f57c09767c41a6024b900e9abf8ed83be2cbbcf98eb89aa96b685a"
+    "path": "research/cycles/STB-FM-0006-20261218T002321Z.json",
+    "sha256": "b0c3e2fdeda4f9289ad3464c2279fdf8c4a1b9825dd9cf445f84d8a9149f46a5"
   },
   "cycles": [
     {
@@ -595,6 +595,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261217T235321Z.json",
       "sha256": "b43bae6682f57c09767c41a6024b900e9abf8ed83be2cbbcf98eb89aa96b685a"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T002321Z",
+      "scheduled_for_utc": "2026-12-18T00:23:21Z",
+      "title": "Exact terminal outcome certificate for causal reopening",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T002321Z.json",
+      "sha256": "b0c3e2fdeda4f9289ad3464c2279fdf8c4a1b9825dd9cf445f84d8a9149f46a5"
     }
   ],
   "historical_anchors": {
@@ -803,6 +811,18 @@
       "size_bytes": 8580,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-path-order-20261217/SHA256SUMS",
       "manifest_sha256": "d2c9a847757952f2d7017fd35aca2af5d2ff86ce5a3cf000d6d09df4e57b1d76",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Exact terminal outcome certificate for causal reopening",
+      "related_cycle_id": "STB-FM-0006-20261218T002321Z",
+      "path": "research/artifacts/stb-fm-0006-reopening-certificate-20261218.zip",
+      "sha256": "e925071323b80b2915f4cfe0f6d5925a13ce7f6fee26d78a81f982a023916948",
+      "size_bytes": 2603,
+      "manifest_path": "research/artifacts/stb-fm-0006-reopening-certificate-20261218/SHA256SUMS",
+      "manifest_sha256": "aecccbe8b291da0ce4113e6adea1049e0c82f702586b9cf380b8a08bc998c453",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

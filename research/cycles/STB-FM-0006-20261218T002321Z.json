@@ -1,0 +1,23 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T002321Z",
+  "scheduled_for_utc": "2026-12-18T00:23:21Z",
+  "title": "Exact terminal outcome certificate for causal reopening",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal schedule slot; exact program verification timestamp recorded separately",
+  "verification_evidence_written_at_utc": "2026-12-18T00:22:46.859887+00:00",
+  "result": "Finite-state certificate returns exactly possible terminal admissions for independent stage option sets; matched full-path enumeration on 16,807 synthetic matrices with exact published guard. No model inference, corpus, weights or new measured holdout. Real path couplings may make some enumerated possibilities impossible.",
+  "public_source_reference": "https://github.com/mitty93-lang/Sh00tTheBird/commit/ab220c1003ce62892908bfaced8ee1be953f60ff",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "synthetic_stage_matrices": 16807
+  },
+  "evidence_report_sha256": "3fc77dbc535517e0e16e0e6ed7fd845e4bf6ad9af3decd916c517c735ccd2ed0",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "certificate source, exact public guard reference, synthetic oracle and aggregate test count"
+}
