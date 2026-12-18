@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 98,
+  "cycle_count": 99,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T122321Z",
-    "scheduled_for_utc": "2026-12-18T12:23:21Z",
-    "title": "Normalized top-two confidence margin on frozen letter views",
+    "cycle_id": "STB-FM-0006-20261218T125321Z",
+    "scheduled_for_utc": "2026-12-18T12:53:21Z",
+    "title": "Minimum-view support qualification for held letter estimates",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T122321Z.json",
-    "sha256": "229c1fdf87729270b2544b0eb5239461da8ee5b15e78383316531a23805793bf"
+    "path": "research/cycles/STB-FM-0006-20261218T125321Z.json",
+    "sha256": "2ad102010859f545581650e445517b295603d36c4437aec82611fed22763ef55"
   },
   "cycles": [
     {
@@ -795,6 +795,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T122321Z.json",
       "sha256": "229c1fdf87729270b2544b0eb5239461da8ee5b15e78383316531a23805793bf"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T125321Z",
+      "scheduled_for_utc": "2026-12-18T12:53:21Z",
+      "title": "Minimum-view support qualification for held letter estimates",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T125321Z.json",
+      "sha256": "2ad102010859f545581650e445517b295603d36c4437aec82611fed22763ef55"
     }
   ],
   "historical_anchors": {
@@ -1303,6 +1311,18 @@
       "size_bytes": 25718,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-normalized-margin-20261218/SHA256SUMS",
       "manifest_sha256": "88697cd4418e35fad9317ce23bfdade5d5aac03bcf07c7e70d683d2c5324c584",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Minimum-view support qualification for held letter estimates",
+      "related_cycle_id": "STB-FM-0006-20261218T125321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-minimum-view-support-20261218.zip",
+      "sha256": "a62aea01117c1c6c8dc05e250b1b7321e311dcbf21e5f396052cb803ad7d319d",
+      "size_bytes": 27104,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-minimum-view-support-20261218/SHA256SUMS",
+      "manifest_sha256": "f78aa5d3b6152ff5cc7227b5e55e9fa7342cd6c570b3a1922cec5fd8fc780ce5",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
