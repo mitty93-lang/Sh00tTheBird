@@ -64,6 +64,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Shrinkage linear discriminant versus frozen letter weighted margin](research/artifacts/stb-fm-0006-letter-shrinkage-discriminant-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-shrinkage-discriminant-20261218.zip)): measured research evidence.
 - [Second-order logistic versus linear and weighted letter baselines](research/artifacts/stb-fm-0006-letter-quadratic-logistic-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-quadratic-logistic-20261218.zip)): measured research evidence.
 - [Regularized quadratic discriminant on frozen held letters](research/artifacts/stb-fm-0006-letter-regularized-qda-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-regularized-qda-20261218.zip)): measured research evidence.
+- [Fixed random Fourier feature fit on held letters](research/artifacts/stb-fm-0006-letter-random-fourier-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-random-fourier-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

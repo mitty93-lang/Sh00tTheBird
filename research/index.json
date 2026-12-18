@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 109,
+  "cycle_count": 110,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T175321Z",
-    "scheduled_for_utc": "2026-12-18T17:53:21Z",
-    "title": "Regularized quadratic discriminant on frozen held letters",
+    "cycle_id": "STB-FM-0006-20261218T182321Z",
+    "scheduled_for_utc": "2026-12-18T18:23:21Z",
+    "title": "Fixed random Fourier feature fit on held letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T175321Z.json",
-    "sha256": "17157fb15b1e0e123e5e17b67f5c08ea681e9aa3650f0e2054a79c7cc36dfced"
+    "path": "research/cycles/STB-FM-0006-20261218T182321Z.json",
+    "sha256": "3fc6a09dd60d30fa6756fd3ff5258601d8d940aa4f32cedc5f8503c5a6573c3f"
   },
   "cycles": [
     {
@@ -883,6 +883,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T175321Z.json",
       "sha256": "17157fb15b1e0e123e5e17b67f5c08ea681e9aa3650f0e2054a79c7cc36dfced"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T182321Z",
+      "scheduled_for_utc": "2026-12-18T18:23:21Z",
+      "title": "Fixed random Fourier feature fit on held letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T182321Z.json",
+      "sha256": "3fc6a09dd60d30fa6756fd3ff5258601d8d940aa4f32cedc5f8503c5a6573c3f"
     }
   ],
   "historical_anchors": {
@@ -1523,6 +1531,18 @@
       "size_bytes": 31663,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-regularized-qda-20261218/SHA256SUMS",
       "manifest_sha256": "3caab5e9472fd8469d1747066850daac4ecf5544c271a290789c317dea29bdbd",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Fixed random Fourier feature fit on held letters",
+      "related_cycle_id": "STB-FM-0006-20261218T182321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-random-fourier-20261218.zip",
+      "sha256": "a6c023b7c3edd5af6a3dd5be620d7e52db9b09a8e034325914f351496720a947",
+      "size_bytes": 32400,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-random-fourier-20261218/SHA256SUMS",
+      "manifest_sha256": "a8c447ea807d9d3dee32bcb8fc88495ddcc6bfd5eb15c2548cd821ba0128a31b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
