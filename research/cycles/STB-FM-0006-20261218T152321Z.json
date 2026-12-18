@@ -1,0 +1,32 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T152321Z",
+  "scheduled_for_utc": "2026-12-18T15:23:21Z",
+  "title": "Full-row forest versus matched bootstrap letters",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T15:22:29.915911+00:00",
+  "result": "A new non-bootstrap 48-tree forest on pinned fit IDs with development-only confidence threshold. Clean full-row 3138 correct/25 wrong vs bootstrap 3126/30; dense jitter2 718/9 vs 731/9. No weights/default promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dev_rows": 2146,
+    "full_row_forest_trees": 48,
+    "dense_jitter2_full_correct": 718,
+    "dense_jitter2_bootstrap_correct": 731,
+    "dense_jitter2_both_wrong": 9,
+    "clean_full_correct": 3138,
+    "clean_full_wrong": 25,
+    "clean_bootstrap_correct": 3126,
+    "clean_bootstrap_wrong": 30
+  },
+  "evidence_report_sha256": "7028192322f9f6faefd1c2a1e627777c7205c559587caa2272391538eb03ec14",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

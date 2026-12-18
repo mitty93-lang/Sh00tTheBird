@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 103,
+  "cycle_count": 104,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T145321Z",
-    "scheduled_for_utc": "2026-12-18T14:53:21Z",
-    "title": "Matched-budget bootstrap forest on held letter pairs",
+    "cycle_id": "STB-FM-0006-20261218T152321Z",
+    "scheduled_for_utc": "2026-12-18T15:23:21Z",
+    "title": "Full-row forest versus matched bootstrap letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T145321Z.json",
-    "sha256": "4c8cfe8af1f80c5ca4b2627d2d134c870ebe87b0bca1d59530b004e55515f3aa"
+    "path": "research/cycles/STB-FM-0006-20261218T152321Z.json",
+    "sha256": "e540847f0140751588cf9024d2e2b8143e8dc909319c3d3401941bbaf8d855aa"
   },
   "cycles": [
     {
@@ -835,6 +835,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T145321Z.json",
       "sha256": "4c8cfe8af1f80c5ca4b2627d2d134c870ebe87b0bca1d59530b004e55515f3aa"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T152321Z",
+      "scheduled_for_utc": "2026-12-18T15:23:21Z",
+      "title": "Full-row forest versus matched bootstrap letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T152321Z.json",
+      "sha256": "e540847f0140751588cf9024d2e2b8143e8dc909319c3d3401941bbaf8d855aa"
     }
   ],
   "historical_anchors": {
@@ -1403,6 +1411,18 @@
       "size_bytes": 32955,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-bootstrap-forest-20261218/SHA256SUMS",
       "manifest_sha256": "f02eff260543b61301ce64566dee1b4ae148c17e849b1cec41562876bdb91e0b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Full-row forest versus matched bootstrap letters",
+      "related_cycle_id": "STB-FM-0006-20261218T152321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-full-row-forest-20261218.zip",
+      "sha256": "b5d72245a31fa9d9c290a451a7876de609610f2e72afcdd23a7d838a02115faa",
+      "size_bytes": 34219,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-full-row-forest-20261218/SHA256SUMS",
+      "manifest_sha256": "1fb507fa24810a7a6e97addd3abe2fea4a6a3458382060972ee5ba26f98af849",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

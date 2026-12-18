@@ -58,6 +58,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Independent-fit logistic stacking for held letter pairs](research/artifacts/stb-fm-0006-letter-independent-stack-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-independent-stack-20261218.zip)): measured research evidence.
 - [Anchored letter stack with fixed weighted-model skip blend](research/artifacts/stb-fm-0006-letter-anchored-stack-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-anchored-stack-20261218.zip)): measured research evidence.
 - [Matched-budget bootstrap forest on held letter pairs](research/artifacts/stb-fm-0006-letter-bootstrap-forest-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-bootstrap-forest-20261218.zip)): measured research evidence.
+- [Full-row forest versus matched bootstrap letters](research/artifacts/stb-fm-0006-letter-full-row-forest-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-full-row-forest-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
