@@ -1,0 +1,31 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T145321Z",
+  "scheduled_for_utc": "2026-12-18T14:53:21Z",
+  "title": "Matched-budget bootstrap forest on held letter pairs",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T14:52:17.500267+00:00",
+  "result": "New 48-tree bootstrap forest, independent development coverage-matched top-two gap. Held dense jitter2 731 correct/9 wrong vs weighted margin 720/6; complete clean 3126/30 vs 3132/20. No default or weight promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "fit_rows": 12925,
+    "dev_rows": 2146,
+    "dense_jitter2_bootstrap_correct": 731,
+    "dense_jitter2_bootstrap_wrong": 9,
+    "dense_jitter2_weighted_correct": 720,
+    "dense_jitter2_weighted_wrong": 6,
+    "clean_bootstrap_wrong": 30,
+    "clean_weighted_wrong": 20
+  },
+  "evidence_report_sha256": "7e070fe3af709d932fd1ea7fb6bd07101602c68a0736022542dbf1e221b66ca4",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

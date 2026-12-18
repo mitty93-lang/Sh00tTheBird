@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 102,
+  "cycle_count": 103,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T142321Z",
-    "scheduled_for_utc": "2026-12-18T14:23:21Z",
-    "title": "Anchored letter stack with fixed weighted-model skip blend",
+    "cycle_id": "STB-FM-0006-20261218T145321Z",
+    "scheduled_for_utc": "2026-12-18T14:53:21Z",
+    "title": "Matched-budget bootstrap forest on held letter pairs",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T142321Z.json",
-    "sha256": "938c163db775f929a19f3790944496838be31013945b531bebe51049e5778aa8"
+    "path": "research/cycles/STB-FM-0006-20261218T145321Z.json",
+    "sha256": "4c8cfe8af1f80c5ca4b2627d2d134c870ebe87b0bca1d59530b004e55515f3aa"
   },
   "cycles": [
     {
@@ -827,6 +827,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T142321Z.json",
       "sha256": "938c163db775f929a19f3790944496838be31013945b531bebe51049e5778aa8"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T145321Z",
+      "scheduled_for_utc": "2026-12-18T14:53:21Z",
+      "title": "Matched-budget bootstrap forest on held letter pairs",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T145321Z.json",
+      "sha256": "4c8cfe8af1f80c5ca4b2627d2d134c870ebe87b0bca1d59530b004e55515f3aa"
     }
   ],
   "historical_anchors": {
@@ -1383,6 +1391,18 @@
       "size_bytes": 31490,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-anchored-stack-20261218/SHA256SUMS",
       "manifest_sha256": "c8684d952ea147897644a2a8bfc7b511584c6ab76476d856cc93b65c407892df",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Matched-budget bootstrap forest on held letter pairs",
+      "related_cycle_id": "STB-FM-0006-20261218T145321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-bootstrap-forest-20261218.zip",
+      "sha256": "249dd8dc08405b21677aef5895f9cd64cdc42992a1c829d3518a671c77700bbb",
+      "size_bytes": 32955,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-bootstrap-forest-20261218/SHA256SUMS",
+      "manifest_sha256": "f02eff260543b61301ce64566dee1b4ae148c17e849b1cec41562876bdb91e0b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
