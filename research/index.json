@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 90,
+  "cycle_count": 91,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T082321Z",
-    "scheduled_for_utc": "2026-12-18T08:23:21Z",
-    "title": "Letter pairing under mixed offsets and per-record jitter",
+    "cycle_id": "STB-FM-0006-20261218T085321Z",
+    "scheduled_for_utc": "2026-12-18T08:53:21Z",
+    "title": "Reconcile exact and jitter-tolerant letter pair proposals",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T082321Z.json",
-    "sha256": "b07eae941d4d891d4fe061db98163805bc05e3394ebf717c22b72479ede69b1d"
+    "path": "research/cycles/STB-FM-0006-20261218T085321Z.json",
+    "sha256": "a3b90ea9cc7f9a4a35eb2bfdb81b25c7eaa720ec7559a559f6ce5bc4d2be5bb7"
   },
   "cycles": [
     {
@@ -731,6 +731,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T082321Z.json",
       "sha256": "b07eae941d4d891d4fe061db98163805bc05e3394ebf717c22b72479ede69b1d"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T085321Z",
+      "scheduled_for_utc": "2026-12-18T08:53:21Z",
+      "title": "Reconcile exact and jitter-tolerant letter pair proposals",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T085321Z.json",
+      "sha256": "a3b90ea9cc7f9a4a35eb2bfdb81b25c7eaa720ec7559a559f6ce5bc4d2be5bb7"
     }
   ],
   "historical_anchors": {
@@ -1143,6 +1151,18 @@
       "size_bytes": 13490,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-jitter-tolerance-20261218/SHA256SUMS",
       "manifest_sha256": "f1a1198dc44c8fb956d842f834861c5ab1f74ebabb85cae319daa862f1c6c74b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Reconcile exact and jitter-tolerant letter pair proposals",
+      "related_cycle_id": "STB-FM-0006-20261218T085321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-reconcile-jitter-20261218.zip",
+      "sha256": "eabcc0f5104092c5640973d68a221aa58aa53576debdc424b9942fdf8fdce201",
+      "size_bytes": 14209,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-reconcile-jitter-20261218/SHA256SUMS",
+      "manifest_sha256": "e0a558dc90b08830d97db58dbfdda8e508763699ee39e4e32c66efec2401a9be",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

@@ -1,0 +1,30 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T085321Z",
+  "scheduled_for_utc": "2026-12-18T08:53:21Z",
+  "title": "Reconcile exact and jitter-tolerant letter pair proposals",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T08:53:43.762687+00:00",
+  "result": "Dense jitter magnitude 2: fixed reconciliation accepted 831 pairs versus exact 174 and tolerant 759; 792 correct labels, zero mispairs. Zero-jitter recovered all 1,213 exact pairs. Mild magnitude 5 had one mispair among 357, so no default promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dense_jitter2_reconciled_pairs": 831,
+    "dense_jitter2_exact_pairs": 174,
+    "dense_jitter2_tolerant_pairs": 759,
+    "dense_jitter2_reconciled_correct": 792,
+    "dense_jitter2_reconciled_mispairs": 0,
+    "dense_clean_reconciled_pairs": 1213,
+    "mild_jitter5_reconciled_mispairs": 1
+  },
+  "evidence_report_sha256": "986f6d1b465ee7da9327c529b36ff1780ab57ac1d03ad0802516255e27cd83b4",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
