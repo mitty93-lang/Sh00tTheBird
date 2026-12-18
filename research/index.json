@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 87,
+  "cycle_count": 88,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T065321Z",
-    "scheduled_for_utc": "2026-12-18T06:53:21Z",
-    "title": "Label-free capture-block offset calibration for letter pairing",
+    "cycle_id": "STB-FM-0006-20261218T072321Z",
+    "scheduled_for_utc": "2026-12-18T07:23:21Z",
+    "title": "Recover off-grid capture offsets from unlabeled letter views",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T065321Z.json",
-    "sha256": "dbcfb56676e1ef168833b41914f51fe00775a077ebe956ae68b681d796f21b8e"
+    "path": "research/cycles/STB-FM-0006-20261218T072321Z.json",
+    "sha256": "2647fe6b840b7569f243747844c69f758da9b6d5aa47ac3752d4351f47b89797"
   },
   "cycles": [
     {
@@ -707,6 +707,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T065321Z.json",
       "sha256": "dbcfb56676e1ef168833b41914f51fe00775a077ebe956ae68b681d796f21b8e"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T072321Z",
+      "scheduled_for_utc": "2026-12-18T07:23:21Z",
+      "title": "Recover off-grid capture offsets from unlabeled letter views",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T072321Z.json",
+      "sha256": "2647fe6b840b7569f243747844c69f758da9b6d5aa47ac3752d4351f47b89797"
     }
   ],
   "historical_anchors": {
@@ -1083,6 +1091,18 @@
       "size_bytes": 10146,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-block-calibration-20261218/SHA256SUMS",
       "manifest_sha256": "30d3a4066fac6c452977d1799a1f0bdca7d781fdb7a767f62f689191d22c6a5a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Recover off-grid capture offsets from unlabeled letter views",
+      "related_cycle_id": "STB-FM-0006-20261218T072321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-off-grid-recovery-20261218.zip",
+      "sha256": "716f17b51e2456fa6056df2d675c0ce47c0d4a8ba859228e5392e4dddd3f9ae0",
+      "size_bytes": 11357,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-off-grid-recovery-20261218/SHA256SUMS",
+      "manifest_sha256": "cbaaa28b6f590d28cbd393bee5866c8361a0bcd9c62575e0dbf5e968b157cd6c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

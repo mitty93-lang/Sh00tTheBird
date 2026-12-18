@@ -1,0 +1,31 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T072321Z",
+  "scheduled_for_utc": "2026-12-18T07:23:21Z",
+  "title": "Recover off-grid capture offsets from unlabeled letter views",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T07:26:33.956058+00:00",
+  "result": "Late execution: descriptor-nominated integer offsets recovered all 63 dense-dropout blocks under alternating 17-unit off-grid skew, 1,213 correct pairs and 1,162 correct labels; the fixed seven-offset grid abstained. A baseline given the true magnitude matched pairing coverage. The out-of-bound 113-unit control abstained. No raw records, weights, or default changes.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dense_alt17_offsets": 63,
+    "dense_alt17_blocks": 63,
+    "dense_alt17_pairs": 1213,
+    "dense_alt17_mispairs": 0,
+    "dense_alt17_correct": 1162,
+    "dense_alt17_fixed_grid_pairs": 0,
+    "dense_alt113_adaptive_pairs": 0,
+    "adaptive_independent_offset_cases": 201
+  },
+  "evidence_report_sha256": "6d2d01a9b8788abb8e0ec65da5eebac06aae76f26c5a63db531584878b000fba",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
