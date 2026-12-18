@@ -1,0 +1,88 @@
+{
+  "held_rows": 3597,
+  "measurements": {
+    "adjacent_shift": {
+      "mispaired_rows": 3597,
+      "rules": {
+        "identity": {
+          "correct": 0,
+          "held": 3597,
+          "mispaired_admitted": 0,
+          "wrong": 0
+        },
+        "strict": {
+          "correct": 0,
+          "held": 3597,
+          "mispaired_admitted": 0,
+          "wrong": 0
+        },
+        "trust_left_overlap": {
+          "correct": 1538,
+          "held": 0,
+          "mispaired_admitted": 3597,
+          "wrong": 2059
+        }
+      }
+    },
+    "collision_group_rotation": {
+      "mispaired_rows": 173,
+      "rules": {
+        "identity": {
+          "correct": 3271,
+          "held": 173,
+          "mispaired_admitted": 0,
+          "wrong": 153
+        },
+        "strict": {
+          "correct": 3414,
+          "held": 0,
+          "mispaired_admitted": 173,
+          "wrong": 183
+        },
+        "trust_left_overlap": {
+          "correct": 3414,
+          "held": 0,
+          "mispaired_admitted": 173,
+          "wrong": 183
+        }
+      }
+    },
+    "exact": {
+      "mispaired_rows": 0,
+      "rules": {
+        "identity": {
+          "correct": 3438,
+          "held": 0,
+          "mispaired_admitted": 0,
+          "wrong": 159
+        },
+        "strict": {
+          "correct": 3438,
+          "held": 0,
+          "mispaired_admitted": 0,
+          "wrong": 159
+        },
+        "trust_left_overlap": {
+          "correct": 3438,
+          "held": 0,
+          "mispaired_admitted": 0,
+          "wrong": 159
+        }
+      }
+    }
+  },
+  "numpy": "2.3.5",
+  "overlap_coordinates": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sklearn": "1.8.0",
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925
+}

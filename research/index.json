@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 81,
+  "cycle_count": 82,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T035321Z",
-    "scheduled_for_utc": "2026-12-18T03:53:21Z",
-    "title": "Complementary same-row descriptor fusion versus frozen label agreement",
+    "cycle_id": "STB-FM-0006-20261218T042321Z",
+    "scheduled_for_utc": "2026-12-18T04:23:21Z",
+    "title": "Descriptor pairing identity under overlap collisions",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T035321Z.json",
-    "sha256": "b0e44c7f4803af073f528fca52d61581ca63688e0a87630083dd5eab1bde2280"
+    "path": "research/cycles/STB-FM-0006-20261218T042321Z.json",
+    "sha256": "bd91fdeb4320ea06b0bc32d5df6c2322fd36839bb1d5ea28e05e50d736b6af58"
   },
   "cycles": [
     {
@@ -659,6 +659,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T035321Z.json",
       "sha256": "b0e44c7f4803af073f528fca52d61581ca63688e0a87630083dd5eab1bde2280"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T042321Z",
+      "scheduled_for_utc": "2026-12-18T04:23:21Z",
+      "title": "Descriptor pairing identity under overlap collisions",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T042321Z.json",
+      "sha256": "bd91fdeb4320ea06b0bc32d5df6c2322fd36839bb1d5ea28e05e50d736b6af58"
     }
   ],
   "historical_anchors": {
@@ -963,6 +971,18 @@
       "size_bytes": 7083,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-paired-fusion-20261218/SHA256SUMS",
       "manifest_sha256": "cface303aff22cf407d0cbb41b2545e4faf376ccb9d402f0dd019d0f582e6c05",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Descriptor pairing identity under overlap collisions",
+      "related_cycle_id": "STB-FM-0006-20261218T042321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-pairing-identity-20261218.zip",
+      "sha256": "ee6a3eb99938d828f7be19ecc6f98d4373933fcd868dd0464601c4362e0476c3",
+      "size_bytes": 7139,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-pairing-identity-20261218/SHA256SUMS",
+      "manifest_sha256": "91cc50af92e54dd0a0a78f3db31804c23567e1ecb3ab04fc2a37398e8e406625",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

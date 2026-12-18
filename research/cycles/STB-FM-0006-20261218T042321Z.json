@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T042321Z",
+  "scheduled_for_utc": "2026-12-18T04:23:21Z",
+  "title": "Descriptor pairing identity under overlap collisions",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T04:25:22.730995+00:00",
+  "result": "Controlled synthetic mispairing of exact real held UCI rows. Adjacent rotation mispaired all 3597 and strict overlap withheld all. Feature-only collision grouping mispaired 173; strict overlap admitted every mispair, while exact fixture identity held all 173. Baseline 3438 correct/159 wrong. Fixture IDs not treated as a production authentication method. No defaults or model promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "collision_mispairs": 173,
+    "adjacent_mispairs": 3597,
+    "collision_strict_wrong": 183,
+    "collision_identity_wrong": 153,
+    "control_correct": 3438,
+    "independent_oracle_cases": 243
+  },
+  "evidence_report_sha256": "c1789508b07c54002969156ffaaeec93fe094de588be708b96446a60e9d6ba3d",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
