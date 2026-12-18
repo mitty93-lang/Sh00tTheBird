@@ -1,0 +1,81 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T232321Z",
+  "scheduled_for_utc": "2026-12-18T23:23:21Z",
+  "title": "STB-FM-0006: Letter Reciprocal-Rank Fusion",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T23:23:42.174028+00:00",
+  "result": "Reciprocal-rank fusion increased coverage but added errors across all reported held regimes. Dense jitter2 766 correct/17 wrong vs logarithmic 711/4 and weighted 720/6; clean 3327/56 vs 3091/14 and 3132/20. No model/default or weights promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "rank": [
+        766,
+        17
+      ],
+      "log": [
+        711,
+        4
+      ],
+      "equal": [
+        709,
+        4
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "rank": [
+        3327,
+        56
+      ],
+      "log": [
+        3091,
+        14
+      ],
+      "equal": [
+        3091,
+        13
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "rank": [
+        1954,
+        35
+      ],
+      "log": [
+        1816,
+        9
+      ],
+      "equal": [
+        1823,
+        8
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 57,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "d95369986977fe0f7d05036f3052df9865290bbf125ebbab16a71ae145195f18",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

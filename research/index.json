@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 119,
+  "cycle_count": 120,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T225321Z",
-    "scheduled_for_utc": "2026-12-18T22:53:21Z",
-    "title": "STB-FM-0006: Letter Logarithmic Opinion Pool",
+    "cycle_id": "STB-FM-0006-20261218T232321Z",
+    "scheduled_for_utc": "2026-12-18T23:23:21Z",
+    "title": "STB-FM-0006: Letter Reciprocal-Rank Fusion",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T225321Z.json",
-    "sha256": "6a3e40dcf8312ad2c0c09e13bc906e931b139c8d5ae9a256b99e51c22604c986"
+    "path": "research/cycles/STB-FM-0006-20261218T232321Z.json",
+    "sha256": "db8588d7804784f703cf484512ae190fde9d0f7f4a68fbe6ac05b3a80142c5bd"
   },
   "cycles": [
     {
@@ -963,6 +963,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T225321Z.json",
       "sha256": "6a3e40dcf8312ad2c0c09e13bc906e931b139c8d5ae9a256b99e51c22604c986"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T232321Z",
+      "scheduled_for_utc": "2026-12-18T23:23:21Z",
+      "title": "STB-FM-0006: Letter Reciprocal-Rank Fusion",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T232321Z.json",
+      "sha256": "db8588d7804784f703cf484512ae190fde9d0f7f4a68fbe6ac05b3a80142c5bd"
     }
   ],
   "historical_anchors": {
@@ -1723,6 +1731,18 @@
       "size_bytes": 42413,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-log-pool-20261218/SHA256SUMS",
       "manifest_sha256": "183864ba7b7cec0b846bc8a50458cc9128acdc5fcf64a631df963bcf94c3c1ce",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Reciprocal-Rank Fusion",
+      "related_cycle_id": "STB-FM-0006-20261218T232321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-rank-pool-20261218.zip",
+      "sha256": "14347633ce69d11ca5360be00f10dd214b8b6f4fc578c9b834aa4f8be3606134",
+      "size_bytes": 43796,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-rank-pool-20261218/SHA256SUMS",
+      "manifest_sha256": "c44f24db70201a9a11154a31664ac6eed2eaa5f015a5db42d6cba4320d10af57",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
