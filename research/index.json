@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 96,
+  "cycle_count": 97,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T112321Z",
-    "scheduled_for_utc": "2026-12-18T11:23:21Z",
-    "title": "Development-weighted soft fusion on held letter views",
+    "cycle_id": "STB-FM-0006-20261218T115321Z",
+    "scheduled_for_utc": "2026-12-18T11:53:21Z",
+    "title": "Coverage-matched confidence margin for weighted letter votes",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T112321Z.json",
-    "sha256": "ab439c681b53b3006d8bcb9c32119f4405597a13e1c0c377f15b448fd29fb7fb"
+    "path": "research/cycles/STB-FM-0006-20261218T115321Z.json",
+    "sha256": "004b4099031c1292b643b68bb3b1c7da18c06191b43487e6b0e8aa8b65b094c2"
   },
   "cycles": [
     {
@@ -779,6 +779,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T112321Z.json",
       "sha256": "ab439c681b53b3006d8bcb9c32119f4405597a13e1c0c377f15b448fd29fb7fb"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T115321Z",
+      "scheduled_for_utc": "2026-12-18T11:53:21Z",
+      "title": "Coverage-matched confidence margin for weighted letter votes",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T115321Z.json",
+      "sha256": "004b4099031c1292b643b68bb3b1c7da18c06191b43487e6b0e8aa8b65b094c2"
     }
   ],
   "historical_anchors": {
@@ -1263,6 +1271,18 @@
       "size_bytes": 23129,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-weighted-fusion-20261218/SHA256SUMS",
       "manifest_sha256": "47f1ed65ccd5110b76325b97eeb78060bd9483651b7f166fe4b34acf2882cee2",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Coverage-matched confidence margin for weighted letter votes",
+      "related_cycle_id": "STB-FM-0006-20261218T115321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-weighted-margin-20261218.zip",
+      "sha256": "291d3c3ed937b44584c5486cd89aa0c4333986d5626fa3da666f5f1ed2039b93",
+      "size_bytes": 24415,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-weighted-margin-20261218/SHA256SUMS",
+      "manifest_sha256": "d221a31a361e59da11c0b0596b96a9de33133a0ad3868a005ffd4d8988a9f766",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
