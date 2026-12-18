@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 110,
+  "cycle_count": 111,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T182321Z",
-    "scheduled_for_utc": "2026-12-18T18:23:21Z",
-    "title": "Fixed random Fourier feature fit on held letters",
+    "cycle_id": "STB-FM-0006-20261218T185321Z",
+    "scheduled_for_utc": "2026-12-18T18:53:21Z",
+    "title": "Bounded hidden-layer model on frozen held letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T182321Z.json",
-    "sha256": "3fc6a09dd60d30fa6756fd3ff5258601d8d940aa4f32cedc5f8503c5a6573c3f"
+    "path": "research/cycles/STB-FM-0006-20261218T185321Z.json",
+    "sha256": "415d25e805c32ec3432076c46c6d8eb457875634114d80fd23c95294c5616d7c"
   },
   "cycles": [
     {
@@ -891,6 +891,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T182321Z.json",
       "sha256": "3fc6a09dd60d30fa6756fd3ff5258601d8d940aa4f32cedc5f8503c5a6573c3f"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T185321Z",
+      "scheduled_for_utc": "2026-12-18T18:53:21Z",
+      "title": "Bounded hidden-layer model on frozen held letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T185321Z.json",
+      "sha256": "415d25e805c32ec3432076c46c6d8eb457875634114d80fd23c95294c5616d7c"
     }
   ],
   "historical_anchors": {
@@ -1543,6 +1551,18 @@
       "size_bytes": 32400,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-random-fourier-20261218/SHA256SUMS",
       "manifest_sha256": "a8c447ea807d9d3dee32bcb8fc88495ddcc6bfd5eb15c2548cd821ba0128a31b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Bounded hidden-layer model on frozen held letters",
+      "related_cycle_id": "STB-FM-0006-20261218T185321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-bounded-mlp-20261218.zip",
+      "sha256": "5ee367a9929d8e1b9f509f6879e347fefd4c6b9fef655065033076caca3c2aae",
+      "size_bytes": 33232,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-bounded-mlp-20261218/SHA256SUMS",
+      "manifest_sha256": "fa58fa9123b8b1320eb35287d00bfcd01dc15de241160a9838b815e522a17eda",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

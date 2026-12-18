@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T185321Z",
+  "scheduled_for_utc": "2026-12-18T18:53:21Z",
+  "title": "Bounded hidden-layer model on frozen held letters",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T18:51:21.228868+00:00",
+  "result": "New seeded 64-unit MLP reached 110-epoch cap without convergence; independent development coverage threshold. Dense jitter2 609 correct/121 wrong versus weighted 720/6. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dev_rows": 2146,
+    "fit_rows": 12925,
+    "cap_epochs": 110,
+    "dense_neural_correct": 609,
+    "dense_neural_wrong": 121,
+    "clean_neural_wrong": 525
+  },
+  "evidence_report_sha256": "1ba893f152dbab3a28f1023060561dd8a88149fb52255de39a0987f7ccc5d889",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
