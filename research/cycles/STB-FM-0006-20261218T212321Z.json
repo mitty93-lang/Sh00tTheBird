@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T212321Z",
+  "scheduled_for_utc": "2026-12-18T21:23:21Z",
+  "title": "Within-class tied covariance on frozen letters",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T21:24:13.148166+00:00",
+  "result": "Matched four-component tied covariance. Dense jitter2 666/51 vs full 716/6 and weighted 720/6. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "fit_rows": 12925,
+    "dev_rows": 2146,
+    "dense_tied_correct": 666,
+    "dense_tied_wrong": 51,
+    "clean_tied_correct": 2937,
+    "clean_tied_wrong": 194
+  },
+  "evidence_report_sha256": "def4fbe1d0a1c44219f9270b79bb3c7202254cf810bf5ee864c1f49fc1cfa0d9",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

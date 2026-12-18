@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 115,
+  "cycle_count": 116,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T205321Z",
-    "scheduled_for_utc": "2026-12-18T20:53:21Z",
-    "title": "Full covariance class mixtures on pinned held letter views",
+    "cycle_id": "STB-FM-0006-20261218T212321Z",
+    "scheduled_for_utc": "2026-12-18T21:23:21Z",
+    "title": "Within-class tied covariance on frozen letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T205321Z.json",
-    "sha256": "fa47090bb2f8c2afb2bac7976f765dd8030c48b2838582c5e71a5e47724edf10"
+    "path": "research/cycles/STB-FM-0006-20261218T212321Z.json",
+    "sha256": "1a1ba2be15d08abd67f9cb0b8b6c99db83f871cb31a8e9610d6550b26ff890c5"
   },
   "cycles": [
     {
@@ -931,6 +931,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T205321Z.json",
       "sha256": "fa47090bb2f8c2afb2bac7976f765dd8030c48b2838582c5e71a5e47724edf10"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T212321Z",
+      "scheduled_for_utc": "2026-12-18T21:23:21Z",
+      "title": "Within-class tied covariance on frozen letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T212321Z.json",
+      "sha256": "1a1ba2be15d08abd67f9cb0b8b6c99db83f871cb31a8e9610d6550b26ff890c5"
     }
   ],
   "historical_anchors": {
@@ -1643,6 +1651,18 @@
       "size_bytes": 37081,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-full-covariance-mixture-20261218/SHA256SUMS",
       "manifest_sha256": "26324c364b6b279fc25741f12e4d8d088ced370b36d96b9919d5c91b8cff7686",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Within-class tied covariance on frozen letters",
+      "related_cycle_id": "STB-FM-0006-20261218T212321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-tied-covariance-20261218.zip",
+      "sha256": "bd448f5ebfb9bd6892462d44c5f397b31081b81df3484c2dc0117dcb8e46f469",
+      "size_bytes": 38119,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-tied-covariance-20261218/SHA256SUMS",
+      "manifest_sha256": "0db9785c126d7df803a40a6079a448bd3e49a80baebb1c2a62ee0208a0f83af2",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

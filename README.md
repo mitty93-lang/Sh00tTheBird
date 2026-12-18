@@ -70,6 +70,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Four-mode learned letter prototypes on frozen held pairs](research/artifacts/stb-fm-0006-letter-four-mode-prototypes-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-four-mode-prototypes-20261218.zip)): measured research evidence.
 - [Diagonal class density mixture on frozen held letters](research/artifacts/stb-fm-0006-letter-diagonal-mixture-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-diagonal-mixture-20261218.zip)): measured research evidence.
 - [Full covariance class mixtures on pinned held letter views](research/artifacts/stb-fm-0006-letter-full-covariance-mixture-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-full-covariance-mixture-20261218.zip)): measured research evidence.
+- [Within-class tied covariance on frozen letters](research/artifacts/stb-fm-0006-letter-tied-covariance-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-tied-covariance-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
