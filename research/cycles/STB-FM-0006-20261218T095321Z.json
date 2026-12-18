@@ -1,0 +1,30 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T095321Z",
+  "scheduled_for_utc": "2026-12-18T09:53:21Z",
+  "title": "Cross-view model consensus on guarded held letter pairing",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T09:57:04.582531+00:00",
+  "result": "Late measured research: three matched fresh models trained on identical training IDs, two single-layout specialists and one merged. On dense jitter magnitude 2 actual guard proposals, all-row 791 correct / 39 wrong compared with unanimous 702 correct / 8 wrong. No selected cutoff or default, weights absent.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dense_jitter2_all_correct": 791,
+    "dense_jitter2_all_wrong": 39,
+    "dense_jitter2_unanimous_correct": 702,
+    "dense_jitter2_unanimous_wrong": 8,
+    "dense_jitter2_unanimous_accepted": 710,
+    "mild_jitter5_unanimous_correct": 298,
+    "mild_jitter5_unanimous_wrong": 6
+  },
+  "evidence_report_sha256": "87146bf7667e5b352ccea43df51b7d1cbaf446ac9dd7508cb3fac15f63e6ee4a",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

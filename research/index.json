@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 92,
+  "cycle_count": 93,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T092321Z",
-    "scheduled_for_utc": "2026-12-18T09:23:21Z",
-    "title": "Descriptor collision guard for jittered letter pairing",
+    "cycle_id": "STB-FM-0006-20261218T095321Z",
+    "scheduled_for_utc": "2026-12-18T09:53:21Z",
+    "title": "Cross-view model consensus on guarded held letter pairing",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T092321Z.json",
-    "sha256": "8cb54ca7a8960fccedbf69349dea74b363c9ac6a0aa3e22acfe85247e567d987"
+    "path": "research/cycles/STB-FM-0006-20261218T095321Z.json",
+    "sha256": "35d5871fe05123469331cb7dbb6f0c2da69591de30459faaeecd3e2446e3fca3"
   },
   "cycles": [
     {
@@ -747,6 +747,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T092321Z.json",
       "sha256": "8cb54ca7a8960fccedbf69349dea74b363c9ac6a0aa3e22acfe85247e567d987"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T095321Z",
+      "scheduled_for_utc": "2026-12-18T09:53:21Z",
+      "title": "Cross-view model consensus on guarded held letter pairing",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T095321Z.json",
+      "sha256": "35d5871fe05123469331cb7dbb6f0c2da69591de30459faaeecd3e2446e3fca3"
     }
   ],
   "historical_anchors": {
@@ -1183,6 +1191,18 @@
       "size_bytes": 15382,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-collision-guard-20261218/SHA256SUMS",
       "manifest_sha256": "a8aa10388365762283734b7427d5f4676b222c7b7815f04b4e2c071fa0b0232d",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Cross-view model consensus on guarded held letter pairing",
+      "related_cycle_id": "STB-FM-0006-20261218T095321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-cross-view-votes-20261218.zip",
+      "sha256": "d8b1b51c45cbfeaf5f566554c80fde0e5a1528e7f61d7a9340554b4d0de4f0f0",
+      "size_bytes": 17509,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-cross-view-votes-20261218/SHA256SUMS",
+      "manifest_sha256": "cefb73873780cff87d55620dd3a0a16cae95e1add6ac2766992c75bf44ab92e0",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
