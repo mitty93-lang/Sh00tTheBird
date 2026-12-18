@@ -1,0 +1,30 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T035321Z",
+  "scheduled_for_utc": "2026-12-18T03:53:21Z",
+  "title": "Complementary same-row descriptor fusion versus frozen label agreement",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T03:51:21.369676+00:00",
+  "result": "Clean refit used 12925 training rows, thresholds 19/11 frozen by 2146 development rows. Same-row complementary descriptors merged exactly and reproduced clean control 3438 correct/159 wrong, while calibrated specialist agreement yielded 2838 correct/23 wrong/736 held. This assumes paired same-row simulated views, not physical sensor qualification. Conflict checker held contradictions. No defaults or model promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "development_rows": 2146,
+    "merge_oracle_cases": 81,
+    "merge_correct": 3438,
+    "merge_wrong": 159,
+    "agreement_correct": 2838,
+    "agreement_wrong": 23,
+    "agreement_withheld": 736
+  },
+  "evidence_report_sha256": "b67bdf65a17e316cc52e3db42e122c95111bd84ce2c399be03489d6ea838fd0f",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

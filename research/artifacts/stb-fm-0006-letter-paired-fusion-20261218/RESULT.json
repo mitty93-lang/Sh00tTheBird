@@ -1,0 +1,23 @@
+{
+  "calibration_rows": 2146,
+  "decision_agreement": {
+    "correct": 2838,
+    "held": 736,
+    "wrong": 23
+  },
+  "exact_merge": {
+    "correct": 3438,
+    "held": 0,
+    "wrong": 159
+  },
+  "frozen_separate_cut": {
+    "A": 19,
+    "B": 11
+  },
+  "held_rows": 3597,
+  "matched_device_views": 7194,
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925
+}

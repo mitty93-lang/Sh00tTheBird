@@ -35,6 +35,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Cross-layout specialist routing](research/artifacts/stb-fm-0006-letter-cross-layout-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-cross-layout-20261218.zip)): exact held matrix for correct and deliberately mismatched specialist dispatch.
 - [Pooled head versus separate layouts](research/artifacts/stb-fm-0006-letter-pooled-layout-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-pooled-layout-20261218.zip)): paired held accuracy and tree structure.
 - [Pooled versus layout-specific abstention on pinned letter holdout](research/artifacts/stb-fm-0006-letter-layout-abstention-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-layout-abstention-20261218.zip)): measured research evidence.
+- [Complementary same-row descriptor fusion versus frozen label agreement](research/artifacts/stb-fm-0006-letter-paired-fusion-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-paired-fusion-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

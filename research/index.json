@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 80,
+  "cycle_count": 81,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T032321Z",
-    "scheduled_for_utc": "2026-12-18T03:23:21Z",
-    "title": "Pooled versus layout-specific abstention on pinned letter holdout",
+    "cycle_id": "STB-FM-0006-20261218T035321Z",
+    "scheduled_for_utc": "2026-12-18T03:53:21Z",
+    "title": "Complementary same-row descriptor fusion versus frozen label agreement",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T032321Z.json",
-    "sha256": "079f270f1fac146f5417dc0b8ccabe57cc4fd3f35c003eeb270ccb729be63063"
+    "path": "research/cycles/STB-FM-0006-20261218T035321Z.json",
+    "sha256": "b0e44c7f4803af073f528fca52d61581ca63688e0a87630083dd5eab1bde2280"
   },
   "cycles": [
     {
@@ -651,6 +651,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T032321Z.json",
       "sha256": "079f270f1fac146f5417dc0b8ccabe57cc4fd3f35c003eeb270ccb729be63063"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T035321Z",
+      "scheduled_for_utc": "2026-12-18T03:53:21Z",
+      "title": "Complementary same-row descriptor fusion versus frozen label agreement",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T035321Z.json",
+      "sha256": "b0e44c7f4803af073f528fca52d61581ca63688e0a87630083dd5eab1bde2280"
     }
   ],
   "historical_anchors": {
@@ -943,6 +951,18 @@
       "size_bytes": 6631,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-layout-abstention-20261218/SHA256SUMS",
       "manifest_sha256": "9e181e87b4fa9042834fc12dc4b463b8dd904f8bbb15490d27b52d47aa4205d1",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Complementary same-row descriptor fusion versus frozen label agreement",
+      "related_cycle_id": "STB-FM-0006-20261218T035321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-paired-fusion-20261218.zip",
+      "sha256": "e64c297644a3444eac42ead392d779347acbdd560f056876210ecd27fe3e65b7",
+      "size_bytes": 7083,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-paired-fusion-20261218/SHA256SUMS",
+      "manifest_sha256": "cface303aff22cf407d0cbb41b2545e4faf376ccb9d402f0dd019d0f582e6c05",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
