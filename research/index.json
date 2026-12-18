@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 89,
+  "cycle_count": 90,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T075321Z",
-    "scheduled_for_utc": "2026-12-18T07:53:21Z",
-    "title": "Two capture offsets inside one held letter block",
+    "cycle_id": "STB-FM-0006-20261218T082321Z",
+    "scheduled_for_utc": "2026-12-18T08:23:21Z",
+    "title": "Letter pairing under mixed offsets and per-record jitter",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T075321Z.json",
-    "sha256": "a70dd9f22bf56e1c724bc1c3200a93b9edee6d162ab3db37d53ccba536313216"
+    "path": "research/cycles/STB-FM-0006-20261218T082321Z.json",
+    "sha256": "b07eae941d4d891d4fe061db98163805bc05e3394ebf717c22b72479ede69b1d"
   },
   "cycles": [
     {
@@ -723,6 +723,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T075321Z.json",
       "sha256": "a70dd9f22bf56e1c724bc1c3200a93b9edee6d162ab3db37d53ccba536313216"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T082321Z",
+      "scheduled_for_utc": "2026-12-18T08:23:21Z",
+      "title": "Letter pairing under mixed offsets and per-record jitter",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T082321Z.json",
+      "sha256": "b07eae941d4d891d4fe061db98163805bc05e3394ebf717c22b72479ede69b1d"
     }
   ],
   "historical_anchors": {
@@ -1123,6 +1131,18 @@
       "size_bytes": 12232,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-mixed-offsets-20261218/SHA256SUMS",
       "manifest_sha256": "4504b35ab172cafb3e175e6c18e1a6053306f8ab12e81267f8f3d9d5482a8295",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter pairing under mixed offsets and per-record jitter",
+      "related_cycle_id": "STB-FM-0006-20261218T082321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-jitter-tolerance-20261218.zip",
+      "sha256": "bfaedb438ea45743673624c6f913812d822781408e0da08fa4a9dfa7ac4080db",
+      "size_bytes": 13490,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-jitter-tolerance-20261218/SHA256SUMS",
+      "manifest_sha256": "f1a1198dc44c8fb956d842f834861c5ab1f74ebabb85cae319daa862f1c6c74b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

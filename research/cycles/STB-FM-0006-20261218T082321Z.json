@@ -1,0 +1,30 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T082321Z",
+  "scheduled_for_utc": "2026-12-18T08:23:21Z",
+  "title": "Letter pairing under mixed offsets and per-record jitter",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T08:25:22.381595+00:00",
+  "result": "Under fixed dense mixed offsets plus jitter magnitude 2, tolerance accepts 759 held pairs versus exact 174 (723 versus 167 correct classifications, zero detected mispairs each). Zero jitter regressions 1,213 to 759 prevent default promotion; raw rows and weights absent.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dense_jitter2_candidate_pairs": 759,
+    "dense_jitter2_exact_pairs": 174,
+    "dense_jitter2_candidate_correct": 723,
+    "dense_jitter2_exact_correct": 167,
+    "dense_jitter2_both_mispairs": 0,
+    "dense_zero_jitter_candidate_pairs": 759,
+    "dense_zero_jitter_exact_pairs": 1213
+  },
+  "evidence_report_sha256": "1863027b2ee0486fa0380ecf6b7d82e1d02cad111d37913045a756def24394bf",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
