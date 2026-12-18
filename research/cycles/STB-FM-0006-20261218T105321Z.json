@@ -1,0 +1,33 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T105321Z",
+  "scheduled_for_utc": "2026-12-18T10:53:21Z",
+  "title": "Coverage-matched soft fusion for cross-view held letters",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T10:52:38.225068+00:00",
+  "result": "Development-only coverage match selected pooled vote cutoff 59/144 (1886 vs 1884 unanimity). Held complete clean pooled 3087 correct/30 wrong vs 3079/36; dense jitter2 pooled 712/10 vs 702/8. No held tuning or promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dev_rows": 2146,
+    "dev_unanimous_accepted": 1884,
+    "dev_pool_accepted": 1886,
+    "pool_cutoff": 59,
+    "clean_pool_correct": 3087,
+    "clean_pool_wrong": 30,
+    "dense_jitter2_pool_correct": 712,
+    "dense_jitter2_pool_wrong": 10,
+    "dense_jitter2_unanimous_correct": 702,
+    "dense_jitter2_unanimous_wrong": 8
+  },
+  "evidence_report_sha256": "49fb1378aa537581c63de01c5b34502c80a55d8bea83b6a176f42c49783daf4f",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

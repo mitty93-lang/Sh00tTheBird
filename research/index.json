@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 94,
+  "cycle_count": 95,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T102321Z",
-    "scheduled_for_utc": "2026-12-18T10:23:21Z",
-    "title": "Development-only per-class vote qualification for held letters",
+    "cycle_id": "STB-FM-0006-20261218T105321Z",
+    "scheduled_for_utc": "2026-12-18T10:53:21Z",
+    "title": "Coverage-matched soft fusion for cross-view held letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T102321Z.json",
-    "sha256": "2bdefa088dfbc4cfb504fa6ecbc776c0cac03c042058e1c489b874e0aa75083e"
+    "path": "research/cycles/STB-FM-0006-20261218T105321Z.json",
+    "sha256": "d39a5a73c3f0c4593da81395afe347cbe72d8305a59c01a29d24590b71c7d6b2"
   },
   "cycles": [
     {
@@ -763,6 +763,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T102321Z.json",
       "sha256": "2bdefa088dfbc4cfb504fa6ecbc776c0cac03c042058e1c489b874e0aa75083e"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T105321Z",
+      "scheduled_for_utc": "2026-12-18T10:53:21Z",
+      "title": "Coverage-matched soft fusion for cross-view held letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T105321Z.json",
+      "sha256": "d39a5a73c3f0c4593da81395afe347cbe72d8305a59c01a29d24590b71c7d6b2"
     }
   ],
   "historical_anchors": {
@@ -1223,6 +1231,18 @@
       "size_bytes": 19577,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-dev-vote-calibration-20261218/SHA256SUMS",
       "manifest_sha256": "f291e63ea09321b2fbcf1bb5e34822f8b9bc32a26b1c0179f13d9c4cc74e0edd",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Coverage-matched soft fusion for cross-view held letters",
+      "related_cycle_id": "STB-FM-0006-20261218T105321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-soft-fusion-20261218.zip",
+      "sha256": "d409344e9e623f134ac43cd6d1315adf5be49258977380c2e8d0dfa4c0a5d516",
+      "size_bytes": 21227,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-soft-fusion-20261218/SHA256SUMS",
+      "manifest_sha256": "29510df9c667ef2ad94466e741a0d333a60cef69c4134b42e8861178e271c59f",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
