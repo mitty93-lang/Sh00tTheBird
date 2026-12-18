@@ -1,0 +1,2796 @@
+{
+  "fusion_calibration": {
+    "cutoff_of_144": 59,
+    "matching_with_ties": 1886,
+    "unanimous_development_reference": 1884
+  },
+  "held_rows": 3597,
+  "measurement_calibration": {
+    "development_rows": 2146,
+    "global_threshold": 3,
+    "minimum": 40,
+    "percent_target": 98,
+    "threshold_by_prediction": {
+      "0": 3,
+      "1": 4,
+      "2": 1,
+      "3": 3,
+      "4": 3,
+      "5": 4,
+      "6": 3,
+      "7": 3,
+      "8": 3,
+      "9": 1,
+      "10": 2,
+      "11": 1,
+      "12": 4,
+      "13": 3,
+      "14": 1,
+      "15": 3,
+      "16": 4,
+      "17": 3,
+      "18": 1,
+      "19": 4,
+      "20": 3,
+      "21": 3,
+      "22": 3,
+      "23": 3,
+      "24": 1,
+      "25": 1
+    }
+  },
+  "measurements": {
+    "complete": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "votes": {
+            "1": {
+              "accepted": 3597,
+              "correct": 3438,
+              "mispairs": 0,
+              "wrong": 159
+            },
+            "2": {
+              "accepted": 3503,
+              "correct": 3394,
+              "mispairs": 0,
+              "wrong": 109
+            },
+            "3": {
+              "accepted": 3115,
+              "correct": 3079,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "class_dev": {
+              "accepted": 2647,
+              "correct": 2588,
+              "mispairs": 0,
+              "wrong": 59
+            },
+            "fusion_development_coverage": {
+              "accepted": 3117,
+              "correct": 3087,
+              "mispairs": 0,
+              "wrong": 30
+            },
+            "global_dev": {
+              "accepted": 3115,
+              "correct": 3079,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "weighted_development_coverage": {
+              "accepted": 3132,
+              "correct": 3100,
+              "mispairs": 0,
+              "wrong": 32
+            }
+          },
+          "wrong": 159
+        },
+        "exact_mixed_jitter_1": {
+          "correct": 601,
+          "mispaired": 0,
+          "pairs": 626,
+          "votes": {
+            "1": {
+              "accepted": 626,
+              "correct": 601,
+              "mispairs": 0,
+              "wrong": 25
+            },
+            "2": {
+              "accepted": 608,
+              "correct": 592,
+              "mispairs": 0,
+              "wrong": 16
+            },
+            "3": {
+              "accepted": 553,
+              "correct": 550,
+              "mispairs": 0,
+              "wrong": 3
+            },
+            "class_dev": {
+              "accepted": 450,
+              "correct": 446,
+              "mispairs": 0,
+              "wrong": 4
+            },
+            "fusion_development_coverage": {
+              "accepted": 551,
+              "correct": 548,
+              "mispairs": 0,
+              "wrong": 3
+            },
+            "global_dev": {
+              "accepted": 553,
+              "correct": 550,
+              "mispairs": 0,
+              "wrong": 3
+            },
+            "weighted_development_coverage": {
+              "accepted": 557,
+              "correct": 553,
+              "mispairs": 0,
+              "wrong": 4
+            }
+          },
+          "wrong": 25
+        },
+        "exact_mixed_jitter_2": {
+          "correct": 284,
+          "mispaired": 0,
+          "pairs": 294,
+          "votes": {
+            "1": {
+              "accepted": 294,
+              "correct": 284,
+              "mispairs": 0,
+              "wrong": 10
+            },
+            "2": {
+              "accepted": 287,
+              "correct": 280,
+              "mispairs": 0,
+              "wrong": 7
+            },
+            "3": {
+              "accepted": 252,
+              "correct": 250,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "class_dev": {
+              "accepted": 201,
+              "correct": 198,
+              "mispairs": 0,
+              "wrong": 3
+            },
+            "fusion_development_coverage": {
+              "accepted": 259,
+              "correct": 258,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "global_dev": {
+              "accepted": 252,
+              "correct": 250,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "weighted_development_coverage": {
+              "accepted": 260,
+              "correct": 259,
+              "mispairs": 0,
+              "wrong": 1
+            }
+          },
+          "wrong": 10
+        },
+        "exact_mixed_jitter_5": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "votes": {
+            "1": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "2": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "3": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "class_dev": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "fusion_development_coverage": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "global_dev": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "weighted_development_coverage": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            }
+          },
+          "wrong": 0
+        },
+        "guarded_jitter_0": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "votes": {
+            "1": {
+              "accepted": 3597,
+              "correct": 3438,
+              "mispairs": 0,
+              "wrong": 159
+            },
+            "2": {
+              "accepted": 3503,
+              "correct": 3394,
+              "mispairs": 0,
+              "wrong": 109
+            },
+            "3": {
+              "accepted": 3115,
+              "correct": 3079,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "class_dev": {
+              "accepted": 2647,
+              "correct": 2588,
+              "mispairs": 0,
+              "wrong": 59
+            },
+            "fusion_development_coverage": {
+              "accepted": 3117,
+              "correct": 3087,
+              "mispairs": 0,
+              "wrong": 30
+            },
+            "global_dev": {
+              "accepted": 3115,
+              "correct": 3079,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "weighted_development_coverage": {
+              "accepted": 3132,
+              "correct": 3100,
+              "mispairs": 0,
+              "wrong": 32
+            }
+          },
+          "wrong": 159
+        },
+        "guarded_jitter_1": {
+          "correct": 3059,
+          "mispaired": 0,
+          "pairs": 3201,
+          "votes": {
+            "1": {
+              "accepted": 3201,
+              "correct": 3059,
+              "mispairs": 0,
+              "wrong": 142
+            },
+            "2": {
+              "accepted": 3117,
+              "correct": 3019,
+              "mispairs": 0,
+              "wrong": 98
+            },
+            "3": {
+              "accepted": 2775,
+              "correct": 2743,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "class_dev": {
+              "accepted": 2359,
+              "correct": 2304,
+              "mispairs": 0,
+              "wrong": 55
+            },
+            "fusion_development_coverage": {
+              "accepted": 2778,
+              "correct": 2749,
+              "mispairs": 0,
+              "wrong": 29
+            },
+            "global_dev": {
+              "accepted": 2775,
+              "correct": 2743,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "weighted_development_coverage": {
+              "accepted": 2793,
+              "correct": 2762,
+              "mispairs": 0,
+              "wrong": 31
+            }
+          },
+          "wrong": 142
+        },
+        "guarded_jitter_2": {
+          "correct": 3022,
+          "mispaired": 0,
+          "pairs": 3164,
+          "votes": {
+            "1": {
+              "accepted": 3164,
+              "correct": 3022,
+              "mispairs": 0,
+              "wrong": 142
+            },
+            "2": {
+              "accepted": 3083,
+              "correct": 2984,
+              "mispairs": 0,
+              "wrong": 99
+            },
+            "3": {
+              "accepted": 2739,
+              "correct": 2707,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "class_dev": {
+              "accepted": 2337,
+              "correct": 2282,
+              "mispairs": 0,
+              "wrong": 55
+            },
+            "fusion_development_coverage": {
+              "accepted": 2745,
+              "correct": 2716,
+              "mispairs": 0,
+              "wrong": 29
+            },
+            "global_dev": {
+              "accepted": 2739,
+              "correct": 2707,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "weighted_development_coverage": {
+              "accepted": 2759,
+              "correct": 2728,
+              "mispairs": 0,
+              "wrong": 31
+            }
+          },
+          "wrong": 142
+        },
+        "guarded_jitter_5": {
+          "correct": 225,
+          "mispaired": 0,
+          "pairs": 235,
+          "votes": {
+            "1": {
+              "accepted": 235,
+              "correct": 225,
+              "mispairs": 0,
+              "wrong": 10
+            },
+            "2": {
+              "accepted": 230,
+              "correct": 222,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "3": {
+              "accepted": 199,
+              "correct": 198,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "class_dev": {
+              "accepted": 163,
+              "correct": 159,
+              "mispairs": 0,
+              "wrong": 4
+            },
+            "fusion_development_coverage": {
+              "accepted": 202,
+              "correct": 201,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "global_dev": {
+              "accepted": 199,
+              "correct": 198,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "weighted_development_coverage": {
+              "accepted": 200,
+              "correct": 199,
+              "mispairs": 0,
+              "wrong": 1
+            }
+          },
+          "wrong": 10
+        },
+        "identity": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "votes": {
+            "1": {
+              "accepted": 3597,
+              "correct": 3438,
+              "mispairs": 0,
+              "wrong": 159
+            },
+            "2": {
+              "accepted": 3503,
+              "correct": 3394,
+              "mispairs": 0,
+              "wrong": 109
+            },
+            "3": {
+              "accepted": 3115,
+              "correct": 3079,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "class_dev": {
+              "accepted": 2647,
+              "correct": 2588,
+              "mispairs": 0,
+              "wrong": 59
+            },
+            "fusion_development_coverage": {
+              "accepted": 3117,
+              "correct": 3087,
+              "mispairs": 0,
+              "wrong": 30
+            },
+            "global_dev": {
+              "accepted": 3115,
+              "correct": 3079,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "weighted_development_coverage": {
+              "accepted": 3132,
+              "correct": 3100,
+              "mispairs": 0,
+              "wrong": 32
+            }
+          },
+          "wrong": 159
+        },
+        "interval_mixed_jitter_0": {
+          "correct": 2997,
+          "mispaired": 0,
+          "pairs": 3137,
+          "votes": {
+            "1": {
+              "accepted": 3137,
+              "correct": 2997,
+              "mispairs": 0,
+              "wrong": 140
+            },
+            "2": {
+              "accepted": 3056,
+              "correct": 2959,
+              "mispairs": 0,
+              "wrong": 97
+            },
+            "3": {
+              "accepted": 2719,
+              "correct": 2687,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "class_dev": {
+              "accepted": 2317,
+              "correct": 2262,
+              "mispairs": 0,
+              "wrong": 55
+            },
+            "fusion_development_coverage": {
+              "accepted": 2724,
+              "correct": 2695,
+              "mispairs": 0,
+              "wrong": 29
+            },
+            "global_dev": {
+              "accepted": 2719,
+              "correct": 2687,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "weighted_development_coverage": {
+              "accepted": 2738,
+              "correct": 2707,
+              "mispairs": 0,
+              "wrong": 31
+            }
+          },
+          "wrong": 140
+        },
+        "interval_mixed_jitter_1": {
+          "correct": 2997,
+          "mispaired": 0,
+          "pairs": 3137,
+          "votes": {
+            "1": {
+              "accepted": 3137,
+              "correct": 2997,
+              "mispairs": 0,
+              "wrong": 140
+            },
+            "2": {
+              "accepted": 3056,
+              "correct": 2959,
+              "mispairs": 0,
+              "wrong": 97
+            },
+            "3": {
+              "accepted": 2719,
+              "correct": 2687,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "class_dev": {
+              "accepted": 2317,
+              "correct": 2262,
+              "mispairs": 0,
+              "wrong": 55
+            },
+            "fusion_development_coverage": {
+              "accepted": 2724,
+              "correct": 2695,
+              "mispairs": 0,
+              "wrong": 29
+            },
+            "global_dev": {
+              "accepted": 2719,
+              "correct": 2687,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "weighted_development_coverage": {
+              "accepted": 2738,
+              "correct": 2707,
+              "mispairs": 0,
+              "wrong": 31
+            }
+          },
+          "wrong": 140
+        },
+        "interval_mixed_jitter_2": {
+          "correct": 2997,
+          "mispaired": 0,
+          "pairs": 3137,
+          "votes": {
+            "1": {
+              "accepted": 3137,
+              "correct": 2997,
+              "mispairs": 0,
+              "wrong": 140
+            },
+            "2": {
+              "accepted": 3056,
+              "correct": 2959,
+              "mispairs": 0,
+              "wrong": 97
+            },
+            "3": {
+              "accepted": 2719,
+              "correct": 2687,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "class_dev": {
+              "accepted": 2317,
+              "correct": 2262,
+              "mispairs": 0,
+              "wrong": 55
+            },
+            "fusion_development_coverage": {
+              "accepted": 2724,
+              "correct": 2695,
+              "mispairs": 0,
+              "wrong": 29
+            },
+            "global_dev": {
+              "accepted": 2719,
+              "correct": 2687,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "weighted_development_coverage": {
+              "accepted": 2738,
+              "correct": 2707,
+              "mispairs": 0,
+              "wrong": 31
+            }
+          },
+          "wrong": 140
+        },
+        "interval_mixed_jitter_5": {
+          "correct": 225,
+          "mispaired": 0,
+          "pairs": 235,
+          "votes": {
+            "1": {
+              "accepted": 235,
+              "correct": 225,
+              "mispairs": 0,
+              "wrong": 10
+            },
+            "2": {
+              "accepted": 230,
+              "correct": 222,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "3": {
+              "accepted": 199,
+              "correct": 198,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "class_dev": {
+              "accepted": 163,
+              "correct": 159,
+              "mispairs": 0,
+              "wrong": 4
+            },
+            "fusion_development_coverage": {
+              "accepted": 202,
+              "correct": 201,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "global_dev": {
+              "accepted": 199,
+              "correct": 198,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "weighted_development_coverage": {
+              "accepted": 200,
+              "correct": 199,
+              "mispairs": 0,
+              "wrong": 1
+            }
+          },
+          "wrong": 10
+        },
+        "overlap": {
+          "correct": 3271,
+          "mispaired": 0,
+          "pairs": 3424,
+          "votes": {
+            "1": {
+              "accepted": 3424,
+              "correct": 3271,
+              "mispairs": 0,
+              "wrong": 153
+            },
+            "2": {
+              "accepted": 3333,
+              "correct": 3229,
+              "mispairs": 0,
+              "wrong": 104
+            },
+            "3": {
+              "accepted": 2957,
+              "correct": 2924,
+              "mispairs": 0,
+              "wrong": 33
+            },
+            "class_dev": {
+              "accepted": 2513,
+              "correct": 2458,
+              "mispairs": 0,
+              "wrong": 55
+            },
+            "fusion_development_coverage": {
+              "accepted": 2954,
+              "correct": 2926,
+              "mispairs": 0,
+              "wrong": 28
+            },
+            "global_dev": {
+              "accepted": 2957,
+              "correct": 2924,
+              "mispairs": 0,
+              "wrong": 33
+            },
+            "weighted_development_coverage": {
+              "accepted": 2968,
+              "correct": 2938,
+              "mispairs": 0,
+              "wrong": 30
+            }
+          },
+          "wrong": 153
+        },
+        "reconciled_jitter_0": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "votes": {
+            "1": {
+              "accepted": 3597,
+              "correct": 3438,
+              "mispairs": 0,
+              "wrong": 159
+            },
+            "2": {
+              "accepted": 3503,
+              "correct": 3394,
+              "mispairs": 0,
+              "wrong": 109
+            },
+            "3": {
+              "accepted": 3115,
+              "correct": 3079,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "class_dev": {
+              "accepted": 2647,
+              "correct": 2588,
+              "mispairs": 0,
+              "wrong": 59
+            },
+            "fusion_development_coverage": {
+              "accepted": 3117,
+              "correct": 3087,
+              "mispairs": 0,
+              "wrong": 30
+            },
+            "global_dev": {
+              "accepted": 3115,
+              "correct": 3079,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "weighted_development_coverage": {
+              "accepted": 3132,
+              "correct": 3100,
+              "mispairs": 0,
+              "wrong": 32
+            }
+          },
+          "wrong": 159
+        },
+        "reconciled_jitter_1": {
+          "correct": 3061,
+          "mispaired": 0,
+          "pairs": 3203,
+          "votes": {
+            "1": {
+              "accepted": 3203,
+              "correct": 3061,
+              "mispairs": 0,
+              "wrong": 142
+            },
+            "2": {
+              "accepted": 3119,
+              "correct": 3021,
+              "mispairs": 0,
+              "wrong": 98
+            },
+            "3": {
+              "accepted": 2777,
+              "correct": 2745,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "class_dev": {
+              "accepted": 2361,
+              "correct": 2306,
+              "mispairs": 0,
+              "wrong": 55
+            },
+            "fusion_development_coverage": {
+              "accepted": 2780,
+              "correct": 2751,
+              "mispairs": 0,
+              "wrong": 29
+            },
+            "global_dev": {
+              "accepted": 2777,
+              "correct": 2745,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "weighted_development_coverage": {
+              "accepted": 2795,
+              "correct": 2764,
+              "mispairs": 0,
+              "wrong": 31
+            }
+          },
+          "wrong": 142
+        },
+        "reconciled_jitter_2": {
+          "correct": 3023,
+          "mispaired": 0,
+          "pairs": 3165,
+          "votes": {
+            "1": {
+              "accepted": 3165,
+              "correct": 3023,
+              "mispairs": 0,
+              "wrong": 142
+            },
+            "2": {
+              "accepted": 3084,
+              "correct": 2985,
+              "mispairs": 0,
+              "wrong": 99
+            },
+            "3": {
+              "accepted": 2740,
+              "correct": 2708,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "class_dev": {
+              "accepted": 2338,
+              "correct": 2283,
+              "mispairs": 0,
+              "wrong": 55
+            },
+            "fusion_development_coverage": {
+              "accepted": 2746,
+              "correct": 2717,
+              "mispairs": 0,
+              "wrong": 29
+            },
+            "global_dev": {
+              "accepted": 2740,
+              "correct": 2708,
+              "mispairs": 0,
+              "wrong": 32
+            },
+            "weighted_development_coverage": {
+              "accepted": 2760,
+              "correct": 2729,
+              "mispairs": 0,
+              "wrong": 31
+            }
+          },
+          "wrong": 142
+        },
+        "reconciled_jitter_5": {
+          "correct": 225,
+          "mispaired": 0,
+          "pairs": 235,
+          "votes": {
+            "1": {
+              "accepted": 235,
+              "correct": 225,
+              "mispairs": 0,
+              "wrong": 10
+            },
+            "2": {
+              "accepted": 230,
+              "correct": 222,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "3": {
+              "accepted": 199,
+              "correct": 198,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "class_dev": {
+              "accepted": 163,
+              "correct": 159,
+              "mispairs": 0,
+              "wrong": 4
+            },
+            "fusion_development_coverage": {
+              "accepted": 202,
+              "correct": 201,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "global_dev": {
+              "accepted": 199,
+              "correct": 198,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "weighted_development_coverage": {
+              "accepted": 200,
+              "correct": 199,
+              "mispairs": 0,
+              "wrong": 1
+            }
+          },
+          "wrong": 10
+        }
+      },
+      "left_rows": 3597,
+      "right_rows": 3597
+    },
+    "dense_dropout": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "votes": {
+            "1": {
+              "accepted": 1213,
+              "correct": 1162,
+              "mispairs": 0,
+              "wrong": 51
+            },
+            "2": {
+              "accepted": 1180,
+              "correct": 1145,
+              "mispairs": 0,
+              "wrong": 35
+            },
+            "3": {
+              "accepted": 1052,
+              "correct": 1041,
+              "mispairs": 0,
+              "wrong": 11
+            },
+            "class_dev": {
+              "accepted": 900,
+              "correct": 883,
+              "mispairs": 0,
+              "wrong": 17
+            },
+            "fusion_development_coverage": {
+              "accepted": 1067,
+              "correct": 1054,
+              "mispairs": 0,
+              "wrong": 13
+            },
+            "global_dev": {
+              "accepted": 1052,
+              "correct": 1041,
+              "mispairs": 0,
+              "wrong": 11
+            },
+            "weighted_development_coverage": {
+              "accepted": 1070,
+              "correct": 1058,
+              "mispairs": 0,
+              "wrong": 12
+            }
+          },
+          "wrong": 51
+        },
+        "exact_mixed_jitter_1": {
+          "correct": 235,
+          "mispaired": 0,
+          "pairs": 249,
+          "votes": {
+            "1": {
+              "accepted": 249,
+              "correct": 235,
+              "mispairs": 0,
+              "wrong": 14
+            },
+            "2": {
+              "accepted": 235,
+              "correct": 226,
+              "mispairs": 0,
+              "wrong": 9
+            },
+            "3": {
+              "accepted": 208,
+              "correct": 206,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "class_dev": {
+              "accepted": 174,
+              "correct": 172,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "fusion_development_coverage": {
+              "accepted": 215,
+              "correct": 211,
+              "mispairs": 0,
+              "wrong": 4
+            },
+            "global_dev": {
+              "accepted": 208,
+              "correct": 206,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "weighted_development_coverage": {
+              "accepted": 216,
+              "correct": 213,
+              "mispairs": 0,
+              "wrong": 3
+            }
+          },
+          "wrong": 14
+        },
+        "exact_mixed_jitter_2": {
+          "correct": 167,
+          "mispaired": 0,
+          "pairs": 174,
+          "votes": {
+            "1": {
+              "accepted": 174,
+              "correct": 167,
+              "mispairs": 0,
+              "wrong": 7
+            },
+            "2": {
+              "accepted": 168,
+              "correct": 163,
+              "mispairs": 0,
+              "wrong": 5
+            },
+            "3": {
+              "accepted": 144,
+              "correct": 144,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "class_dev": {
+              "accepted": 119,
+              "correct": 117,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "fusion_development_coverage": {
+              "accepted": 150,
+              "correct": 149,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "global_dev": {
+              "accepted": 144,
+              "correct": 144,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "weighted_development_coverage": {
+              "accepted": 153,
+              "correct": 152,
+              "mispairs": 0,
+              "wrong": 1
+            }
+          },
+          "wrong": 7
+        },
+        "exact_mixed_jitter_5": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "votes": {
+            "1": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "2": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "3": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "class_dev": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "fusion_development_coverage": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "global_dev": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            },
+            "weighted_development_coverage": {
+              "accepted": 0,
+              "correct": 0,
+              "mispairs": 0,
+              "wrong": 0
+            }
+          },
+          "wrong": 0
+        },
+        "guarded_jitter_0": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "votes": {
+            "1": {
+              "accepted": 1213,
+              "correct": 1162,
+              "mispairs": 0,
+              "wrong": 51
+            },
+            "2": {
+              "accepted": 1180,
+              "correct": 1145,
+              "mispairs": 0,
+              "wrong": 35
+            },
+            "3": {
+              "accepted": 1052,
+              "correct": 1041,
+              "mispairs": 0,
+              "wrong": 11
+            },
+            "class_dev": {
+              "accepted": 900,
+              "correct": 883,
+              "mispairs": 0,
+              "wrong": 17
+            },
+            "fusion_development_coverage": {
+              "accepted": 1067,
+              "correct": 1054,
+              "mispairs": 0,
+              "wrong": 13
+            },
+            "global_dev": {
+              "accepted": 1052,
+              "correct": 1041,
+              "mispairs": 0,
+              "wrong": 11
+            },
+            "weighted_development_coverage": {
+              "accepted": 1070,
+              "correct": 1058,
+              "mispairs": 0,
+              "wrong": 12
+            }
+          },
+          "wrong": 51
+        },
+        "guarded_jitter_1": {
+          "correct": 869,
+          "mispaired": 0,
+          "pairs": 911,
+          "votes": {
+            "1": {
+              "accepted": 911,
+              "correct": 869,
+              "mispairs": 0,
+              "wrong": 42
+            },
+            "2": {
+              "accepted": 881,
+              "correct": 853,
+              "mispairs": 0,
+              "wrong": 28
+            },
+            "3": {
+              "accepted": 782,
+              "correct": 773,
+              "mispairs": 0,
+              "wrong": 9
+            },
+            "class_dev": {
+              "accepted": 676,
+              "correct": 662,
+              "mispairs": 0,
+              "wrong": 14
+            },
+            "fusion_development_coverage": {
+              "accepted": 793,
+              "correct": 780,
+              "mispairs": 0,
+              "wrong": 13
+            },
+            "global_dev": {
+              "accepted": 782,
+              "correct": 773,
+              "mispairs": 0,
+              "wrong": 9
+            },
+            "weighted_development_coverage": {
+              "accepted": 799,
+              "correct": 787,
+              "mispairs": 0,
+              "wrong": 12
+            }
+          },
+          "wrong": 42
+        },
+        "guarded_jitter_2": {
+          "correct": 791,
+          "mispaired": 0,
+          "pairs": 830,
+          "votes": {
+            "1": {
+              "accepted": 830,
+              "correct": 791,
+              "mispairs": 0,
+              "wrong": 39
+            },
+            "2": {
+              "accepted": 805,
+              "correct": 779,
+              "mispairs": 0,
+              "wrong": 26
+            },
+            "3": {
+              "accepted": 710,
+              "correct": 702,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "class_dev": {
+              "accepted": 615,
+              "correct": 601,
+              "mispairs": 0,
+              "wrong": 14
+            },
+            "fusion_development_coverage": {
+              "accepted": 722,
+              "correct": 712,
+              "mispairs": 0,
+              "wrong": 10
+            },
+            "global_dev": {
+              "accepted": 710,
+              "correct": 702,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "weighted_development_coverage": {
+              "accepted": 728,
+              "correct": 718,
+              "mispairs": 0,
+              "wrong": 10
+            }
+          },
+          "wrong": 39
+        },
+        "guarded_jitter_5": {
+          "correct": 174,
+          "mispaired": 0,
+          "pairs": 182,
+          "votes": {
+            "1": {
+              "accepted": 182,
+              "correct": 174,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "2": {
+              "accepted": 179,
+              "correct": 174,
+              "mispairs": 0,
+              "wrong": 5
+            },
+            "3": {
+              "accepted": 162,
+              "correct": 161,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "class_dev": {
+              "accepted": 126,
+              "correct": 124,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "fusion_development_coverage": {
+              "accepted": 165,
+              "correct": 163,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "global_dev": {
+              "accepted": 162,
+              "correct": 161,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "weighted_development_coverage": {
+              "accepted": 166,
+              "correct": 165,
+              "mispairs": 0,
+              "wrong": 1
+            }
+          },
+          "wrong": 8
+        },
+        "identity": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "votes": {
+            "1": {
+              "accepted": 1213,
+              "correct": 1162,
+              "mispairs": 0,
+              "wrong": 51
+            },
+            "2": {
+              "accepted": 1180,
+              "correct": 1145,
+              "mispairs": 0,
+              "wrong": 35
+            },
+            "3": {
+              "accepted": 1052,
+              "correct": 1041,
+              "mispairs": 0,
+              "wrong": 11
+            },
+            "class_dev": {
+              "accepted": 900,
+              "correct": 883,
+              "mispairs": 0,
+              "wrong": 17
+            },
+            "fusion_development_coverage": {
+              "accepted": 1067,
+              "correct": 1054,
+              "mispairs": 0,
+              "wrong": 13
+            },
+            "global_dev": {
+              "accepted": 1052,
+              "correct": 1041,
+              "mispairs": 0,
+              "wrong": 11
+            },
+            "weighted_development_coverage": {
+              "accepted": 1070,
+              "correct": 1058,
+              "mispairs": 0,
+              "wrong": 12
+            }
+          },
+          "wrong": 51
+        },
+        "interval_mixed_jitter_0": {
+          "correct": 723,
+          "mispaired": 0,
+          "pairs": 759,
+          "votes": {
+            "1": {
+              "accepted": 759,
+              "correct": 723,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "2": {
+              "accepted": 737,
+              "correct": 713,
+              "mispairs": 0,
+              "wrong": 24
+            },
+            "3": {
+              "accepted": 653,
+              "correct": 645,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "class_dev": {
+              "accepted": 569,
+              "correct": 556,
+              "mispairs": 0,
+              "wrong": 13
+            },
+            "fusion_development_coverage": {
+              "accepted": 660,
+              "correct": 651,
+              "mispairs": 0,
+              "wrong": 9
+            },
+            "global_dev": {
+              "accepted": 653,
+              "correct": 645,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "weighted_development_coverage": {
+              "accepted": 665,
+              "correct": 656,
+              "mispairs": 0,
+              "wrong": 9
+            }
+          },
+          "wrong": 36
+        },
+        "interval_mixed_jitter_1": {
+          "correct": 723,
+          "mispaired": 0,
+          "pairs": 759,
+          "votes": {
+            "1": {
+              "accepted": 759,
+              "correct": 723,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "2": {
+              "accepted": 737,
+              "correct": 713,
+              "mispairs": 0,
+              "wrong": 24
+            },
+            "3": {
+              "accepted": 653,
+              "correct": 645,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "class_dev": {
+              "accepted": 569,
+              "correct": 556,
+              "mispairs": 0,
+              "wrong": 13
+            },
+            "fusion_development_coverage": {
+              "accepted": 660,
+              "correct": 651,
+              "mispairs": 0,
+              "wrong": 9
+            },
+            "global_dev": {
+              "accepted": 653,
+              "correct": 645,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "weighted_development_coverage": {
+              "accepted": 665,
+              "correct": 656,
+              "mispairs": 0,
+              "wrong": 9
+            }
+          },
+          "wrong": 36
+        },
+        "interval_mixed_jitter_2": {
+          "correct": 723,
+          "mispaired": 0,
+          "pairs": 759,
+          "votes": {
+            "1": {
+              "accepted": 759,
+              "correct": 723,
+              "mispairs": 0,
+              "wrong": 36
+            },
+            "2": {
+              "accepted": 737,
+              "correct": 713,
+              "mispairs": 0,
+              "wrong": 24
+            },
+            "3": {
+              "accepted": 653,
+              "correct": 645,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "class_dev": {
+              "accepted": 569,
+              "correct": 556,
+              "mispairs": 0,
+              "wrong": 13
+            },
+            "fusion_development_coverage": {
+              "accepted": 660,
+              "correct": 651,
+              "mispairs": 0,
+              "wrong": 9
+            },
+            "global_dev": {
+              "accepted": 653,
+              "correct": 645,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "weighted_development_coverage": {
+              "accepted": 665,
+              "correct": 656,
+              "mispairs": 0,
+              "wrong": 9
+            }
+          },
+          "wrong": 36
+        },
+        "interval_mixed_jitter_5": {
+          "correct": 174,
+          "mispaired": 0,
+          "pairs": 182,
+          "votes": {
+            "1": {
+              "accepted": 182,
+              "correct": 174,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "2": {
+              "accepted": 179,
+              "correct": 174,
+              "mispairs": 0,
+              "wrong": 5
+            },
+            "3": {
+              "accepted": 162,
+              "correct": 161,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "class_dev": {
+              "accepted": 126,
+              "correct": 124,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "fusion_development_coverage": {
+              "accepted": 165,
+              "correct": 163,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "global_dev": {
+              "accepted": 162,
+              "correct": 161,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "weighted_development_coverage": {
+              "accepted": 166,
+              "correct": 165,
+              "mispairs": 0,
+              "wrong": 1
+            }
+          },
+          "wrong": 8
+        },
+        "overlap": {
+          "correct": 1120,
+          "mispaired": 7,
+          "pairs": 1171,
+          "votes": {
+            "1": {
+              "accepted": 1171,
+              "correct": 1120,
+              "mispairs": 7,
+              "wrong": 51
+            },
+            "2": {
+              "accepted": 1138,
+              "correct": 1104,
+              "mispairs": 6,
+              "wrong": 34
+            },
+            "3": {
+              "accepted": 1011,
+              "correct": 1002,
+              "mispairs": 4,
+              "wrong": 9
+            },
+            "class_dev": {
+              "accepted": 868,
+              "correct": 853,
+              "mispairs": 4,
+              "wrong": 15
+            },
+            "fusion_development_coverage": {
+              "accepted": 1026,
+              "correct": 1014,
+              "mispairs": 6,
+              "wrong": 12
+            },
+            "global_dev": {
+              "accepted": 1011,
+              "correct": 1002,
+              "mispairs": 4,
+              "wrong": 9
+            },
+            "weighted_development_coverage": {
+              "accepted": 1029,
+              "correct": 1018,
+              "mispairs": 6,
+              "wrong": 11
+            }
+          },
+          "wrong": 51
+        },
+        "reconciled_jitter_0": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "votes": {
+            "1": {
+              "accepted": 1213,
+              "correct": 1162,
+              "mispairs": 0,
+              "wrong": 51
+            },
+            "2": {
+              "accepted": 1180,
+              "correct": 1145,
+              "mispairs": 0,
+              "wrong": 35
+            },
+            "3": {
+              "accepted": 1052,
+              "correct": 1041,
+              "mispairs": 0,
+              "wrong": 11
+            },
+            "class_dev": {
+              "accepted": 900,
+              "correct": 883,
+              "mispairs": 0,
+              "wrong": 17
+            },
+            "fusion_development_coverage": {
+              "accepted": 1067,
+              "correct": 1054,
+              "mispairs": 0,
+              "wrong": 13
+            },
+            "global_dev": {
+              "accepted": 1052,
+              "correct": 1041,
+              "mispairs": 0,
+              "wrong": 11
+            },
+            "weighted_development_coverage": {
+              "accepted": 1070,
+              "correct": 1058,
+              "mispairs": 0,
+              "wrong": 12
+            }
+          },
+          "wrong": 51
+        },
+        "reconciled_jitter_1": {
+          "correct": 870,
+          "mispaired": 0,
+          "pairs": 912,
+          "votes": {
+            "1": {
+              "accepted": 912,
+              "correct": 870,
+              "mispairs": 0,
+              "wrong": 42
+            },
+            "2": {
+              "accepted": 882,
+              "correct": 854,
+              "mispairs": 0,
+              "wrong": 28
+            },
+            "3": {
+              "accepted": 783,
+              "correct": 774,
+              "mispairs": 0,
+              "wrong": 9
+            },
+            "class_dev": {
+              "accepted": 677,
+              "correct": 663,
+              "mispairs": 0,
+              "wrong": 14
+            },
+            "fusion_development_coverage": {
+              "accepted": 794,
+              "correct": 781,
+              "mispairs": 0,
+              "wrong": 13
+            },
+            "global_dev": {
+              "accepted": 783,
+              "correct": 774,
+              "mispairs": 0,
+              "wrong": 9
+            },
+            "weighted_development_coverage": {
+              "accepted": 800,
+              "correct": 788,
+              "mispairs": 0,
+              "wrong": 12
+            }
+          },
+          "wrong": 42
+        },
+        "reconciled_jitter_2": {
+          "correct": 792,
+          "mispaired": 0,
+          "pairs": 831,
+          "votes": {
+            "1": {
+              "accepted": 831,
+              "correct": 792,
+              "mispairs": 0,
+              "wrong": 39
+            },
+            "2": {
+              "accepted": 806,
+              "correct": 780,
+              "mispairs": 0,
+              "wrong": 26
+            },
+            "3": {
+              "accepted": 711,
+              "correct": 703,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "class_dev": {
+              "accepted": 616,
+              "correct": 602,
+              "mispairs": 0,
+              "wrong": 14
+            },
+            "fusion_development_coverage": {
+              "accepted": 723,
+              "correct": 713,
+              "mispairs": 0,
+              "wrong": 10
+            },
+            "global_dev": {
+              "accepted": 711,
+              "correct": 703,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "weighted_development_coverage": {
+              "accepted": 729,
+              "correct": 719,
+              "mispairs": 0,
+              "wrong": 10
+            }
+          },
+          "wrong": 39
+        },
+        "reconciled_jitter_5": {
+          "correct": 174,
+          "mispaired": 0,
+          "pairs": 182,
+          "votes": {
+            "1": {
+              "accepted": 182,
+              "correct": 174,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "2": {
+              "accepted": 179,
+              "correct": 174,
+              "mispairs": 0,
+              "wrong": 5
+            },
+            "3": {
+              "accepted": 162,
+              "correct": 161,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "class_dev": {
+              "accepted": 126,
+              "correct": 124,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "fusion_development_coverage": {
+              "accepted": 165,
+              "correct": 163,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "global_dev": {
+              "accepted": 162,
+              "correct": 161,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "weighted_development_coverage": {
+              "accepted": 166,
+              "correct": 165,
+              "mispairs": 0,
+              "wrong": 1
+            }
+          },
+          "wrong": 8
+        }
+      },
+      "left_rows": 1812,
+      "right_rows": 2415
+    },
+    "mild_dropout": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "votes": {
+            "1": {
+              "accepted": 2471,
+              "correct": 2355,
+              "mispairs": 0,
+              "wrong": 116
+            },
+            "2": {
+              "accepted": 2405,
+              "correct": 2326,
+              "mispairs": 0,
+              "wrong": 79
+            },
+            "3": {
+              "accepted": 2132,
+              "correct": 2106,
+              "mispairs": 0,
+              "wrong": 26
+            },
+            "class_dev": {
+              "accepted": 1822,
+              "correct": 1780,
+              "mispairs": 0,
+              "wrong": 42
+            },
+            "fusion_development_coverage": {
+              "accepted": 2140,
+              "correct": 2119,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "global_dev": {
+              "accepted": 2132,
+              "correct": 2106,
+              "mispairs": 0,
+              "wrong": 26
+            },
+            "weighted_development_coverage": {
+              "accepted": 2149,
+              "correct": 2127,
+              "mispairs": 0,
+              "wrong": 22
+            }
+          },
+          "wrong": 116
+        },
+        "exact_mixed_jitter_1": {
+          "correct": 422,
+          "mispaired": 0,
+          "pairs": 432,
+          "votes": {
+            "1": {
+              "accepted": 432,
+              "correct": 422,
+              "mispairs": 0,
+              "wrong": 10
+            },
+            "2": {
+              "accepted": 425,
+              "correct": 417,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "3": {
+              "accepted": 381,
+              "correct": 380,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "class_dev": {
+              "accepted": 318,
+              "correct": 316,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "fusion_development_coverage": {
+              "accepted": 384,
+              "correct": 381,
+              "mispairs": 0,
+              "wrong": 3
+            },
+            "global_dev": {
+              "accepted": 381,
+              "correct": 380,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "weighted_development_coverage": {
+              "accepted": 385,
+              "correct": 382,
+              "mispairs": 0,
+              "wrong": 3
+            }
+          },
+          "wrong": 10
+        },
+        "exact_mixed_jitter_2": {
+          "correct": 266,
+          "mispaired": 0,
+          "pairs": 276,
+          "votes": {
+            "1": {
+              "accepted": 276,
+              "correct": 266,
+              "mispairs": 0,
+              "wrong": 10
+            },
+            "2": {
+              "accepted": 271,
+              "correct": 264,
+              "mispairs": 0,
+              "wrong": 7
+            },
+            "3": {
+              "accepted": 235,
+              "correct": 232,
+              "mispairs": 0,
+              "wrong": 3
+            },
+            "class_dev": {
+              "accepted": 199,
+              "correct": 195,
+              "mispairs": 0,
+              "wrong": 4
+            },
+            "fusion_development_coverage": {
+              "accepted": 239,
+              "correct": 237,
+              "mispairs": 0,
+              "wrong": 2
+            },
+            "global_dev": {
+              "accepted": 235,
+              "correct": 232,
+              "mispairs": 0,
+              "wrong": 3
+            },
+            "weighted_development_coverage": {
+              "accepted": 239,
+              "correct": 237,
+              "mispairs": 0,
+              "wrong": 2
+            }
+          },
+          "wrong": 10
+        },
+        "exact_mixed_jitter_5": {
+          "correct": 70,
+          "mispaired": 0,
+          "pairs": 75,
+          "votes": {
+            "1": {
+              "accepted": 75,
+              "correct": 70,
+              "mispairs": 0,
+              "wrong": 5
+            },
+            "2": {
+              "accepted": 74,
+              "correct": 69,
+              "mispairs": 0,
+              "wrong": 5
+            },
+            "3": {
+              "accepted": 60,
+              "correct": 59,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "class_dev": {
+              "accepted": 49,
+              "correct": 48,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "fusion_development_coverage": {
+              "accepted": 60,
+              "correct": 59,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "global_dev": {
+              "accepted": 60,
+              "correct": 59,
+              "mispairs": 0,
+              "wrong": 1
+            },
+            "weighted_development_coverage": {
+              "accepted": 60,
+              "correct": 59,
+              "mispairs": 0,
+              "wrong": 1
+            }
+          },
+          "wrong": 5
+        },
+        "guarded_jitter_0": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "votes": {
+            "1": {
+              "accepted": 2471,
+              "correct": 2355,
+              "mispairs": 0,
+              "wrong": 116
+            },
+            "2": {
+              "accepted": 2405,
+              "correct": 2326,
+              "mispairs": 0,
+              "wrong": 79
+            },
+            "3": {
+              "accepted": 2132,
+              "correct": 2106,
+              "mispairs": 0,
+              "wrong": 26
+            },
+            "class_dev": {
+              "accepted": 1822,
+              "correct": 1780,
+              "mispairs": 0,
+              "wrong": 42
+            },
+            "fusion_development_coverage": {
+              "accepted": 2140,
+              "correct": 2119,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "global_dev": {
+              "accepted": 2132,
+              "correct": 2106,
+              "mispairs": 0,
+              "wrong": 26
+            },
+            "weighted_development_coverage": {
+              "accepted": 2149,
+              "correct": 2127,
+              "mispairs": 0,
+              "wrong": 22
+            }
+          },
+          "wrong": 116
+        },
+        "guarded_jitter_1": {
+          "correct": 2092,
+          "mispaired": 0,
+          "pairs": 2191,
+          "votes": {
+            "1": {
+              "accepted": 2191,
+              "correct": 2092,
+              "mispairs": 0,
+              "wrong": 99
+            },
+            "2": {
+              "accepted": 2135,
+              "correct": 2067,
+              "mispairs": 0,
+              "wrong": 68
+            },
+            "3": {
+              "accepted": 1892,
+              "correct": 1871,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "class_dev": {
+              "accepted": 1625,
+              "correct": 1588,
+              "mispairs": 0,
+              "wrong": 37
+            },
+            "fusion_development_coverage": {
+              "accepted": 1902,
+              "correct": 1883,
+              "mispairs": 0,
+              "wrong": 19
+            },
+            "global_dev": {
+              "accepted": 1892,
+              "correct": 1871,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "weighted_development_coverage": {
+              "accepted": 1912,
+              "correct": 1892,
+              "mispairs": 0,
+              "wrong": 20
+            }
+          },
+          "wrong": 99
+        },
+        "guarded_jitter_2": {
+          "correct": 2020,
+          "mispaired": 0,
+          "pairs": 2118,
+          "votes": {
+            "1": {
+              "accepted": 2118,
+              "correct": 2020,
+              "mispairs": 0,
+              "wrong": 98
+            },
+            "2": {
+              "accepted": 2061,
+              "correct": 1995,
+              "mispairs": 0,
+              "wrong": 66
+            },
+            "3": {
+              "accepted": 1828,
+              "correct": 1807,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "class_dev": {
+              "accepted": 1572,
+              "correct": 1535,
+              "mispairs": 0,
+              "wrong": 37
+            },
+            "fusion_development_coverage": {
+              "accepted": 1836,
+              "correct": 1817,
+              "mispairs": 0,
+              "wrong": 19
+            },
+            "global_dev": {
+              "accepted": 1828,
+              "correct": 1807,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "weighted_development_coverage": {
+              "accepted": 1846,
+              "correct": 1826,
+              "mispairs": 0,
+              "wrong": 20
+            }
+          },
+          "wrong": 98
+        },
+        "guarded_jitter_5": {
+          "correct": 335,
+          "mispaired": 0,
+          "pairs": 356,
+          "votes": {
+            "1": {
+              "accepted": 356,
+              "correct": 335,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "2": {
+              "accepted": 347,
+              "correct": 331,
+              "mispairs": 0,
+              "wrong": 16
+            },
+            "3": {
+              "accepted": 304,
+              "correct": 298,
+              "mispairs": 0,
+              "wrong": 6
+            },
+            "class_dev": {
+              "accepted": 255,
+              "correct": 247,
+              "mispairs": 0,
+              "wrong": 8
+            },
+            "fusion_development_coverage": {
+              "accepted": 303,
+              "correct": 299,
+              "mispairs": 0,
+              "wrong": 4
+            },
+            "global_dev": {
+              "accepted": 304,
+              "correct": 298,
+              "mispairs": 0,
+              "wrong": 6
+            },
+            "weighted_development_coverage": {
+              "accepted": 303,
+              "correct": 299,
+              "mispairs": 0,
+              "wrong": 4
+            }
+          },
+          "wrong": 21
+        },
+        "identity": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "votes": {
+            "1": {
+              "accepted": 2471,
+              "correct": 2355,
+              "mispairs": 0,
+              "wrong": 116
+            },
+            "2": {
+              "accepted": 2405,
+              "correct": 2326,
+              "mispairs": 0,
+              "wrong": 79
+            },
+            "3": {
+              "accepted": 2132,
+              "correct": 2106,
+              "mispairs": 0,
+              "wrong": 26
+            },
+            "class_dev": {
+              "accepted": 1822,
+              "correct": 1780,
+              "mispairs": 0,
+              "wrong": 42
+            },
+            "fusion_development_coverage": {
+              "accepted": 2140,
+              "correct": 2119,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "global_dev": {
+              "accepted": 2132,
+              "correct": 2106,
+              "mispairs": 0,
+              "wrong": 26
+            },
+            "weighted_development_coverage": {
+              "accepted": 2149,
+              "correct": 2127,
+              "mispairs": 0,
+              "wrong": 22
+            }
+          },
+          "wrong": 116
+        },
+        "interval_mixed_jitter_0": {
+          "correct": 1987,
+          "mispaired": 0,
+          "pairs": 2083,
+          "votes": {
+            "1": {
+              "accepted": 2083,
+              "correct": 1987,
+              "mispairs": 0,
+              "wrong": 96
+            },
+            "2": {
+              "accepted": 2028,
+              "correct": 1962,
+              "mispairs": 0,
+              "wrong": 66
+            },
+            "3": {
+              "accepted": 1797,
+              "correct": 1776,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "class_dev": {
+              "accepted": 1545,
+              "correct": 1508,
+              "mispairs": 0,
+              "wrong": 37
+            },
+            "fusion_development_coverage": {
+              "accepted": 1805,
+              "correct": 1786,
+              "mispairs": 0,
+              "wrong": 19
+            },
+            "global_dev": {
+              "accepted": 1797,
+              "correct": 1776,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "weighted_development_coverage": {
+              "accepted": 1815,
+              "correct": 1795,
+              "mispairs": 0,
+              "wrong": 20
+            }
+          },
+          "wrong": 96
+        },
+        "interval_mixed_jitter_1": {
+          "correct": 1987,
+          "mispaired": 0,
+          "pairs": 2083,
+          "votes": {
+            "1": {
+              "accepted": 2083,
+              "correct": 1987,
+              "mispairs": 0,
+              "wrong": 96
+            },
+            "2": {
+              "accepted": 2028,
+              "correct": 1962,
+              "mispairs": 0,
+              "wrong": 66
+            },
+            "3": {
+              "accepted": 1797,
+              "correct": 1776,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "class_dev": {
+              "accepted": 1545,
+              "correct": 1508,
+              "mispairs": 0,
+              "wrong": 37
+            },
+            "fusion_development_coverage": {
+              "accepted": 1805,
+              "correct": 1786,
+              "mispairs": 0,
+              "wrong": 19
+            },
+            "global_dev": {
+              "accepted": 1797,
+              "correct": 1776,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "weighted_development_coverage": {
+              "accepted": 1815,
+              "correct": 1795,
+              "mispairs": 0,
+              "wrong": 20
+            }
+          },
+          "wrong": 96
+        },
+        "interval_mixed_jitter_2": {
+          "correct": 1987,
+          "mispaired": 0,
+          "pairs": 2083,
+          "votes": {
+            "1": {
+              "accepted": 2083,
+              "correct": 1987,
+              "mispairs": 0,
+              "wrong": 96
+            },
+            "2": {
+              "accepted": 2028,
+              "correct": 1962,
+              "mispairs": 0,
+              "wrong": 66
+            },
+            "3": {
+              "accepted": 1797,
+              "correct": 1776,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "class_dev": {
+              "accepted": 1545,
+              "correct": 1508,
+              "mispairs": 0,
+              "wrong": 37
+            },
+            "fusion_development_coverage": {
+              "accepted": 1805,
+              "correct": 1786,
+              "mispairs": 0,
+              "wrong": 19
+            },
+            "global_dev": {
+              "accepted": 1797,
+              "correct": 1776,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "weighted_development_coverage": {
+              "accepted": 1815,
+              "correct": 1795,
+              "mispairs": 0,
+              "wrong": 20
+            }
+          },
+          "wrong": 96
+        },
+        "interval_mixed_jitter_5": {
+          "correct": 271,
+          "mispaired": 1,
+          "pairs": 288,
+          "votes": {
+            "1": {
+              "accepted": 288,
+              "correct": 271,
+              "mispairs": 1,
+              "wrong": 17
+            },
+            "2": {
+              "accepted": 280,
+              "correct": 268,
+              "mispairs": 1,
+              "wrong": 12
+            },
+            "3": {
+              "accepted": 248,
+              "correct": 243,
+              "mispairs": 0,
+              "wrong": 5
+            },
+            "class_dev": {
+              "accepted": 211,
+              "correct": 203,
+              "mispairs": 1,
+              "wrong": 8
+            },
+            "fusion_development_coverage": {
+              "accepted": 250,
+              "correct": 246,
+              "mispairs": 1,
+              "wrong": 4
+            },
+            "global_dev": {
+              "accepted": 248,
+              "correct": 243,
+              "mispairs": 0,
+              "wrong": 5
+            },
+            "weighted_development_coverage": {
+              "accepted": 249,
+              "correct": 245,
+              "mispairs": 1,
+              "wrong": 4
+            }
+          },
+          "wrong": 17
+        },
+        "overlap": {
+          "correct": 2239,
+          "mispaired": 3,
+          "pairs": 2351,
+          "votes": {
+            "1": {
+              "accepted": 2351,
+              "correct": 2239,
+              "mispairs": 3,
+              "wrong": 112
+            },
+            "2": {
+              "accepted": 2288,
+              "correct": 2212,
+              "mispairs": 3,
+              "wrong": 76
+            },
+            "3": {
+              "accepted": 2023,
+              "correct": 1999,
+              "mispairs": 2,
+              "wrong": 24
+            },
+            "class_dev": {
+              "accepted": 1725,
+              "correct": 1686,
+              "mispairs": 2,
+              "wrong": 39
+            },
+            "fusion_development_coverage": {
+              "accepted": 2026,
+              "correct": 2007,
+              "mispairs": 2,
+              "wrong": 19
+            },
+            "global_dev": {
+              "accepted": 2023,
+              "correct": 1999,
+              "mispairs": 2,
+              "wrong": 24
+            },
+            "weighted_development_coverage": {
+              "accepted": 2034,
+              "correct": 2014,
+              "mispairs": 2,
+              "wrong": 20
+            }
+          },
+          "wrong": 112
+        },
+        "reconciled_jitter_0": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "votes": {
+            "1": {
+              "accepted": 2471,
+              "correct": 2355,
+              "mispairs": 0,
+              "wrong": 116
+            },
+            "2": {
+              "accepted": 2405,
+              "correct": 2326,
+              "mispairs": 0,
+              "wrong": 79
+            },
+            "3": {
+              "accepted": 2132,
+              "correct": 2106,
+              "mispairs": 0,
+              "wrong": 26
+            },
+            "class_dev": {
+              "accepted": 1822,
+              "correct": 1780,
+              "mispairs": 0,
+              "wrong": 42
+            },
+            "fusion_development_coverage": {
+              "accepted": 2140,
+              "correct": 2119,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "global_dev": {
+              "accepted": 2132,
+              "correct": 2106,
+              "mispairs": 0,
+              "wrong": 26
+            },
+            "weighted_development_coverage": {
+              "accepted": 2149,
+              "correct": 2127,
+              "mispairs": 0,
+              "wrong": 22
+            }
+          },
+          "wrong": 116
+        },
+        "reconciled_jitter_1": {
+          "correct": 2093,
+          "mispaired": 0,
+          "pairs": 2192,
+          "votes": {
+            "1": {
+              "accepted": 2192,
+              "correct": 2093,
+              "mispairs": 0,
+              "wrong": 99
+            },
+            "2": {
+              "accepted": 2136,
+              "correct": 2068,
+              "mispairs": 0,
+              "wrong": 68
+            },
+            "3": {
+              "accepted": 1893,
+              "correct": 1872,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "class_dev": {
+              "accepted": 1626,
+              "correct": 1589,
+              "mispairs": 0,
+              "wrong": 37
+            },
+            "fusion_development_coverage": {
+              "accepted": 1903,
+              "correct": 1884,
+              "mispairs": 0,
+              "wrong": 19
+            },
+            "global_dev": {
+              "accepted": 1893,
+              "correct": 1872,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "weighted_development_coverage": {
+              "accepted": 1913,
+              "correct": 1893,
+              "mispairs": 0,
+              "wrong": 20
+            }
+          },
+          "wrong": 99
+        },
+        "reconciled_jitter_2": {
+          "correct": 2021,
+          "mispaired": 0,
+          "pairs": 2119,
+          "votes": {
+            "1": {
+              "accepted": 2119,
+              "correct": 2021,
+              "mispairs": 0,
+              "wrong": 98
+            },
+            "2": {
+              "accepted": 2062,
+              "correct": 1996,
+              "mispairs": 0,
+              "wrong": 66
+            },
+            "3": {
+              "accepted": 1829,
+              "correct": 1808,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "class_dev": {
+              "accepted": 1573,
+              "correct": 1536,
+              "mispairs": 0,
+              "wrong": 37
+            },
+            "fusion_development_coverage": {
+              "accepted": 1837,
+              "correct": 1818,
+              "mispairs": 0,
+              "wrong": 19
+            },
+            "global_dev": {
+              "accepted": 1829,
+              "correct": 1808,
+              "mispairs": 0,
+              "wrong": 21
+            },
+            "weighted_development_coverage": {
+              "accepted": 1847,
+              "correct": 1827,
+              "mispairs": 0,
+              "wrong": 20
+            }
+          },
+          "wrong": 98
+        },
+        "reconciled_jitter_5": {
+          "correct": 335,
+          "mispaired": 1,
+          "pairs": 357,
+          "votes": {
+            "1": {
+              "accepted": 357,
+              "correct": 335,
+              "mispairs": 1,
+              "wrong": 22
+            },
+            "2": {
+              "accepted": 348,
+              "correct": 331,
+              "mispairs": 1,
+              "wrong": 17
+            },
+            "3": {
+              "accepted": 304,
+              "correct": 298,
+              "mispairs": 0,
+              "wrong": 6
+            },
+            "class_dev": {
+              "accepted": 256,
+              "correct": 247,
+              "mispairs": 1,
+              "wrong": 9
+            },
+            "fusion_development_coverage": {
+              "accepted": 304,
+              "correct": 299,
+              "mispairs": 1,
+              "wrong": 5
+            },
+            "global_dev": {
+              "accepted": 304,
+              "correct": 298,
+              "mispairs": 0,
+              "wrong": 6
+            },
+            "weighted_development_coverage": {
+              "accepted": 304,
+              "correct": 299,
+              "mispairs": 1,
+              "wrong": 5
+            }
+          },
+          "wrong": 22
+        }
+      },
+      "left_rows": 2885,
+      "right_rows": 3086
+    }
+  },
+  "numpy": "2.3.5",
+  "overlap_coordinates": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sklearn": "1.8.0",
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925,
+  "weighted_calibration": {
+    "cutoff_of_288": 120,
+    "loss_by_weight": {
+      "(1, 1, 4)": 25601370,
+      "(1, 2, 3)": 26410736,
+      "(1, 3, 2)": 28028322,
+      "(1, 4, 1)": 30454128,
+      "(2, 1, 3)": 25235306,
+      "(2, 2, 2)": 26320440,
+      "(2, 3, 1)": 28213794,
+      "(3, 1, 2)": 25135858,
+      "(3, 2, 1)": 26496760,
+      "(4, 1, 1)": 25303026
+    },
+    "weights": [
+      3,
+      1,
+      2
+    ]
+  }
+}

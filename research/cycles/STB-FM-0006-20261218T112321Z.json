@@ -1,0 +1,32 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T112321Z",
+  "scheduled_for_utc": "2026-12-18T11:23:21Z",
+  "title": "Development-weighted soft fusion on held letter views",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T11:27:06.634433+00:00",
+  "result": "Late measured research: separate development Brier numerator selects 3:1:2. Dense jitter2 weighted 718 correct/10 wrong versus equal 712/10. Complete clean 3100/32 versus equal 3087/30. No dominance or default promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dev_rows": 2146,
+    "weighted_cutoff": 120,
+    "dense_jitter2_weighted_correct": 718,
+    "dense_jitter2_weighted_wrong": 10,
+    "dense_jitter2_equal_correct": 712,
+    "dense_jitter2_equal_wrong": 10,
+    "clean_weighted_correct": 3100,
+    "clean_weighted_wrong": 32,
+    "clean_equal_wrong": 30
+  },
+  "evidence_report_sha256": "1588003665f384e8554ab0191078cf79750ab6318aecc811cdcd4301feff2af3",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

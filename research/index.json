@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 95,
+  "cycle_count": 96,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T105321Z",
-    "scheduled_for_utc": "2026-12-18T10:53:21Z",
-    "title": "Coverage-matched soft fusion for cross-view held letters",
+    "cycle_id": "STB-FM-0006-20261218T112321Z",
+    "scheduled_for_utc": "2026-12-18T11:23:21Z",
+    "title": "Development-weighted soft fusion on held letter views",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T105321Z.json",
-    "sha256": "d39a5a73c3f0c4593da81395afe347cbe72d8305a59c01a29d24590b71c7d6b2"
+    "path": "research/cycles/STB-FM-0006-20261218T112321Z.json",
+    "sha256": "ab439c681b53b3006d8bcb9c32119f4405597a13e1c0c377f15b448fd29fb7fb"
   },
   "cycles": [
     {
@@ -771,6 +771,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T105321Z.json",
       "sha256": "d39a5a73c3f0c4593da81395afe347cbe72d8305a59c01a29d24590b71c7d6b2"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T112321Z",
+      "scheduled_for_utc": "2026-12-18T11:23:21Z",
+      "title": "Development-weighted soft fusion on held letter views",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T112321Z.json",
+      "sha256": "ab439c681b53b3006d8bcb9c32119f4405597a13e1c0c377f15b448fd29fb7fb"
     }
   ],
   "historical_anchors": {
@@ -1243,6 +1251,18 @@
       "size_bytes": 21227,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-soft-fusion-20261218/SHA256SUMS",
       "manifest_sha256": "29510df9c667ef2ad94466e741a0d333a60cef69c4134b42e8861178e271c59f",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Development-weighted soft fusion on held letter views",
+      "related_cycle_id": "STB-FM-0006-20261218T112321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-weighted-fusion-20261218.zip",
+      "sha256": "3f24d562269f302bbdbed418485a22d41e268905513bfa020945ee7634efcf79",
+      "size_bytes": 23129,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-weighted-fusion-20261218/SHA256SUMS",
+      "manifest_sha256": "47f1ed65ccd5110b76325b97eeb78060bd9483651b7f166fe4b34acf2882cee2",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
