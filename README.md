@@ -30,6 +30,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Matched terminal path-order audit](research/artifacts/stb-fm-0006-letter-path-order-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-path-order-20261217.zip)): test whether prior losses change terminal admissions.
 - [Terminal reopening certificate](research/artifacts/stb-fm-0006-reopening-certificate-20261218/README.md) ([download](research/artifacts/stb-fm-0006-reopening-certificate-20261218.zip)): exact finite-state verification against the published guard.
 - [Coupled terminal reopening certificate](research/artifacts/stb-fm-0006-coupled-reopening-20261218/README.md) ([download](research/artifacts/stb-fm-0006-coupled-reopening-20261218.zip)): reachable outcomes and exact witness histories.
+- [Fresh tree descriptor-loss transfer](research/artifacts/stb-fm-0006-letter-tree-transfer-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-tree-transfer-20261218.zip)): matched training comparison on exact pinned UCI data.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

@@ -1,0 +1,33 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T012321Z",
+  "scheduled_for_utc": "2026-12-18T01:23:21Z",
+  "title": "Matched fresh tree training under structured letter descriptor loss",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal schedule slot, not execution or publication time",
+  "measurement_result_written_at_utc": "2026-12-18T01:22:11.288614+00:00",
+  "result": "Fresh matched 48-tree classifiers fit exact pinned UCI corpus training rows; no prior private neural weights used. Clean fit and structured mask fit respectively scored 3438 and 3291 correct on complete held rows, 1054 and 834 on the reserved four-descriptor mask. Structured augmentation did not improve either slice; no inference or selection based on prior held results, weights or defaults unchanged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "clean_fit.held_complete.correct": 3438,
+    "clean_fit.held_complete.wrong": 159,
+    "clean_fit.held_reserved_mask.correct": 1054,
+    "clean_fit.held_reserved_mask.wrong": 2543,
+    "structured_mask_fit.held_complete.correct": 3291,
+    "structured_mask_fit.held_complete.wrong": 306,
+    "structured_mask_fit.held_reserved_mask.correct": 834,
+    "structured_mask_fit.held_reserved_mask.wrong": 2763,
+    "train_rows": 12925,
+    "held_rows": 3597,
+    "unused_development_rows": 2146
+  },
+  "evidence_report_sha256": "4609f0d776b397eb54e888f121b4d4e6964e1d9e666b1f65ebd3005c29f51386",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original reproducible matched training source, aggregate held results and source tests only"
+}

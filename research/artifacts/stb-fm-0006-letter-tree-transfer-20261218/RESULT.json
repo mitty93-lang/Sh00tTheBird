@@ -1,0 +1,54 @@
+{
+  "held_mask": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "held_rows": 3597,
+  "measurements": {
+    "clean_fit": {
+      "held_complete": {
+        "correct": 3438,
+        "wrong": 159
+      },
+      "held_reserved_mask": {
+        "correct": 1054,
+        "wrong": 2543
+      }
+    },
+    "structured_mask_fit": {
+      "held_complete": {
+        "correct": 3291,
+        "wrong": 306
+      },
+      "held_reserved_mask": {
+        "correct": 834,
+        "wrong": 2763
+      }
+    }
+  },
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925,
+  "training_masks": [
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      4,
+      5,
+      6,
+      7
+    ],
+    [
+      8,
+      9,
+      10,
+      15
+    ]
+  ],
+  "unused_development_rows": 2146
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 75,
+  "cycle_count": 76,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T005321Z",
-    "scheduled_for_utc": "2026-12-18T00:53:21Z",
-    "title": "Coupled terminal reopening certificate with exact history witnesses",
+    "cycle_id": "STB-FM-0006-20261218T012321Z",
+    "scheduled_for_utc": "2026-12-18T01:23:21Z",
+    "title": "Matched fresh tree training under structured letter descriptor loss",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T005321Z.json",
-    "sha256": "f06470e4b70536eeb19d3f8df1ab8b10608a4387b77eca4b4318fffc268fef8f"
+    "path": "research/cycles/STB-FM-0006-20261218T012321Z.json",
+    "sha256": "d791326c09997493d8eb6a6b11c83c148b17d8c47cab441cbb734734696acf18"
   },
   "cycles": [
     {
@@ -611,6 +611,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T005321Z.json",
       "sha256": "f06470e4b70536eeb19d3f8df1ab8b10608a4387b77eca4b4318fffc268fef8f"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T012321Z",
+      "scheduled_for_utc": "2026-12-18T01:23:21Z",
+      "title": "Matched fresh tree training under structured letter descriptor loss",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T012321Z.json",
+      "sha256": "d791326c09997493d8eb6a6b11c83c148b17d8c47cab441cbb734734696acf18"
     }
   ],
   "historical_anchors": {
@@ -843,6 +851,18 @@
       "size_bytes": 2815,
       "manifest_path": "research/artifacts/stb-fm-0006-coupled-reopening-20261218/SHA256SUMS",
       "manifest_sha256": "840d8048a8aaa4fae93f09fd5fbad2496e9edda71ff8740ef201859da2bf5d31",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Matched fresh tree training under structured letter descriptor loss",
+      "related_cycle_id": "STB-FM-0006-20261218T012321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-tree-transfer-20261218.zip",
+      "sha256": "cfb8edec6f110d20dced8d6b58aa7d9f55d2e5f9e701371e6d77f0cdda2c7018",
+      "size_bytes": 3352,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-tree-transfer-20261218/SHA256SUMS",
+      "manifest_sha256": "dbb03f486dcb40bdd4ded54fd7ed58bb0b29bd7d8673b3da397a3445b3b42d22",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
