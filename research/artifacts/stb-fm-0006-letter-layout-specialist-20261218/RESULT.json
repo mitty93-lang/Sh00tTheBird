@@ -1,0 +1,29 @@
+{
+  "held_rows": 3597,
+  "measurements": {
+    "clean": {
+      "correct": 3438,
+      "wrong": 159
+    },
+    "known_mask_specialist": {
+      "correct": 3204,
+      "wrong": 393
+    },
+    "matched_zero_fill": {
+      "correct": 1054,
+      "wrong": 2543
+    }
+  },
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "supported_known_mask": [
+    11,
+    12,
+    13,
+    14
+  ],
+  "training_rows": 12925,
+  "unsupported_mask_route_policy": "hold",
+  "unused_dev_rows": 2146
+}

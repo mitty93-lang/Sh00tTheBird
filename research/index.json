@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 76,
+  "cycle_count": 77,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T012321Z",
-    "scheduled_for_utc": "2026-12-18T01:23:21Z",
-    "title": "Matched fresh tree training under structured letter descriptor loss",
+    "cycle_id": "STB-FM-0006-20261218T015321Z",
+    "scheduled_for_utc": "2026-12-18T01:53:21Z",
+    "title": "Known-layout letter specialist on the matched held split",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T012321Z.json",
-    "sha256": "d791326c09997493d8eb6a6b11c83c148b17d8c47cab441cbb734734696acf18"
+    "path": "research/cycles/STB-FM-0006-20261218T015321Z.json",
+    "sha256": "12bec2ee43c776c7d27858ec33ccdb07c885e6cda5c0e6b892ba8d2b1521a997"
   },
   "cycles": [
     {
@@ -619,6 +619,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T012321Z.json",
       "sha256": "d791326c09997493d8eb6a6b11c83c148b17d8c47cab441cbb734734696acf18"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T015321Z",
+      "scheduled_for_utc": "2026-12-18T01:53:21Z",
+      "title": "Known-layout letter specialist on the matched held split",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T015321Z.json",
+      "sha256": "12bec2ee43c776c7d27858ec33ccdb07c885e6cda5c0e6b892ba8d2b1521a997"
     }
   ],
   "historical_anchors": {
@@ -863,6 +871,18 @@
       "size_bytes": 3352,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-tree-transfer-20261218/SHA256SUMS",
       "manifest_sha256": "dbb03f486dcb40bdd4ded54fd7ed58bb0b29bd7d8673b3da397a3445b3b42d22",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Known-layout letter specialist on the matched held split",
+      "related_cycle_id": "STB-FM-0006-20261218T015321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-layout-specialist-20261218.zip",
+      "sha256": "027f5614426e04e65bff90c9221d05669ad0bef992512934cbce1f23d1788031",
+      "size_bytes": 4595,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-layout-specialist-20261218/SHA256SUMS",
+      "manifest_sha256": "b992e2c72ec7ba5f8f3ca723c77b1bbb4f188a7f3d133e8bbfbebde95e7e6726",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

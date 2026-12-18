@@ -1,0 +1,31 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T015321Z",
+  "scheduled_for_utc": "2026-12-18T01:53:21Z",
+  "title": "Known-layout letter specialist on the matched held split",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal schedule slot, measurement recorded independently",
+  "measurement_result_written_at_utc": "2026-12-18T01:54:34.285188+00:00",
+  "result": "On the same 3597 held rows, the known-mask specialist gives 3204 correct versus 1054 for the zero-filled clean comparator with identical ExtraTrees parameters. Complete input baseline stays 3438. This is known layout specialization, not general unseen loss robustness; 65536 mask routing checks are not model evaluations. No model/default/weight promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "clean.correct": 3438,
+    "clean.wrong": 159,
+    "known_mask_specialist.correct": 3204,
+    "known_mask_specialist.wrong": 393,
+    "matched_zero_fill.correct": 1054,
+    "matched_zero_fill.wrong": 2543,
+    "train_rows": 12925,
+    "held_rows": 3597,
+    "independent_routing_masks": 65536
+  },
+  "evidence_report_sha256": "e59a25437b80ae7867752dd5c1a39e6e1a1f18e74c2eea85ac9ee0b7e3b4b334",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original matched training source, aggregate held results and exact routing tests"
+}
