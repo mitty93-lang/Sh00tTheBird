@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 99,
+  "cycle_count": 100,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T125321Z",
-    "scheduled_for_utc": "2026-12-18T12:53:21Z",
-    "title": "Minimum-view support qualification for held letter estimates",
+    "cycle_id": "STB-FM-0006-20261218T132321Z",
+    "scheduled_for_utc": "2026-12-18T13:23:21Z",
+    "title": "Weakest-view rival gap qualification on frozen held letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T125321Z.json",
-    "sha256": "2ad102010859f545581650e445517b295603d36c4437aec82611fed22763ef55"
+    "path": "research/cycles/STB-FM-0006-20261218T132321Z.json",
+    "sha256": "3d607a0dff61c270f47b951c243ba0a25722c7e51cd6d2b8ac9e0a92b5d19285"
   },
   "cycles": [
     {
@@ -803,6 +803,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T125321Z.json",
       "sha256": "2ad102010859f545581650e445517b295603d36c4437aec82611fed22763ef55"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T132321Z",
+      "scheduled_for_utc": "2026-12-18T13:23:21Z",
+      "title": "Weakest-view rival gap qualification on frozen held letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T132321Z.json",
+      "sha256": "3d607a0dff61c270f47b951c243ba0a25722c7e51cd6d2b8ac9e0a92b5d19285"
     }
   ],
   "historical_anchors": {
@@ -1323,6 +1331,18 @@
       "size_bytes": 27104,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-minimum-view-support-20261218/SHA256SUMS",
       "manifest_sha256": "f78aa5d3b6152ff5cc7227b5e55e9fa7342cd6c570b3a1922cec5fd8fc780ce5",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Weakest-view rival gap qualification on frozen held letters",
+      "related_cycle_id": "STB-FM-0006-20261218T132321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-weakest-rival-gap-20261218.zip",
+      "sha256": "206de6985555099124e0bc56a214e54261f70b9e774c030b08b4db9e7aa298f7",
+      "size_bytes": 28303,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-weakest-rival-gap-20261218/SHA256SUMS",
+      "manifest_sha256": "f0214ab0d46822546dc939ec390abf9732813d75b69f6e70b3006f790c5d06c6",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
