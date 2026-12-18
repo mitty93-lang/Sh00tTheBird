@@ -62,6 +62,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Capped histogram boosting on separately calibrated held letters](research/artifacts/stb-fm-0006-letter-histogram-boosted-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-histogram-boosted-20261218.zip)): measured research evidence.
 - [Distance-weighted neighbor comparator on frozen letters](research/artifacts/stb-fm-0006-letter-distance-neighbors-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-distance-neighbors-20261218.zip)): measured research evidence.
 - [Shrinkage linear discriminant versus frozen letter weighted margin](research/artifacts/stb-fm-0006-letter-shrinkage-discriminant-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-shrinkage-discriminant-20261218.zip)): measured research evidence.
+- [Second-order logistic versus linear and weighted letter baselines](research/artifacts/stb-fm-0006-letter-quadratic-logistic-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-quadratic-logistic-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

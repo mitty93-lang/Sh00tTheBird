@@ -1,0 +1,33 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T172321Z",
+  "scheduled_for_utc": "2026-12-18T17:23:21Z",
+  "title": "Second-order logistic versus linear and weighted letter baselines",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T17:23:57.623000+00:00",
+  "result": "Quadratic logistic improved dense jitter2 versus earlier shrinkage discriminant 702/26 versus 525/199 but still trails weighted 720/6; complete clean 3006/113 versus weighted 3132/20. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dev_rows": 2146,
+    "fit_rows": 12925,
+    "dense_jitter2_quadratic_correct": 702,
+    "dense_jitter2_quadratic_wrong": 26,
+    "dense_jitter2_linear_correct": 525,
+    "dense_jitter2_linear_wrong": 199,
+    "dense_jitter2_weighted_correct": 720,
+    "dense_jitter2_weighted_wrong": 6,
+    "clean_quadratic_wrong": 113,
+    "clean_weighted_wrong": 20
+  },
+  "evidence_report_sha256": "997376f9d79ef72d90c85c7cd9b2be8c4157ee3a49014283cf02c71eed09eb1c",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 107,
+  "cycle_count": 108,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T165321Z",
-    "scheduled_for_utc": "2026-12-18T16:53:21Z",
-    "title": "Shrinkage linear discriminant versus frozen letter weighted margin",
+    "cycle_id": "STB-FM-0006-20261218T172321Z",
+    "scheduled_for_utc": "2026-12-18T17:23:21Z",
+    "title": "Second-order logistic versus linear and weighted letter baselines",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T165321Z.json",
-    "sha256": "8cb9cfe815429342916fb6c75bc205f543d4921e34f0996becae4253cc07ae94"
+    "path": "research/cycles/STB-FM-0006-20261218T172321Z.json",
+    "sha256": "b484dbe2a9456529dedc654cab1634d1b83b2c24dcf961bfb2a0e4dd400a5ccc"
   },
   "cycles": [
     {
@@ -867,6 +867,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T165321Z.json",
       "sha256": "8cb9cfe815429342916fb6c75bc205f543d4921e34f0996becae4253cc07ae94"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T172321Z",
+      "scheduled_for_utc": "2026-12-18T17:23:21Z",
+      "title": "Second-order logistic versus linear and weighted letter baselines",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T172321Z.json",
+      "sha256": "b484dbe2a9456529dedc654cab1634d1b83b2c24dcf961bfb2a0e4dd400a5ccc"
     }
   ],
   "historical_anchors": {
@@ -1483,6 +1491,18 @@
       "size_bytes": 29775,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-shrinkage-discriminant-20261218/SHA256SUMS",
       "manifest_sha256": "939a7f4a99cbdde8b438f50f110850fe4918871688c78bee57f35725b27efc1c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Second-order logistic versus linear and weighted letter baselines",
+      "related_cycle_id": "STB-FM-0006-20261218T172321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-quadratic-logistic-20261218.zip",
+      "sha256": "84f5cfe41227ce301eda1e8b9016985dc8e5951bf6f2cb152384de02919b2d8b",
+      "size_bytes": 31088,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-quadratic-logistic-20261218/SHA256SUMS",
+      "manifest_sha256": "2f309901301ab5e8a5beb7340b7571b6c46aa6ba7a3d97c8cd5c5215071300a8",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
