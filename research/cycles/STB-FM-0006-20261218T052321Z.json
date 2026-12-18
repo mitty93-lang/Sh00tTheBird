@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T052321Z",
+  "scheduled_for_utc": "2026-12-18T05:23:21Z",
+  "title": "Paired view capture-window phase stress on held letter data",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T05:27:29.850331+00:00",
+  "result": "Actual UCI held paired dropout diagnostic. Dense raw overlap 1171 pair/7 wrong identities; synchronized width 16 yielded 1213/0, fixed eight-unit shift 603/0. Width 256 synchronized 1211/1. Mild width-64 shift 2167/1 versus synchronized 2470/0. Row index proxies for clock, not physical timing. No holdout selection or promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "independent_oracle_cases": 2304,
+    "dense_overlap_mispairs": 7,
+    "dense_width16_sync_pairs": 1213,
+    "dense_width16_shift_pairs": 603,
+    "dense_width256_sync_mispairs": 1,
+    "mild_width64_shift_mispairs": 1
+  },
+  "evidence_report_sha256": "57e88bb31f3108a87f42f5ead9ee7fe00f570b9c4640dfec3fb9cb6ce9110b6f",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

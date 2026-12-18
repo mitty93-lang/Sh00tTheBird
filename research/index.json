@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 83,
+  "cycle_count": 84,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T045321Z",
-    "scheduled_for_utc": "2026-12-18T04:53:21Z",
-    "title": "Reciprocal unique overlap joins under missing view records",
+    "cycle_id": "STB-FM-0006-20261218T052321Z",
+    "scheduled_for_utc": "2026-12-18T05:23:21Z",
+    "title": "Paired view capture-window phase stress on held letter data",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T045321Z.json",
-    "sha256": "5570a8957ecab0fb428d3c9924c369b6a1ad6702aa0694984ffe56e2b2f9053d"
+    "path": "research/cycles/STB-FM-0006-20261218T052321Z.json",
+    "sha256": "7239de25a8e88c671274bd9bcf15e3af18036c5ff9c3aaad48893d5dd15bcc7d"
   },
   "cycles": [
     {
@@ -675,6 +675,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T045321Z.json",
       "sha256": "5570a8957ecab0fb428d3c9924c369b6a1ad6702aa0694984ffe56e2b2f9053d"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T052321Z",
+      "scheduled_for_utc": "2026-12-18T05:23:21Z",
+      "title": "Paired view capture-window phase stress on held letter data",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T052321Z.json",
+      "sha256": "7239de25a8e88c671274bd9bcf15e3af18036c5ff9c3aaad48893d5dd15bcc7d"
     }
   ],
   "historical_anchors": {
@@ -1003,6 +1011,18 @@
       "size_bytes": 7262,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-sparse-view-join-20261218/SHA256SUMS",
       "manifest_sha256": "9c2440f8cf55c4565327f99fe9f6c64e7bb281361b7b14cc274b1cd198d4cb5e",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Paired view capture-window phase stress on held letter data",
+      "related_cycle_id": "STB-FM-0006-20261218T052321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-capture-phase-20261218.zip",
+      "sha256": "4576247eb9cd1261e02d2032bb6371a3b5b3b9916612c17abf02c58cdb6e2f96",
+      "size_bytes": 7975,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-capture-phase-20261218/SHA256SUMS",
+      "manifest_sha256": "83426fa9e86c5e0e484fe17ae70c998a1c2ac665c3c929453f542899ab9ab206",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
