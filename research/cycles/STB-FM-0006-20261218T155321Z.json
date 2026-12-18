@@ -1,0 +1,32 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T155321Z",
+  "scheduled_for_utc": "2026-12-18T15:53:21Z",
+  "title": "Capped histogram boosting on separately calibrated held letters",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T15:52:02.554435+00:00",
+  "result": "Fresh capped histogram booster, 16 iterations per blocked fit, dev-only coverage calibration. Dense jitter2 695 correct/29 wrong vs weighted margin 720/6; complete clean 3001/124 vs 3132/20. This configuration not promoted.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dev_rows": 2146,
+    "fit_rows": 12925,
+    "histogram_iterations": 16,
+    "dense_jitter2_boost_correct": 695,
+    "dense_jitter2_boost_wrong": 29,
+    "dense_jitter2_weighted_correct": 720,
+    "dense_jitter2_weighted_wrong": 6,
+    "clean_boost_wrong": 124,
+    "clean_weighted_wrong": 20
+  },
+  "evidence_report_sha256": "6b6ccbf77508ed72adea49703243284168a7f640b72f98545aaa12388d8a6d19",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

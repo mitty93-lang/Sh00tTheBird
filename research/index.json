@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 104,
+  "cycle_count": 105,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T152321Z",
-    "scheduled_for_utc": "2026-12-18T15:23:21Z",
-    "title": "Full-row forest versus matched bootstrap letters",
+    "cycle_id": "STB-FM-0006-20261218T155321Z",
+    "scheduled_for_utc": "2026-12-18T15:53:21Z",
+    "title": "Capped histogram boosting on separately calibrated held letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T152321Z.json",
-    "sha256": "e540847f0140751588cf9024d2e2b8143e8dc909319c3d3401941bbaf8d855aa"
+    "path": "research/cycles/STB-FM-0006-20261218T155321Z.json",
+    "sha256": "404c48d8456bc5c06b3f5c46ae7299bf046ee06d2a893346e91ef35b9d11c242"
   },
   "cycles": [
     {
@@ -843,6 +843,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T152321Z.json",
       "sha256": "e540847f0140751588cf9024d2e2b8143e8dc909319c3d3401941bbaf8d855aa"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T155321Z",
+      "scheduled_for_utc": "2026-12-18T15:53:21Z",
+      "title": "Capped histogram boosting on separately calibrated held letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T155321Z.json",
+      "sha256": "404c48d8456bc5c06b3f5c46ae7299bf046ee06d2a893346e91ef35b9d11c242"
     }
   ],
   "historical_anchors": {
@@ -1423,6 +1431,18 @@
       "size_bytes": 34219,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-full-row-forest-20261218/SHA256SUMS",
       "manifest_sha256": "1fb507fa24810a7a6e97addd3abe2fea4a6a3458382060972ee5ba26f98af849",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Capped histogram boosting on separately calibrated held letters",
+      "related_cycle_id": "STB-FM-0006-20261218T155321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-histogram-boosted-20261218.zip",
+      "sha256": "d871fd5752a01d41277e99f2373349ac8354168fb8b0697d2f24582b87278c09",
+      "size_bytes": 35493,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-histogram-boosted-20261218/SHA256SUMS",
+      "manifest_sha256": "fccdd6017d1e472648201d17c69e435a70a43b141026aee6d555a50aaf7f316c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
