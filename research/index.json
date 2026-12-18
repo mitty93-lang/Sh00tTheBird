@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 118,
+  "cycle_count": 119,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T222321Z",
-    "scheduled_for_utc": "2026-12-18T22:23:21Z",
-    "title": "STB-FM-0006: Letter Proper-Score Probability Pool",
+    "cycle_id": "STB-FM-0006-20261218T225321Z",
+    "scheduled_for_utc": "2026-12-18T22:53:21Z",
+    "title": "STB-FM-0006: Letter Logarithmic Opinion Pool",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T222321Z.json",
-    "sha256": "591f3dd4d15fdb6133d4a956340c5fbf41f301bd350253d3ef8e4d913b548b46"
+    "path": "research/cycles/STB-FM-0006-20261218T225321Z.json",
+    "sha256": "6a3e40dcf8312ad2c0c09e13bc906e931b139c8d5ae9a256b99e51c22604c986"
   },
   "cycles": [
     {
@@ -955,6 +955,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T222321Z.json",
       "sha256": "591f3dd4d15fdb6133d4a956340c5fbf41f301bd350253d3ef8e4d913b548b46"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T225321Z",
+      "scheduled_for_utc": "2026-12-18T22:53:21Z",
+      "title": "STB-FM-0006: Letter Logarithmic Opinion Pool",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T225321Z.json",
+      "sha256": "6a3e40dcf8312ad2c0c09e13bc906e931b139c8d5ae9a256b99e51c22604c986"
     }
   ],
   "historical_anchors": {
@@ -1703,6 +1711,18 @@
       "size_bytes": 41180,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-proper-score-pool-20261218/SHA256SUMS",
       "manifest_sha256": "8c0df19d621ba4c2b40c7f990c09dc537ebd09b6ec8e83150d58abf3c0c87d12",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Logarithmic Opinion Pool",
+      "related_cycle_id": "STB-FM-0006-20261218T225321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-log-pool-20261218.zip",
+      "sha256": "3ff7f3c1f9c072966b75a09a21d6014167e04a7f1edff74cdecc8fa914831f31",
+      "size_bytes": 42413,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-log-pool-20261218/SHA256SUMS",
+      "manifest_sha256": "183864ba7b7cec0b846bc8a50458cc9128acdc5fcf64a631df963bcf94c3c1ce",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

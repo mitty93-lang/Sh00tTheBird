@@ -1,0 +1,81 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T225321Z",
+  "scheduled_for_utc": "2026-12-18T22:53:21Z",
+  "title": "STB-FM-0006: Letter Logarithmic Opinion Pool",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T22:54:37.915256+00:00",
+  "result": "Symmetric fixed smoothed logarithmic pooling added two correct dense-jitter predictions at the same four errors versus equal arithmetic pooling. It had one more clean error and fewer mild-jitter correct predictions. Weighted-tree comparison stays unchanged; no promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "log": [
+        711,
+        4
+      ],
+      "equal": [
+        709,
+        4
+      ],
+      "brier": [
+        715,
+        6
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "log": [
+        3091,
+        14
+      ],
+      "equal": [
+        3091,
+        13
+      ],
+      "brier": [
+        3098,
+        26
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "log": [
+        1816,
+        9
+      ],
+      "equal": [
+        1823,
+        8
+      ],
+      "brier": [
+        1825,
+        13
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 55,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "092d663950e73154ea21515a4abff599d9328a359d15cf6a4c35296578ea5a9c",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
