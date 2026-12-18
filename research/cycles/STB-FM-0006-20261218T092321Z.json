@@ -1,0 +1,31 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T092321Z",
+  "scheduled_for_utc": "2026-12-18T09:23:21Z",
+  "title": "Descriptor collision guard for jittered letter pairing",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T09:21:24.444834+00:00",
+  "result": "With mild dropout and jitter magnitude 5 the guarded proposal retains 356 from 357 prior pairs, eliminating the one detected mispair while preserving 335 correct labels. Dense magnitude 2 gives up one correct pair; zero-jitter dense control retains 1,213. No default promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "mild_5_prior_pairs": 357,
+    "mild_5_guarded_pairs": 356,
+    "mild_5_prior_mispairs": 1,
+    "mild_5_guarded_mispairs": 0,
+    "mild_5_correct_labels_both": 335,
+    "dense_2_guarded_pairs": 830,
+    "dense_0_guarded_pairs": 1213,
+    "independent_conflict_cases": 4096
+  },
+  "evidence_report_sha256": "2854ee815453af4e4ce3d983994bc2d8e67ae2927c9d31c7d9f96eaee12b41b5",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

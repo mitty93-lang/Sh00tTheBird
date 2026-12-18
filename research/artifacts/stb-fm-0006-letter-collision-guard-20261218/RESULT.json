@@ -1,0 +1,361 @@
+{
+  "held_rows": 3597,
+  "measurements": {
+    "complete": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "exact_mixed_jitter_1": {
+          "correct": 601,
+          "mispaired": 0,
+          "pairs": 626,
+          "wrong": 25
+        },
+        "exact_mixed_jitter_2": {
+          "correct": 284,
+          "mispaired": 0,
+          "pairs": 294,
+          "wrong": 10
+        },
+        "exact_mixed_jitter_5": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "guarded_jitter_0": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "guarded_jitter_1": {
+          "correct": 3059,
+          "mispaired": 0,
+          "pairs": 3201,
+          "wrong": 142
+        },
+        "guarded_jitter_2": {
+          "correct": 3022,
+          "mispaired": 0,
+          "pairs": 3164,
+          "wrong": 142
+        },
+        "guarded_jitter_5": {
+          "correct": 225,
+          "mispaired": 0,
+          "pairs": 235,
+          "wrong": 10
+        },
+        "identity": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "interval_mixed_jitter_0": {
+          "correct": 2997,
+          "mispaired": 0,
+          "pairs": 3137,
+          "wrong": 140
+        },
+        "interval_mixed_jitter_1": {
+          "correct": 2997,
+          "mispaired": 0,
+          "pairs": 3137,
+          "wrong": 140
+        },
+        "interval_mixed_jitter_2": {
+          "correct": 2997,
+          "mispaired": 0,
+          "pairs": 3137,
+          "wrong": 140
+        },
+        "interval_mixed_jitter_5": {
+          "correct": 225,
+          "mispaired": 0,
+          "pairs": 235,
+          "wrong": 10
+        },
+        "overlap": {
+          "correct": 3271,
+          "mispaired": 0,
+          "pairs": 3424,
+          "wrong": 153
+        },
+        "reconciled_jitter_0": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "reconciled_jitter_1": {
+          "correct": 3061,
+          "mispaired": 0,
+          "pairs": 3203,
+          "wrong": 142
+        },
+        "reconciled_jitter_2": {
+          "correct": 3023,
+          "mispaired": 0,
+          "pairs": 3165,
+          "wrong": 142
+        },
+        "reconciled_jitter_5": {
+          "correct": 225,
+          "mispaired": 0,
+          "pairs": 235,
+          "wrong": 10
+        }
+      },
+      "left_rows": 3597,
+      "right_rows": 3597
+    },
+    "dense_dropout": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "exact_mixed_jitter_1": {
+          "correct": 235,
+          "mispaired": 0,
+          "pairs": 249,
+          "wrong": 14
+        },
+        "exact_mixed_jitter_2": {
+          "correct": 167,
+          "mispaired": 0,
+          "pairs": 174,
+          "wrong": 7
+        },
+        "exact_mixed_jitter_5": {
+          "correct": 0,
+          "mispaired": 0,
+          "pairs": 0,
+          "wrong": 0
+        },
+        "guarded_jitter_0": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "guarded_jitter_1": {
+          "correct": 869,
+          "mispaired": 0,
+          "pairs": 911,
+          "wrong": 42
+        },
+        "guarded_jitter_2": {
+          "correct": 791,
+          "mispaired": 0,
+          "pairs": 830,
+          "wrong": 39
+        },
+        "guarded_jitter_5": {
+          "correct": 174,
+          "mispaired": 0,
+          "pairs": 182,
+          "wrong": 8
+        },
+        "identity": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "interval_mixed_jitter_0": {
+          "correct": 723,
+          "mispaired": 0,
+          "pairs": 759,
+          "wrong": 36
+        },
+        "interval_mixed_jitter_1": {
+          "correct": 723,
+          "mispaired": 0,
+          "pairs": 759,
+          "wrong": 36
+        },
+        "interval_mixed_jitter_2": {
+          "correct": 723,
+          "mispaired": 0,
+          "pairs": 759,
+          "wrong": 36
+        },
+        "interval_mixed_jitter_5": {
+          "correct": 174,
+          "mispaired": 0,
+          "pairs": 182,
+          "wrong": 8
+        },
+        "overlap": {
+          "correct": 1120,
+          "mispaired": 7,
+          "pairs": 1171,
+          "wrong": 51
+        },
+        "reconciled_jitter_0": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "reconciled_jitter_1": {
+          "correct": 870,
+          "mispaired": 0,
+          "pairs": 912,
+          "wrong": 42
+        },
+        "reconciled_jitter_2": {
+          "correct": 792,
+          "mispaired": 0,
+          "pairs": 831,
+          "wrong": 39
+        },
+        "reconciled_jitter_5": {
+          "correct": 174,
+          "mispaired": 0,
+          "pairs": 182,
+          "wrong": 8
+        }
+      },
+      "left_rows": 1812,
+      "right_rows": 2415
+    },
+    "mild_dropout": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "exact_mixed_jitter_1": {
+          "correct": 422,
+          "mispaired": 0,
+          "pairs": 432,
+          "wrong": 10
+        },
+        "exact_mixed_jitter_2": {
+          "correct": 266,
+          "mispaired": 0,
+          "pairs": 276,
+          "wrong": 10
+        },
+        "exact_mixed_jitter_5": {
+          "correct": 70,
+          "mispaired": 0,
+          "pairs": 75,
+          "wrong": 5
+        },
+        "guarded_jitter_0": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "guarded_jitter_1": {
+          "correct": 2092,
+          "mispaired": 0,
+          "pairs": 2191,
+          "wrong": 99
+        },
+        "guarded_jitter_2": {
+          "correct": 2020,
+          "mispaired": 0,
+          "pairs": 2118,
+          "wrong": 98
+        },
+        "guarded_jitter_5": {
+          "correct": 335,
+          "mispaired": 0,
+          "pairs": 356,
+          "wrong": 21
+        },
+        "identity": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "interval_mixed_jitter_0": {
+          "correct": 1987,
+          "mispaired": 0,
+          "pairs": 2083,
+          "wrong": 96
+        },
+        "interval_mixed_jitter_1": {
+          "correct": 1987,
+          "mispaired": 0,
+          "pairs": 2083,
+          "wrong": 96
+        },
+        "interval_mixed_jitter_2": {
+          "correct": 1987,
+          "mispaired": 0,
+          "pairs": 2083,
+          "wrong": 96
+        },
+        "interval_mixed_jitter_5": {
+          "correct": 271,
+          "mispaired": 1,
+          "pairs": 288,
+          "wrong": 17
+        },
+        "overlap": {
+          "correct": 2239,
+          "mispaired": 3,
+          "pairs": 2351,
+          "wrong": 112
+        },
+        "reconciled_jitter_0": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "reconciled_jitter_1": {
+          "correct": 2093,
+          "mispaired": 0,
+          "pairs": 2192,
+          "wrong": 99
+        },
+        "reconciled_jitter_2": {
+          "correct": 2021,
+          "mispaired": 0,
+          "pairs": 2119,
+          "wrong": 98
+        },
+        "reconciled_jitter_5": {
+          "correct": 335,
+          "mispaired": 1,
+          "pairs": 357,
+          "wrong": 22
+        }
+      },
+      "left_rows": 2885,
+      "right_rows": 3086
+    }
+  },
+  "numpy": "2.3.5",
+  "overlap_coordinates": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sklearn": "1.8.0",
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925
+}

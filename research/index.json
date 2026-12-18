@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 91,
+  "cycle_count": 92,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T085321Z",
-    "scheduled_for_utc": "2026-12-18T08:53:21Z",
-    "title": "Reconcile exact and jitter-tolerant letter pair proposals",
+    "cycle_id": "STB-FM-0006-20261218T092321Z",
+    "scheduled_for_utc": "2026-12-18T09:23:21Z",
+    "title": "Descriptor collision guard for jittered letter pairing",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T085321Z.json",
-    "sha256": "a3b90ea9cc7f9a4a35eb2bfdb81b25c7eaa720ec7559a559f6ce5bc4d2be5bb7"
+    "path": "research/cycles/STB-FM-0006-20261218T092321Z.json",
+    "sha256": "8cb54ca7a8960fccedbf69349dea74b363c9ac6a0aa3e22acfe85247e567d987"
   },
   "cycles": [
     {
@@ -739,6 +739,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T085321Z.json",
       "sha256": "a3b90ea9cc7f9a4a35eb2bfdb81b25c7eaa720ec7559a559f6ce5bc4d2be5bb7"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T092321Z",
+      "scheduled_for_utc": "2026-12-18T09:23:21Z",
+      "title": "Descriptor collision guard for jittered letter pairing",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T092321Z.json",
+      "sha256": "8cb54ca7a8960fccedbf69349dea74b363c9ac6a0aa3e22acfe85247e567d987"
     }
   ],
   "historical_anchors": {
@@ -1163,6 +1171,18 @@
       "size_bytes": 14209,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-reconcile-jitter-20261218/SHA256SUMS",
       "manifest_sha256": "e0a558dc90b08830d97db58dbfdda8e508763699ee39e4e32c66efec2401a9be",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Descriptor collision guard for jittered letter pairing",
+      "related_cycle_id": "STB-FM-0006-20261218T092321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-collision-guard-20261218.zip",
+      "sha256": "967a1ffa9225c9fdaa5660fe9df28960b60c7930bbbf9557455aef71d4238523",
+      "size_bytes": 15382,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-collision-guard-20261218/SHA256SUMS",
+      "manifest_sha256": "a8aa10388365762283734b7427d5f4676b222c7b7815f04b4e2c071fa0b0232d",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

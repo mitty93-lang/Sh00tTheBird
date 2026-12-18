@@ -46,6 +46,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Two capture offsets inside one held letter block](research/artifacts/stb-fm-0006-letter-mixed-offsets-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-mixed-offsets-20261218.zip)): measured research evidence.
 - [Letter pairing under mixed offsets and per-record jitter](research/artifacts/stb-fm-0006-letter-jitter-tolerance-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-jitter-tolerance-20261218.zip)): measured research evidence.
 - [Reconcile exact and jitter-tolerant letter pair proposals](research/artifacts/stb-fm-0006-letter-reconcile-jitter-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-reconcile-jitter-20261218.zip)): measured research evidence.
+- [Descriptor collision guard for jittered letter pairing](research/artifacts/stb-fm-0006-letter-collision-guard-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-collision-guard-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
