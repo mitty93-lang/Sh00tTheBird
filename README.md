@@ -72,6 +72,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Full covariance class mixtures on pinned held letter views](research/artifacts/stb-fm-0006-letter-full-covariance-mixture-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-full-covariance-mixture-20261218.zip)): measured research evidence.
 - [Within-class tied covariance on frozen letters](research/artifacts/stb-fm-0006-letter-tied-covariance-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-tied-covariance-20261218.zip)): measured research evidence.
 - [Equal density and tree score pooling on frozen letters](research/artifacts/stb-fm-0006-letter-density-tree-pool-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-density-tree-pool-20261218.zip)): measured research evidence.
+- [STB-FM-0006: Letter Proper-Score Probability Pool](research/artifacts/stb-fm-0006-letter-proper-score-pool-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-proper-score-pool-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

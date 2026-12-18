@@ -1,0 +1,71 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T222321Z",
+  "scheduled_for_utc": "2026-12-18T22:23:21Z",
+  "title": "STB-FM-0006: Letter Proper-Score Probability Pool",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T22:23:33.158159+00:00",
+  "result": "A single density/tree weight fit only by independent development Brier score was compared with fixed equal pooling and weighted-margin trees. Dense jitter2 715 correct/6 wrong, versus 709/4 and 720/6; clean 3098/26 versus 3091/13 and 3132/20; no promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "density_weight": 0.8559996913349578,
+    "dense_jitter2": {
+      "learned": [
+        715,
+        6
+      ],
+      "equal": [
+        709,
+        4
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "learned": [
+        3098,
+        26
+      ],
+      "equal": [
+        3091,
+        13
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "learned": [
+        1825,
+        13
+      ],
+      "equal": [
+        1823,
+        8
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "clean_reference_preserved": 3152,
+    "tests": 53,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "5c4700e3409916885bec2126f433856ca7fa71dd8f79d3b75cbf1d326095464f",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

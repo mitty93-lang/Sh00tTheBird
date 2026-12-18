@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 117,
+  "cycle_count": 118,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T215321Z",
-    "scheduled_for_utc": "2026-12-18T21:53:21Z",
-    "title": "Equal density and tree score pooling on frozen letters",
+    "cycle_id": "STB-FM-0006-20261218T222321Z",
+    "scheduled_for_utc": "2026-12-18T22:23:21Z",
+    "title": "STB-FM-0006: Letter Proper-Score Probability Pool",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T215321Z.json",
-    "sha256": "31ca82c251198f4c177738dd1bc62376ea359bf055f3b03c32ac7487cf716f71"
+    "path": "research/cycles/STB-FM-0006-20261218T222321Z.json",
+    "sha256": "591f3dd4d15fdb6133d4a956340c5fbf41f301bd350253d3ef8e4d913b548b46"
   },
   "cycles": [
     {
@@ -947,6 +947,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T215321Z.json",
       "sha256": "31ca82c251198f4c177738dd1bc62376ea359bf055f3b03c32ac7487cf716f71"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T222321Z",
+      "scheduled_for_utc": "2026-12-18T22:23:21Z",
+      "title": "STB-FM-0006: Letter Proper-Score Probability Pool",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T222321Z.json",
+      "sha256": "591f3dd4d15fdb6133d4a956340c5fbf41f301bd350253d3ef8e4d913b548b46"
     }
   ],
   "historical_anchors": {
@@ -1683,6 +1691,18 @@
       "size_bytes": 39366,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-density-tree-pool-20261218/SHA256SUMS",
       "manifest_sha256": "5532ea08a6798306ef82b022582433d0c270312ee7e5ca977e88aa443e45b93a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Proper-Score Probability Pool",
+      "related_cycle_id": "STB-FM-0006-20261218T222321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-proper-score-pool-20261218.zip",
+      "sha256": "289c7071f81a2734fb0b858aff48f4966b5144ec9a1279348d1a1ccd8a1eb8f4",
+      "size_bytes": 41180,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-proper-score-pool-20261218/SHA256SUMS",
+      "manifest_sha256": "8c0df19d621ba4c2b40c7f990c09dc537ebd09b6ec8e83150d58abf3c0c87d12",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
