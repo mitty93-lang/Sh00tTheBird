@@ -1,0 +1,28 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T202321Z",
+  "scheduled_for_utc": "2026-12-18T20:23:21Z",
+  "title": "Diagonal class density mixture on frozen held letters",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T20:19:36.874460+00:00",
+  "result": "New fixed four-component classwise Gaussian mixtures, independent development cutoff. Dense jitter2 597/137 vs prior four prototypes 531/189 and weighted 720/6. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "fit_rows": 12925,
+    "dev_rows": 2146,
+    "dense_mixture_correct": 597,
+    "dense_mixture_wrong": 137,
+    "clean_mixture_wrong": 539
+  },
+  "evidence_report_sha256": "f082e10e9ba92c99567abbd00edf3a0cbb48f2baa21add38fc2dae34750b9238",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

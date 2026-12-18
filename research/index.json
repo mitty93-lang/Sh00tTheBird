@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 113,
+  "cycle_count": 114,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T195321Z",
-    "scheduled_for_utc": "2026-12-18T19:53:21Z",
-    "title": "Four-mode learned letter prototypes on frozen held pairs",
+    "cycle_id": "STB-FM-0006-20261218T202321Z",
+    "scheduled_for_utc": "2026-12-18T20:23:21Z",
+    "title": "Diagonal class density mixture on frozen held letters",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T195321Z.json",
-    "sha256": "7fa4bb2b05e209ccaa664bb52b7080ef64180ab7168b5ea8ef693c45c8a20a5b"
+    "path": "research/cycles/STB-FM-0006-20261218T202321Z.json",
+    "sha256": "64237ff66e173c2e2ed6483c1a638b451b39786a1b49ddd0ffa1bd40902099ec"
   },
   "cycles": [
     {
@@ -915,6 +915,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T195321Z.json",
       "sha256": "7fa4bb2b05e209ccaa664bb52b7080ef64180ab7168b5ea8ef693c45c8a20a5b"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T202321Z",
+      "scheduled_for_utc": "2026-12-18T20:23:21Z",
+      "title": "Diagonal class density mixture on frozen held letters",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T202321Z.json",
+      "sha256": "64237ff66e173c2e2ed6483c1a638b451b39786a1b49ddd0ffa1bd40902099ec"
     }
   ],
   "historical_anchors": {
@@ -1603,6 +1611,18 @@
       "size_bytes": 35112,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-four-mode-prototypes-20261218/SHA256SUMS",
       "manifest_sha256": "56878c068f85346d56198952ae2695baa6de659fd09b4b9e433b6758b72a8217",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Diagonal class density mixture on frozen held letters",
+      "related_cycle_id": "STB-FM-0006-20261218T202321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-diagonal-mixture-20261218.zip",
+      "sha256": "10c5b44aa0db9cb28607f047bc511eb5c0470b1ccb38c03f3021b5b8740fb321",
+      "size_bytes": 36092,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-diagonal-mixture-20261218/SHA256SUMS",
+      "manifest_sha256": "2140f1957757e7b22317ace6beab0be40072901be26bba35e91152dfcb4000ac",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
