@@ -56,6 +56,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Minimum-view support qualification for held letter estimates](research/artifacts/stb-fm-0006-letter-minimum-view-support-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-minimum-view-support-20261218.zip)): measured research evidence.
 - [Weakest-view rival gap qualification on frozen held letters](research/artifacts/stb-fm-0006-letter-weakest-rival-gap-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-weakest-rival-gap-20261218.zip)): measured research evidence.
 - [Independent-fit logistic stacking for held letter pairs](research/artifacts/stb-fm-0006-letter-independent-stack-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-independent-stack-20261218.zip)): measured research evidence.
+- [Anchored letter stack with fixed weighted-model skip blend](research/artifacts/stb-fm-0006-letter-anchored-stack-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-anchored-stack-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

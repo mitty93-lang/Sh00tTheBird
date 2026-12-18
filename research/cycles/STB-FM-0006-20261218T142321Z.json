@@ -1,0 +1,32 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T142321Z",
+  "scheduled_for_utc": "2026-12-18T14:23:21Z",
+  "title": "Anchored letter stack with fixed weighted-model skip blend",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T14:19:17.390540+00:00",
+  "result": "Fixed 75% weighted votes and 25% independently fit logistic probabilities; coverage calibration only on separate development fold. Dense jitter2 709 correct/6 wrong vs pure stack 708/6 and weighted margin 720/6. Clean 3075/26 vs weighted margin 3132/20. Not promoted.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "base_fit": 12925,
+    "stack_fit": 1420,
+    "cutoff_fit": 726,
+    "dense_jitter2_blend_correct": 709,
+    "dense_jitter2_blend_wrong": 6,
+    "dense_jitter2_pure_stack_correct": 708,
+    "clean_blend_wrong": 26,
+    "clean_weighted_margin_wrong": 20,
+    "independent_blend_cases": 289
+  },
+  "evidence_report_sha256": "9b3172e7ef674cf9814768e39d1f74aa7f766810f5d03877aa56052723f4ccd5",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

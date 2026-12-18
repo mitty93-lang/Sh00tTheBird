@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 101,
+  "cycle_count": 102,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T135321Z",
-    "scheduled_for_utc": "2026-12-18T13:53:21Z",
-    "title": "Independent-fit logistic stacking for held letter pairs",
+    "cycle_id": "STB-FM-0006-20261218T142321Z",
+    "scheduled_for_utc": "2026-12-18T14:23:21Z",
+    "title": "Anchored letter stack with fixed weighted-model skip blend",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T135321Z.json",
-    "sha256": "0ce5eb0c8ba1adaf5afac604dbe838edd922a3520777abb7d88266b62b76512e"
+    "path": "research/cycles/STB-FM-0006-20261218T142321Z.json",
+    "sha256": "938c163db775f929a19f3790944496838be31013945b531bebe51049e5778aa8"
   },
   "cycles": [
     {
@@ -819,6 +819,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T135321Z.json",
       "sha256": "0ce5eb0c8ba1adaf5afac604dbe838edd922a3520777abb7d88266b62b76512e"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T142321Z",
+      "scheduled_for_utc": "2026-12-18T14:23:21Z",
+      "title": "Anchored letter stack with fixed weighted-model skip blend",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T142321Z.json",
+      "sha256": "938c163db775f929a19f3790944496838be31013945b531bebe51049e5778aa8"
     }
   ],
   "historical_anchors": {
@@ -1363,6 +1371,18 @@
       "size_bytes": 30174,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-independent-stack-20261218/SHA256SUMS",
       "manifest_sha256": "47e69878a3910122e6b0b52f97a7561928abcba3a43c5b6ebc22a2fb70d546d8",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Anchored letter stack with fixed weighted-model skip blend",
+      "related_cycle_id": "STB-FM-0006-20261218T142321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-anchored-stack-20261218.zip",
+      "sha256": "1e583c357e95a57efe36406595f84e984ca0055beaaaaa0f087efd6daa7786c4",
+      "size_bytes": 31490,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-anchored-stack-20261218/SHA256SUMS",
+      "manifest_sha256": "c8684d952ea147897644a2a8bfc7b511584c6ab76476d856cc93b65c407892df",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
