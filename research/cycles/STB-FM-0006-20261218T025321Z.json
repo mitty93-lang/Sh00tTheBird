@@ -1,0 +1,31 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T025321Z",
+  "scheduled_for_utc": "2026-12-18T02:53:21Z",
+  "title": "Pooled model versus separate known-layout letter specialists",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal schedule; actual execution after late delivery",
+  "measurement_result_written_at_utc": "2026-12-18T02:56:39.083106+00:00",
+  "result": "Pooled head 3184 and 3341 correct versus 3204 and 3357 for separate matched specialists; pooled 1140786 nodes versus 915944 combined specialist nodes. Complete control 3438 unchanged. Same held rows, no held selection or promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "pooled_correct.A.correct": 3184,
+    "pooled_correct.B.correct": 3341,
+    "matched_specialists.A.correct": 3204,
+    "matched_specialists.B.correct": 3357,
+    "train_rows": 12925,
+    "held_rows": 3597,
+    "clean_correct": 3438,
+    "pooled_tree_nodes": 1140786,
+    "specialist_tree_nodes": 915944
+  },
+  "evidence_report_sha256": "da887b41d8e0b910b8b551b3a9da49895fd3b24168be876a32af8f391dd7bdf5",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "matched offline fit source and tests, aggregate held results and node counts"
+}

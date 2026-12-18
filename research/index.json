@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 78,
+  "cycle_count": 79,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T022321Z",
-    "scheduled_for_utc": "2026-12-18T02:23:21Z",
-    "title": "Matched held letter cross-layout specialist routing",
+    "cycle_id": "STB-FM-0006-20261218T025321Z",
+    "scheduled_for_utc": "2026-12-18T02:53:21Z",
+    "title": "Pooled model versus separate known-layout letter specialists",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T022321Z.json",
-    "sha256": "fddc837bb5a34d92a7c8638ed189d577b03d6942065da96c13d8cd3796a93de0"
+    "path": "research/cycles/STB-FM-0006-20261218T025321Z.json",
+    "sha256": "2b9d9ce59d5235cc8eb9f5a8b01337aacabe3704983c77b50e735e9353a14c37"
   },
   "cycles": [
     {
@@ -635,6 +635,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T022321Z.json",
       "sha256": "fddc837bb5a34d92a7c8638ed189d577b03d6942065da96c13d8cd3796a93de0"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T025321Z",
+      "scheduled_for_utc": "2026-12-18T02:53:21Z",
+      "title": "Pooled model versus separate known-layout letter specialists",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T025321Z.json",
+      "sha256": "2b9d9ce59d5235cc8eb9f5a8b01337aacabe3704983c77b50e735e9353a14c37"
     }
   ],
   "historical_anchors": {
@@ -903,6 +911,18 @@
       "size_bytes": 4723,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-cross-layout-20261218/SHA256SUMS",
       "manifest_sha256": "01f92c07e3a873f4254e680920bf91d9ba7b50270ee08e7d2f56bf6c6e53caea",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Pooled model versus separate known-layout letter specialists",
+      "related_cycle_id": "STB-FM-0006-20261218T025321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-pooled-layout-20261218.zip",
+      "sha256": "323f540f7da998d103008f2be5c3af3d75b65fdc05aeed749c067e94519a6c7d",
+      "size_bytes": 6322,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-pooled-layout-20261218/SHA256SUMS",
+      "manifest_sha256": "a8ed0500a49d80c293c3898e5ea18ed3c2ffadb93638cf227090f1844c2ff859",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
