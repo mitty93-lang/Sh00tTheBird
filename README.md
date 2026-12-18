@@ -39,6 +39,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Descriptor pairing identity under overlap collisions](research/artifacts/stb-fm-0006-letter-pairing-identity-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-pairing-identity-20261218.zip)): measured research evidence.
 - [Reciprocal unique overlap joins under missing view records](research/artifacts/stb-fm-0006-letter-sparse-view-join-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-sparse-view-join-20261218.zip)): measured research evidence.
 - [Paired view capture-window phase stress on held letter data](research/artifacts/stb-fm-0006-letter-capture-phase-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-capture-phase-20261218.zip)): measured research evidence.
+- [Letter descriptor pairing with bounded clock skew](research/artifacts/stb-fm-0006-letter-skew-interval-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-skew-interval-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

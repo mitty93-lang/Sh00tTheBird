@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T055321Z",
+  "scheduled_for_utc": "2026-12-18T05:53:21Z",
+  "title": "Letter descriptor pairing with bounded clock skew",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T05:55:36.295723+00:00",
+  "result": "Late execution: fixed reciprocal-unique ±8-row interval paired 1,213 dense-dropout held records versus 603 for the 16-row bucket under +8-row phase shift, zero detected mispairs for each. Actual clean trained-model correctness on these accepted rows was 1,162 versus 575. No weights, source records or default changes.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dense_shift_8_bucket_pairs": 603,
+    "dense_shift_8_interval_pairs": 1213,
+    "dense_shift_8_bucket_correct": 575,
+    "dense_shift_8_interval_correct": 1162,
+    "both_dense_shift_8_mispaired": 0,
+    "independent_oracle_cases": 3888
+  },
+  "evidence_report_sha256": "2c55a194e4ef608588c129596d19b36a83eada96ba18fc299fee78f9ec64e9bd",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

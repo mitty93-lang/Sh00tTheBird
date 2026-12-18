@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 84,
+  "cycle_count": 85,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T052321Z",
-    "scheduled_for_utc": "2026-12-18T05:23:21Z",
-    "title": "Paired view capture-window phase stress on held letter data",
+    "cycle_id": "STB-FM-0006-20261218T055321Z",
+    "scheduled_for_utc": "2026-12-18T05:53:21Z",
+    "title": "Letter descriptor pairing with bounded clock skew",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T052321Z.json",
-    "sha256": "7239de25a8e88c671274bd9bcf15e3af18036c5ff9c3aaad48893d5dd15bcc7d"
+    "path": "research/cycles/STB-FM-0006-20261218T055321Z.json",
+    "sha256": "eb5cd09aeead4723d01f779a0ed8ccc9959b64bdcc09065593ba7a81cd581320"
   },
   "cycles": [
     {
@@ -683,6 +683,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T052321Z.json",
       "sha256": "7239de25a8e88c671274bd9bcf15e3af18036c5ff9c3aaad48893d5dd15bcc7d"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T055321Z",
+      "scheduled_for_utc": "2026-12-18T05:53:21Z",
+      "title": "Letter descriptor pairing with bounded clock skew",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T055321Z.json",
+      "sha256": "eb5cd09aeead4723d01f779a0ed8ccc9959b64bdcc09065593ba7a81cd581320"
     }
   ],
   "historical_anchors": {
@@ -1023,6 +1031,18 @@
       "size_bytes": 7975,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-capture-phase-20261218/SHA256SUMS",
       "manifest_sha256": "83426fa9e86c5e0e484fe17ae70c998a1c2ac665c3c929453f542899ab9ab206",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter descriptor pairing with bounded clock skew",
+      "related_cycle_id": "STB-FM-0006-20261218T055321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-skew-interval-20261218.zip",
+      "sha256": "208512fc7a9162c39891a11c2b7f7859cb4c8507e8c81174bb9eb0f27db25400",
+      "size_bytes": 9192,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-skew-interval-20261218/SHA256SUMS",
+      "manifest_sha256": "43753cab1356d4af5019003015d658bfa6271aee0490ad32210c4ff58e5bf278",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
