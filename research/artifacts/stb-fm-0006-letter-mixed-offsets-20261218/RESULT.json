@@ -1,0 +1,217 @@
+{
+  "held_rows": 3597,
+  "measurements": {
+    "complete": {
+      "joins": {
+        "identity": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "one_mixed_17_113": {
+          "correct": 1728,
+          "mispaired": 0,
+          "pairs": 1809,
+          "wrong": 81
+        },
+        "one_mixed_17_24": {
+          "correct": 1579,
+          "mispaired": 0,
+          "pairs": 1641,
+          "wrong": 62
+        },
+        "one_mixed_17_96": {
+          "correct": 1579,
+          "mispaired": 0,
+          "pairs": 1641,
+          "wrong": 62
+        },
+        "one_single": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "overlap": {
+          "correct": 3271,
+          "mispaired": 0,
+          "pairs": 3424,
+          "wrong": 153
+        },
+        "two_mixed_17_113": {
+          "correct": 1728,
+          "mispaired": 0,
+          "pairs": 1809,
+          "wrong": 81
+        },
+        "two_mixed_17_24": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "two_mixed_17_96": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        },
+        "two_single": {
+          "correct": 3438,
+          "mispaired": 0,
+          "pairs": 3597,
+          "wrong": 159
+        }
+      },
+      "left_rows": 3597,
+      "right_rows": 3597
+    },
+    "dense_dropout": {
+      "joins": {
+        "identity": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "one_mixed_17_113": {
+          "correct": 576,
+          "mispaired": 0,
+          "pairs": 600,
+          "wrong": 24
+        },
+        "one_mixed_17_24": {
+          "correct": 399,
+          "mispaired": 0,
+          "pairs": 413,
+          "wrong": 14
+        },
+        "one_mixed_17_96": {
+          "correct": 399,
+          "mispaired": 0,
+          "pairs": 413,
+          "wrong": 14
+        },
+        "one_single": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "overlap": {
+          "correct": 1120,
+          "mispaired": 7,
+          "pairs": 1171,
+          "wrong": 51
+        },
+        "two_mixed_17_113": {
+          "correct": 576,
+          "mispaired": 0,
+          "pairs": 600,
+          "wrong": 24
+        },
+        "two_mixed_17_24": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "two_mixed_17_96": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        },
+        "two_single": {
+          "correct": 1162,
+          "mispaired": 0,
+          "pairs": 1213,
+          "wrong": 51
+        }
+      },
+      "left_rows": 1812,
+      "right_rows": 2415
+    },
+    "mild_dropout": {
+      "joins": {
+        "identity": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "one_mixed_17_113": {
+          "correct": 1181,
+          "mispaired": 0,
+          "pairs": 1246,
+          "wrong": 65
+        },
+        "one_mixed_17_24": {
+          "correct": 1063,
+          "mispaired": 0,
+          "pairs": 1106,
+          "wrong": 43
+        },
+        "one_mixed_17_96": {
+          "correct": 1063,
+          "mispaired": 0,
+          "pairs": 1106,
+          "wrong": 43
+        },
+        "one_single": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "overlap": {
+          "correct": 2239,
+          "mispaired": 3,
+          "pairs": 2351,
+          "wrong": 112
+        },
+        "two_mixed_17_113": {
+          "correct": 1181,
+          "mispaired": 0,
+          "pairs": 1246,
+          "wrong": 65
+        },
+        "two_mixed_17_24": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "two_mixed_17_96": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        },
+        "two_single": {
+          "correct": 2355,
+          "mispaired": 0,
+          "pairs": 2471,
+          "wrong": 116
+        }
+      },
+      "left_rows": 2885,
+      "right_rows": 3086
+    }
+  },
+  "numpy": "2.3.5",
+  "overlap_coordinates": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sklearn": "1.8.0",
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925
+}

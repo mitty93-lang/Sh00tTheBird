@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 88,
+  "cycle_count": 89,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T072321Z",
-    "scheduled_for_utc": "2026-12-18T07:23:21Z",
-    "title": "Recover off-grid capture offsets from unlabeled letter views",
+    "cycle_id": "STB-FM-0006-20261218T075321Z",
+    "scheduled_for_utc": "2026-12-18T07:53:21Z",
+    "title": "Two capture offsets inside one held letter block",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T072321Z.json",
-    "sha256": "2647fe6b840b7569f243747844c69f758da9b6d5aa47ac3752d4351f47b89797"
+    "path": "research/cycles/STB-FM-0006-20261218T075321Z.json",
+    "sha256": "a70dd9f22bf56e1c724bc1c3200a93b9edee6d162ab3db37d53ccba536313216"
   },
   "cycles": [
     {
@@ -715,6 +715,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T072321Z.json",
       "sha256": "2647fe6b840b7569f243747844c69f758da9b6d5aa47ac3752d4351f47b89797"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T075321Z",
+      "scheduled_for_utc": "2026-12-18T07:53:21Z",
+      "title": "Two capture offsets inside one held letter block",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T075321Z.json",
+      "sha256": "a70dd9f22bf56e1c724bc1c3200a93b9edee6d162ab3db37d53ccba536313216"
     }
   ],
   "historical_anchors": {
@@ -1103,6 +1111,18 @@
       "size_bytes": 11357,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-off-grid-recovery-20261218/SHA256SUMS",
       "manifest_sha256": "cbaaa28b6f590d28cbd393bee5866c8361a0bcd9c62575e0dbf5e968b157cd6c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Two capture offsets inside one held letter block",
+      "related_cycle_id": "STB-FM-0006-20261218T075321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-mixed-offsets-20261218.zip",
+      "sha256": "9d05c900cebf6b89da95864c3ebdbf10d25f58371360618c4dffc62fe101340d",
+      "size_bytes": 12232,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-mixed-offsets-20261218/SHA256SUMS",
+      "manifest_sha256": "4504b35ab172cafb3e175e6c18e1a6053306f8ab12e81267f8f3d9d5482a8295",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

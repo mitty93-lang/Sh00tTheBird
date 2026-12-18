@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T075321Z",
+  "scheduled_for_utc": "2026-12-18T07:53:21Z",
+  "title": "Two capture offsets inside one held letter block",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T07:55:47.278291+00:00",
+  "result": "Late execution: under dense dropout and synthetic +17/-24 within-block skew, two-offset pairing accepted 1,213 with 1,162 correct classifications versus one-offset 413 with 399 correct; zero mispairs each. Single-offset control stayed at 1,213 for both. No raw records, weights or promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dense_two_offset_pairs": 1213,
+    "dense_two_offset_correct": 1162,
+    "dense_one_offset_pairs": 413,
+    "dense_one_offset_correct": 399,
+    "dense_both_mispairs": 0,
+    "mixed_offset_oracle_cases": 121
+  },
+  "evidence_report_sha256": "7d094fbbad15ec8a4ec05d0996238488284d3cc18bf0c03b810ae4d62e9ad689",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
