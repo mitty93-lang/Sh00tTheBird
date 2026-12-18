@@ -1,0 +1,32 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261218T122321Z",
+  "scheduled_for_utc": "2026-12-18T12:23:21Z",
+  "title": "Normalized top-two confidence margin on frozen letter views",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-18T12:26:39.039840+00:00",
+  "result": "Late measured. Dev-only calibrated cutoff 41/97 yields dense jitter2 714 correct/4 wrong vs raw margin 720/6 while complete clean 3118/23 vs 3132/20 and dense jitter5 162/2 vs 163/0. No default promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "dev_rows": 2146,
+    "normalized_cutoff": "41/97",
+    "dense_jitter2_normalized_correct": 714,
+    "dense_jitter2_normalized_wrong": 4,
+    "dense_jitter2_raw_correct": 720,
+    "dense_jitter2_raw_wrong": 6,
+    "clean_normalized_wrong": 23,
+    "clean_raw_wrong": 20,
+    "independent_exact_margin_cases": 512
+  },
+  "evidence_report_sha256": "7d185a722ac6a0c3854fdf063f615f184ab091e831751766b11899d5fbd7018c",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

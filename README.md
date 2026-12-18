@@ -52,6 +52,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Coverage-matched soft fusion for cross-view held letters](research/artifacts/stb-fm-0006-letter-soft-fusion-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-soft-fusion-20261218.zip)): measured research evidence.
 - [Development-weighted soft fusion on held letter views](research/artifacts/stb-fm-0006-letter-weighted-fusion-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-weighted-fusion-20261218.zip)): measured research evidence.
 - [Coverage-matched confidence margin for weighted letter votes](research/artifacts/stb-fm-0006-letter-weighted-margin-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-weighted-margin-20261218.zip)): measured research evidence.
+- [Normalized top-two confidence margin on frozen letter views](research/artifacts/stb-fm-0006-letter-normalized-margin-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-normalized-margin-20261218.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

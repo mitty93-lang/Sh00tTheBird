@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 97,
+  "cycle_count": 98,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T115321Z",
-    "scheduled_for_utc": "2026-12-18T11:53:21Z",
-    "title": "Coverage-matched confidence margin for weighted letter votes",
+    "cycle_id": "STB-FM-0006-20261218T122321Z",
+    "scheduled_for_utc": "2026-12-18T12:23:21Z",
+    "title": "Normalized top-two confidence margin on frozen letter views",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T115321Z.json",
-    "sha256": "004b4099031c1292b643b68bb3b1c7da18c06191b43487e6b0e8aa8b65b094c2"
+    "path": "research/cycles/STB-FM-0006-20261218T122321Z.json",
+    "sha256": "229c1fdf87729270b2544b0eb5239461da8ee5b15e78383316531a23805793bf"
   },
   "cycles": [
     {
@@ -787,6 +787,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T115321Z.json",
       "sha256": "004b4099031c1292b643b68bb3b1c7da18c06191b43487e6b0e8aa8b65b094c2"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261218T122321Z",
+      "scheduled_for_utc": "2026-12-18T12:23:21Z",
+      "title": "Normalized top-two confidence margin on frozen letter views",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261218T122321Z.json",
+      "sha256": "229c1fdf87729270b2544b0eb5239461da8ee5b15e78383316531a23805793bf"
     }
   ],
   "historical_anchors": {
@@ -1283,6 +1291,18 @@
       "size_bytes": 24415,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-weighted-margin-20261218/SHA256SUMS",
       "manifest_sha256": "d221a31a361e59da11c0b0596b96a9de33133a0ad3868a005ffd4d8988a9f766",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Normalized top-two confidence margin on frozen letter views",
+      "related_cycle_id": "STB-FM-0006-20261218T122321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-normalized-margin-20261218.zip",
+      "sha256": "764a078435d7324b3e3cf6465db16d1f4e385c86098720557801634ccf6d9f82",
+      "size_bytes": 25718,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-normalized-margin-20261218/SHA256SUMS",
+      "manifest_sha256": "88697cd4418e35fad9317ce23bfdade5d5aac03bcf07c7e70d683d2c5324c584",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
