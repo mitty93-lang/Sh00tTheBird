@@ -1,0 +1,30 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T235321Z",
+  "scheduled_for_utc": "2026-12-19T23:53:21Z",
+  "title": "STB-FM-0006 cross-fitted rescue calibration",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T23:54:34.235059+00:00",
+  "result": "No identity-cross-fitted operating point passed the frozen development acceptance criteria. No held predictions changed.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_eligible": [
+      82,
+      77,
+      92
+    ],
+    "folds": 3,
+    "cutoff": null,
+    "held_additions": 0
+  },
+  "evidence_report_sha256": "7c5f963002bf553abd5a1c43a7ca0572bbbc2b2eb521d9765a7bbcaaf4f2ab6f",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

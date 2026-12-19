@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 168,
+  "cycle_count": 169,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T232321Z",
-    "scheduled_for_utc": "2026-12-19T23:23:21Z",
-    "title": "STB-FM-0006 harmonic source-margin ranking",
+    "cycle_id": "STB-FM-0006-20261219T235321Z",
+    "scheduled_for_utc": "2026-12-19T23:53:21Z",
+    "title": "STB-FM-0006 cross-fitted rescue calibration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T232321Z.json",
-    "sha256": "7da4b413f0fc9df3596e9780823dc006c323da942207d57cce6b4476089eac75"
+    "path": "research/cycles/STB-FM-0006-20261219T235321Z.json",
+    "sha256": "726c92301f80a0645e908bbb69073e2b6d0d01abf098928f443d371b1f338dba"
   },
   "cycles": [
     {
@@ -1355,6 +1355,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T232321Z.json",
       "sha256": "7da4b413f0fc9df3596e9780823dc006c323da942207d57cce6b4476089eac75"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T235321Z",
+      "scheduled_for_utc": "2026-12-19T23:53:21Z",
+      "title": "STB-FM-0006 cross-fitted rescue calibration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T235321Z.json",
+      "sha256": "726c92301f80a0645e908bbb69073e2b6d0d01abf098928f443d371b1f338dba"
     }
   ],
   "historical_anchors": {
@@ -2703,6 +2711,18 @@
       "size_bytes": 139778,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-harmonic-source-rank-20261219/SHA256SUMS",
       "manifest_sha256": "baf35e4d0453bb3469ea8b7dba4495f72ec1d5ba76e076b45aa27301e8bcaae6",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 cross-fitted rescue calibration",
+      "related_cycle_id": "STB-FM-0006-20261219T235321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-crossfit-source-rank-20261219.zip",
+      "sha256": "202aa6ada79e9d8bac63621fc48e02626d83d5ba4244a885573846097ee63ca7",
+      "size_bytes": 141076,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-crossfit-source-rank-20261219/SHA256SUMS",
+      "manifest_sha256": "f396aa7d3c28dd98aca1bf1e52f24a79330deaddc0a04608092b7219d115b00e",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
