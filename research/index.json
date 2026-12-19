@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 147,
+  "cycle_count": 148,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T125321Z",
-    "scheduled_for_utc": "2026-12-19T12:53:21Z",
-    "title": "STB-FM-0006: Letter Source-View Recovery Confirmation",
+    "cycle_id": "STB-FM-0006-20261219T132321Z",
+    "scheduled_for_utc": "2026-12-19T13:23:21Z",
+    "title": "STB-FM-0006: Letter Source-View Margin Recovery",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T125321Z.json",
-    "sha256": "9d1b92f26427bd0a4115e13ef66e923e00774823b0d0d7594055cf5feecb79db"
+    "path": "research/cycles/STB-FM-0006-20261219T132321Z.json",
+    "sha256": "d370769474af78e6469f478a0706e9fc1bfc2cd35ec6c61b3ab4a096f46547be"
   },
   "cycles": [
     {
@@ -1187,6 +1187,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T125321Z.json",
       "sha256": "9d1b92f26427bd0a4115e13ef66e923e00774823b0d0d7594055cf5feecb79db"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T132321Z",
+      "scheduled_for_utc": "2026-12-19T13:23:21Z",
+      "title": "STB-FM-0006: Letter Source-View Margin Recovery",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T132321Z.json",
+      "sha256": "d370769474af78e6469f478a0706e9fc1bfc2cd35ec6c61b3ab4a096f46547be"
     }
   ],
   "historical_anchors": {
@@ -2283,6 +2291,18 @@
       "size_bytes": 90316,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-source-view-recovery-20261219/SHA256SUMS",
       "manifest_sha256": "5c3a8b9c83cab9cd29207670e76b15fa73b5e6005ac8dce60d1134cce450c80c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Source-View Margin Recovery",
+      "related_cycle_id": "STB-FM-0006-20261219T132321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-view-margin-recovery-20261219.zip",
+      "sha256": "1ec26f890f88de928700da4ff572ac0f8312eccd5d05ed6db267cd45dfa540bc",
+      "size_bytes": 91730,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-view-margin-recovery-20261219/SHA256SUMS",
+      "manifest_sha256": "b61f44b6514182f6b2a329fccbd80ed1b459f6d476477629e78cc9b5d5d7e05e",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

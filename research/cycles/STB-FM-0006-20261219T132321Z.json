@@ -1,0 +1,41 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T132321Z",
+  "scheduled_for_utc": "2026-12-19T13:23:21Z",
+  "title": "STB-FM-0006: Letter Source-View Margin Recovery",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T13:24:04.122354+00:00",
+  "result": "Weakest-source margin ranking failed the unchanged development gate even though hard source corroboration had passed. No fallback for this variant, no promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "prior_cells": 72,
+    "development_eligible": 33,
+    "cutoff": null,
+    "standard_dense": [
+      720,
+      3
+    ],
+    "sparse_down_reopen": [
+      0,
+      0
+    ],
+    "source_view_dense_sparse_down_reopen": [
+      6,
+      0
+    ],
+    "tests": 107
+  },
+  "evidence_report_sha256": "ba81909db6593db20de4f6bd92e574819560f37605c0952192c56089cb01440e",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
