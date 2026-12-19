@@ -1,0 +1,65 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T122321Z",
+  "scheduled_for_utc": "2026-12-19T12:23:21Z",
+  "title": "STB-FM-0006: Recovery Descriptor Counterfactual Guard",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T12:23:59.017133+00:00",
+  "result": "A positive one-bin reconstructed-feature stress check lost true recoveries without removing sparse-down errors; incumbent unchanged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "prior_cells": 72,
+    "dev_eligible": 52,
+    "cutoff": 0.24652777777777776,
+    "dense_original": [
+      2,
+      0
+    ],
+    "dense_original_control": [
+      3,
+      0
+    ],
+    "sparse_down_guarded": {
+      "clean": [
+        19,
+        1
+      ],
+      "dense": [
+        5,
+        1
+      ],
+      "mild": [
+        12,
+        1
+      ]
+    },
+    "sparse_down_control": {
+      "clean": [
+        21,
+        1
+      ],
+      "dense": [
+        6,
+        1
+      ],
+      "mild": [
+        13,
+        1
+      ]
+    },
+    "tests": 105
+  },
+  "evidence_report_sha256": "807c41a73700118ed91b9c798d1aee05e0f7ab61ba23dfa4e6cfd9f385362aec",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

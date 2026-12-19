@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 145,
+  "cycle_count": 146,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T115321Z",
-    "scheduled_for_utc": "2026-12-19T11:53:21Z",
-    "title": "STB-FM-0006: Per-Descriptor Drift Stress",
+    "cycle_id": "STB-FM-0006-20261219T122321Z",
+    "scheduled_for_utc": "2026-12-19T12:23:21Z",
+    "title": "STB-FM-0006: Recovery Descriptor Counterfactual Guard",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T115321Z.json",
-    "sha256": "8eb165dac44636545bdcee32a8c8bdc05e7fa14b2289c38666396099e311956f"
+    "path": "research/cycles/STB-FM-0006-20261219T122321Z.json",
+    "sha256": "7f88d823483e7a153f78d113ecd68e1b6bd977186e474223099187e223e3431e"
   },
   "cycles": [
     {
@@ -1171,6 +1171,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T115321Z.json",
       "sha256": "8eb165dac44636545bdcee32a8c8bdc05e7fa14b2289c38666396099e311956f"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T122321Z",
+      "scheduled_for_utc": "2026-12-19T12:23:21Z",
+      "title": "STB-FM-0006: Recovery Descriptor Counterfactual Guard",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T122321Z.json",
+      "sha256": "7f88d823483e7a153f78d113ecd68e1b6bd977186e474223099187e223e3431e"
     }
   ],
   "historical_anchors": {
@@ -2243,6 +2251,18 @@
       "size_bytes": 86229,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-descriptor-drift-20261219/SHA256SUMS",
       "manifest_sha256": "6ec0ca51b9ae6fbdee6c62c2911463c241a552cb91fcb11982531961aa46e3a2",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Recovery Descriptor Counterfactual Guard",
+      "related_cycle_id": "STB-FM-0006-20261219T122321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-drift-counterfactual-20261219.zip",
+      "sha256": "f9ef170fd6c5404c60f8df18b2a1b62915f0cde2e6306fb735dce57e7dbdfc43",
+      "size_bytes": 87982,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-drift-counterfactual-20261219/SHA256SUMS",
+      "manifest_sha256": "0a944abe4f5850096ea5d72857776f2b3153bc64ed11c3c211682562a16c90c2",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
