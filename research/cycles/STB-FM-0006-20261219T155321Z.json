@@ -1,0 +1,76 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T155321Z",
+  "scheduled_for_utc": "2026-12-19T15:53:21Z",
+  "title": "STB-FM-0006 signed sparse drift doses",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T15:54:09.582650+00:00",
+  "result": "Zero-dose controls match exactly. Error behavior is not monotonic in signed drift; no default change.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "new_cells": 12,
+    "zero_controls_exact": 3,
+    "order": [
+      "complete",
+      "dense_dropout",
+      "mild_dropout"
+    ],
+    "minus_two_reopen": [
+      [
+        26,
+        0
+      ],
+      [
+        8,
+        0
+      ],
+      [
+        16,
+        0
+      ]
+    ],
+    "minus_two_harmonic_wrong_increase": [
+      8,
+      3,
+      5
+    ],
+    "plus_one_reopen": [
+      [
+        8,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        6,
+        0
+      ]
+    ],
+    "plus_two_reopen": [
+      [
+        20,
+        1
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        12,
+        0
+      ]
+    ]
+  },
+  "evidence_report_sha256": "c9b4a1c4ec6493b8c2613d34276d07030d30c742973c8095204bd3484ffb2879",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

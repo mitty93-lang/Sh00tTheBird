@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 152,
+  "cycle_count": 153,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T152321Z",
-    "scheduled_for_utc": "2026-12-19T15:23:21Z",
-    "title": "STB-FM-0006 single-view descriptor drift",
+    "cycle_id": "STB-FM-0006-20261219T155321Z",
+    "scheduled_for_utc": "2026-12-19T15:53:21Z",
+    "title": "STB-FM-0006 signed sparse drift doses",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T152321Z.json",
-    "sha256": "8d059c772dab59248ec2e9788e540ff00b7f7712860853a634d8ebca95838a24"
+    "path": "research/cycles/STB-FM-0006-20261219T155321Z.json",
+    "sha256": "4918d946afef970fb3bac626c7bbdd37a458449109716c6a509605cc00c5029a"
   },
   "cycles": [
     {
@@ -1227,6 +1227,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T152321Z.json",
       "sha256": "8d059c772dab59248ec2e9788e540ff00b7f7712860853a634d8ebca95838a24"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T155321Z",
+      "scheduled_for_utc": "2026-12-19T15:53:21Z",
+      "title": "STB-FM-0006 signed sparse drift doses",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T155321Z.json",
+      "sha256": "4918d946afef970fb3bac626c7bbdd37a458449109716c6a509605cc00c5029a"
     }
   ],
   "historical_anchors": {
@@ -2383,6 +2391,18 @@
       "size_bytes": 109286,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-single-view-drift-20261219/SHA256SUMS",
       "manifest_sha256": "a7874c6f4e6214c679172651dd46dfd6e6dc439986d3375b305eb3eaf5c76053",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 signed sparse drift doses",
+      "related_cycle_id": "STB-FM-0006-20261219T155321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-signed-dose-drift-20261219.zip",
+      "sha256": "873ba0bca41ce4895cb9a45d6c7ae9369925ddc5d5b6dbc90140fa66d02c584b",
+      "size_bytes": 114843,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-signed-dose-drift-20261219/SHA256SUMS",
+      "manifest_sha256": "eb51d31c7291ad250186989bc4eed8d28adf355f260d130985bc892ba0b3bd4e",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
