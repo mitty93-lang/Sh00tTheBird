@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 132,
+  "cycle_count": 133,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T052321Z",
-    "scheduled_for_utc": "2026-12-19T05:23:21Z",
-    "title": "STB-FM-0006: Letter Pooled-Joint Backoff",
+    "cycle_id": "STB-FM-0006-20261219T055321Z",
+    "scheduled_for_utc": "2026-12-19T05:53:21Z",
+    "title": "STB-FM-0006: Letter Conditional Richness Backoff",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T052321Z.json",
-    "sha256": "f497500770aa598eced87c9e382bc92152a6fac609a63978e4d5f8c4dcca9c5c"
+    "path": "research/cycles/STB-FM-0006-20261219T055321Z.json",
+    "sha256": "b86669d558d15dfc5e91d55c5a8d6c9e68047c19dcdde843420dc2ccecee47b5"
   },
   "cycles": [
     {
@@ -1067,6 +1067,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T052321Z.json",
       "sha256": "f497500770aa598eced87c9e382bc92152a6fac609a63978e4d5f8c4dcca9c5c"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T055321Z",
+      "scheduled_for_utc": "2026-12-19T05:53:21Z",
+      "title": "STB-FM-0006: Letter Conditional Richness Backoff",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T055321Z.json",
+      "sha256": "b86669d558d15dfc5e91d55c5a8d6c9e68047c19dcdde843420dc2ccecee47b5"
     }
   ],
   "historical_anchors": {
@@ -1983,6 +1991,18 @@
       "size_bytes": 61610,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-pooled-backoff-20261219/SHA256SUMS",
       "manifest_sha256": "54c75654d5558ec65e8d84d0a8e7fb0b10be34efd9adc8944ebb0292fa64064b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Conditional Richness Backoff",
+      "related_cycle_id": "STB-FM-0006-20261219T055321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-conditional-backoff-20261219.zip",
+      "sha256": "483885f438caef4ee3c27fc341f27443f8d1a2edcc21232d8ebda3dbaf2ce16b",
+      "size_bytes": 63104,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-conditional-backoff-20261219/SHA256SUMS",
+      "manifest_sha256": "b1841d2e179ca5c982ca80f0427ff61da81945fecf837f3aa7ee249a833b87bb",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

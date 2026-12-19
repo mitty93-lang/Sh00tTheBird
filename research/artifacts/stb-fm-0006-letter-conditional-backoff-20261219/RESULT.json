@@ -1,0 +1,6769 @@
+{
+  "backoff_cutoff": 0.4400970088385774,
+  "conditional_cutoff": 0.37418460964682687,
+  "cross_confirm_cutoff": 0.19444444444444445,
+  "density_tree_cutoff": 0.5039054727146025,
+  "dev_agreement_count": 2039,
+  "dev_brier_cutoff": 0.6526814926462893,
+  "dev_brier_density_weight": 0.8559996913349578,
+  "dev_rows": 2146,
+  "discriminant_cutoff": 0.08370971093558446,
+  "full_mixture_cutoff": 0.6940606641108125,
+  "geometric_confirm_cutoff": 0.3770890513023879,
+  "harmonic_confirm_cutoff": 0.30266963657454443,
+  "held_rows": 3597,
+  "label_limits": [
+    [
+      0.5520833333333334,
+      0.2916666666666667,
+      0.3819444444444444,
+      0.4097222222222222,
+      0.3125,
+      0.3958333333333333,
+      0.3576388888888889,
+      0.2604166666666667,
+      0.4444444444444444,
+      0.4270833333333333,
+      0.3125,
+      0.4305555555555556,
+      0.6111111111111112,
+      0.3715277777777778,
+      0.375,
+      0.3472222222222222,
+      0.3819444444444444,
+      0.2534722222222222,
+      0.3194444444444444,
+      0.3854166666666667,
+      0.3020833333333333,
+      0.5138888888888888,
+      0.5729166666666666,
+      0.4027777777777778,
+      0.4097222222222222,
+      0.4201388888888889
+    ],
+    [
+      0.9992844219388932,
+      0.5546837123730218,
+      0.8582769618768344,
+      0.8036966306770947,
+      0.6913521342537083,
+      0.4911921314480815,
+      0.7140670523414752,
+      0.3256642357546717,
+      0.9893676543680243,
+      0.7348734740301597,
+      0.488665666614936,
+      0.5448739616448712,
+      0.9939610138559264,
+      0.536871816416502,
+      0.8739698407283815,
+      0.4918724499750309,
+      0.5611815720571652,
+      0.49159364779640763,
+      0.8858703938135567,
+      0.6934429633919402,
+      0.579004314432717,
+      0.8243146787795106,
+      0.9790078842136056,
+      0.7960566561308519,
+      0.7868622137739847,
+      0.8916255782946075
+    ]
+  ],
+  "log_pool_cutoff": 0.5797328502646123,
+  "measurements": {
+    "complete": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 3109,
+            "correct": 2705,
+            "mispairs": 0,
+            "wrong": 404
+          },
+          "conditional_pair_nb": {
+            "accepted": 3122,
+            "correct": 2693,
+            "mispairs": 0,
+            "wrong": 429
+          },
+          "cross_confirm": {
+            "accepted": 3136,
+            "correct": 3120,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "density_tree_pool": {
+            "accepted": 3104,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 3124,
+            "correct": 3098,
+            "mispairs": 0,
+            "wrong": 26
+          },
+          "full_mixture": {
+            "accepted": 3126,
+            "correct": 3093,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "geometric_confirm": {
+            "accepted": 3123,
+            "correct": 3109,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "harmonic_confirm": {
+            "accepted": 3136,
+            "correct": 3122,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "label_intersection": {
+            "accepted": 3043,
+            "correct": 3021,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "log_pool": {
+            "accepted": 3105,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 3193,
+            "correct": 2653,
+            "mispairs": 0,
+            "wrong": 540
+          },
+          "ordinal_nb": {
+            "accepted": 3114,
+            "correct": 2414,
+            "mispairs": 0,
+            "wrong": 700
+          },
+          "paired_nb": {
+            "accepted": 3124,
+            "correct": 2546,
+            "mispairs": 0,
+            "wrong": 578
+          },
+          "pooled_backoff_nb": {
+            "accepted": 3139,
+            "correct": 2717,
+            "mispairs": 0,
+            "wrong": 422
+          },
+          "rank_pool": {
+            "accepted": 3383,
+            "correct": 3327,
+            "mispairs": 0,
+            "wrong": 56
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "singleton_intersection": {
+            "accepted": 3035,
+            "correct": 3019,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "smooth_pairs_nb": {
+            "accepted": 3139,
+            "correct": 2621,
+            "mispairs": 0,
+            "wrong": 518
+          },
+          "trained_pairs_nb": {
+            "accepted": 3112,
+            "correct": 2587,
+            "mispairs": 0,
+            "wrong": 525
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "exact_mixed_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 543,
+            "correct": 480,
+            "mispairs": 0,
+            "wrong": 63
+          },
+          "conditional_pair_nb": {
+            "accepted": 545,
+            "correct": 481,
+            "mispairs": 0,
+            "wrong": 64
+          },
+          "cross_confirm": {
+            "accepted": 549,
+            "correct": 548,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 540,
+            "correct": 539,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "dev_brier_pool": {
+            "accepted": 540,
+            "correct": 537,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "full_mixture": {
+            "accepted": 540,
+            "correct": 537,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "geometric_confirm": {
+            "accepted": 541,
+            "correct": 540,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "harmonic_confirm": {
+            "accepted": 547,
+            "correct": 546,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "label_intersection": {
+            "accepted": 537,
+            "correct": 535,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "log_pool": {
+            "accepted": 542,
+            "correct": 541,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "optimal_pairs_nb": {
+            "accepted": 560,
+            "correct": 479,
+            "mispairs": 0,
+            "wrong": 81
+          },
+          "ordinal_nb": {
+            "accepted": 542,
+            "correct": 422,
+            "mispairs": 0,
+            "wrong": 120
+          },
+          "paired_nb": {
+            "accepted": 554,
+            "correct": 446,
+            "mispairs": 0,
+            "wrong": 108
+          },
+          "pooled_backoff_nb": {
+            "accepted": 545,
+            "correct": 482,
+            "mispairs": 0,
+            "wrong": 63
+          },
+          "rank_pool": {
+            "accepted": 586,
+            "correct": 579,
+            "mispairs": 0,
+            "wrong": 7
+          },
+          "shrinkage_discriminant": {
+            "accepted": 530,
+            "correct": 385,
+            "mispairs": 0,
+            "wrong": 145
+          },
+          "singleton_intersection": {
+            "accepted": 532,
+            "correct": 530,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "smooth_pairs_nb": {
+            "accepted": 548,
+            "correct": 457,
+            "mispairs": 0,
+            "wrong": 91
+          },
+          "trained_pairs_nb": {
+            "accepted": 546,
+            "correct": 456,
+            "mispairs": 0,
+            "wrong": 90
+          },
+          "weighted_margin": {
+            "accepted": 555,
+            "correct": 554,
+            "mispairs": 0,
+            "wrong": 1
+          }
+        },
+        "exact_mixed_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 243,
+            "correct": 213,
+            "mispairs": 0,
+            "wrong": 30
+          },
+          "conditional_pair_nb": {
+            "accepted": 246,
+            "correct": 215,
+            "mispairs": 0,
+            "wrong": 31
+          },
+          "cross_confirm": {
+            "accepted": 250,
+            "correct": 250,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 250,
+            "correct": 250,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 255,
+            "correct": 254,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 254,
+            "correct": 253,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "geometric_confirm": {
+            "accepted": 249,
+            "correct": 249,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 250,
+            "correct": 250,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "label_intersection": {
+            "accepted": 245,
+            "correct": 244,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 253,
+            "correct": 253,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 262,
+            "correct": 219,
+            "mispairs": 0,
+            "wrong": 43
+          },
+          "ordinal_nb": {
+            "accepted": 255,
+            "correct": 191,
+            "mispairs": 0,
+            "wrong": 64
+          },
+          "paired_nb": {
+            "accepted": 257,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "pooled_backoff_nb": {
+            "accepted": 251,
+            "correct": 218,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "rank_pool": {
+            "accepted": 276,
+            "correct": 273,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "shrinkage_discriminant": {
+            "accepted": 264,
+            "correct": 171,
+            "mispairs": 0,
+            "wrong": 93
+          },
+          "singleton_intersection": {
+            "accepted": 246,
+            "correct": 246,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 257,
+            "correct": 207,
+            "mispairs": 0,
+            "wrong": 50
+          },
+          "trained_pairs_nb": {
+            "accepted": 249,
+            "correct": 205,
+            "mispairs": 0,
+            "wrong": 44
+          },
+          "weighted_margin": {
+            "accepted": 257,
+            "correct": 257,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "exact_mixed_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "conditional_pair_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "cross_confirm": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "full_mixture": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "geometric_confirm": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "label_intersection": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "log_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "ordinal_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "paired_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "pooled_backoff_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "shrinkage_discriminant": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "singleton_intersection": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "trained_pairs_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "weighted_margin": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "guarded_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 3109,
+            "correct": 2705,
+            "mispairs": 0,
+            "wrong": 404
+          },
+          "conditional_pair_nb": {
+            "accepted": 3122,
+            "correct": 2693,
+            "mispairs": 0,
+            "wrong": 429
+          },
+          "cross_confirm": {
+            "accepted": 3136,
+            "correct": 3120,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "density_tree_pool": {
+            "accepted": 3104,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 3124,
+            "correct": 3098,
+            "mispairs": 0,
+            "wrong": 26
+          },
+          "full_mixture": {
+            "accepted": 3126,
+            "correct": 3093,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "geometric_confirm": {
+            "accepted": 3123,
+            "correct": 3109,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "harmonic_confirm": {
+            "accepted": 3136,
+            "correct": 3122,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "label_intersection": {
+            "accepted": 3043,
+            "correct": 3021,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "log_pool": {
+            "accepted": 3105,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 3193,
+            "correct": 2653,
+            "mispairs": 0,
+            "wrong": 540
+          },
+          "ordinal_nb": {
+            "accepted": 3114,
+            "correct": 2414,
+            "mispairs": 0,
+            "wrong": 700
+          },
+          "paired_nb": {
+            "accepted": 3124,
+            "correct": 2546,
+            "mispairs": 0,
+            "wrong": 578
+          },
+          "pooled_backoff_nb": {
+            "accepted": 3139,
+            "correct": 2717,
+            "mispairs": 0,
+            "wrong": 422
+          },
+          "rank_pool": {
+            "accepted": 3383,
+            "correct": 3327,
+            "mispairs": 0,
+            "wrong": 56
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "singleton_intersection": {
+            "accepted": 3035,
+            "correct": 3019,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "smooth_pairs_nb": {
+            "accepted": 3139,
+            "correct": 2621,
+            "mispairs": 0,
+            "wrong": 518
+          },
+          "trained_pairs_nb": {
+            "accepted": 3112,
+            "correct": 2587,
+            "mispairs": 0,
+            "wrong": 525
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "guarded_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 2769,
+            "correct": 2412,
+            "mispairs": 0,
+            "wrong": 357
+          },
+          "conditional_pair_nb": {
+            "accepted": 2784,
+            "correct": 2397,
+            "mispairs": 0,
+            "wrong": 387
+          },
+          "cross_confirm": {
+            "accepted": 2789,
+            "correct": 2774,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2758,
+            "correct": 2745,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2778,
+            "correct": 2756,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2778,
+            "correct": 2749,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "geometric_confirm": {
+            "accepted": 2780,
+            "correct": 2767,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "harmonic_confirm": {
+            "accepted": 2790,
+            "correct": 2777,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "label_intersection": {
+            "accepted": 2702,
+            "correct": 2684,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "log_pool": {
+            "accepted": 2762,
+            "correct": 2748,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2848,
+            "correct": 2362,
+            "mispairs": 0,
+            "wrong": 486
+          },
+          "ordinal_nb": {
+            "accepted": 2768,
+            "correct": 2146,
+            "mispairs": 0,
+            "wrong": 622
+          },
+          "paired_nb": {
+            "accepted": 2774,
+            "correct": 2265,
+            "mispairs": 0,
+            "wrong": 509
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2795,
+            "correct": 2418,
+            "mispairs": 0,
+            "wrong": 377
+          },
+          "rank_pool": {
+            "accepted": 3009,
+            "correct": 2956,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2751,
+            "correct": 1980,
+            "mispairs": 0,
+            "wrong": 771
+          },
+          "singleton_intersection": {
+            "accepted": 2696,
+            "correct": 2681,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2790,
+            "correct": 2327,
+            "mispairs": 0,
+            "wrong": 463
+          },
+          "trained_pairs_nb": {
+            "accepted": 2768,
+            "correct": 2292,
+            "mispairs": 0,
+            "wrong": 476
+          },
+          "weighted_margin": {
+            "accepted": 2808,
+            "correct": 2789,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "guarded_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 2734,
+            "correct": 2379,
+            "mispairs": 0,
+            "wrong": 355
+          },
+          "conditional_pair_nb": {
+            "accepted": 2750,
+            "correct": 2365,
+            "mispairs": 0,
+            "wrong": 385
+          },
+          "cross_confirm": {
+            "accepted": 2753,
+            "correct": 2738,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2724,
+            "correct": 2711,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2747,
+            "correct": 2725,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2748,
+            "correct": 2719,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "geometric_confirm": {
+            "accepted": 2744,
+            "correct": 2731,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "harmonic_confirm": {
+            "accepted": 2754,
+            "correct": 2741,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "label_intersection": {
+            "accepted": 2668,
+            "correct": 2650,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "log_pool": {
+            "accepted": 2729,
+            "correct": 2715,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2813,
+            "correct": 2331,
+            "mispairs": 0,
+            "wrong": 482
+          },
+          "ordinal_nb": {
+            "accepted": 2737,
+            "correct": 2125,
+            "mispairs": 0,
+            "wrong": 612
+          },
+          "paired_nb": {
+            "accepted": 2743,
+            "correct": 2239,
+            "mispairs": 0,
+            "wrong": 504
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2759,
+            "correct": 2385,
+            "mispairs": 0,
+            "wrong": 374
+          },
+          "rank_pool": {
+            "accepted": 2974,
+            "correct": 2921,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2720,
+            "correct": 1952,
+            "mispairs": 0,
+            "wrong": 768
+          },
+          "singleton_intersection": {
+            "accepted": 2663,
+            "correct": 2648,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2759,
+            "correct": 2302,
+            "mispairs": 0,
+            "wrong": 457
+          },
+          "trained_pairs_nb": {
+            "accepted": 2741,
+            "correct": 2267,
+            "mispairs": 0,
+            "wrong": 474
+          },
+          "weighted_margin": {
+            "accepted": 2771,
+            "correct": 2752,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "guarded_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 200,
+            "correct": 175,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "conditional_pair_nb": {
+            "accepted": 204,
+            "correct": 176,
+            "mispairs": 0,
+            "wrong": 28
+          },
+          "cross_confirm": {
+            "accepted": 203,
+            "correct": 202,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 199,
+            "correct": 198,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 200,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "geometric_confirm": {
+            "accepted": 202,
+            "correct": 202,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 203,
+            "correct": 203,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "label_intersection": {
+            "accepted": 198,
+            "correct": 197,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 199,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 207,
+            "correct": 172,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "ordinal_nb": {
+            "accepted": 211,
+            "correct": 157,
+            "mispairs": 0,
+            "wrong": 54
+          },
+          "paired_nb": {
+            "accepted": 197,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "pooled_backoff_nb": {
+            "accepted": 200,
+            "correct": 173,
+            "mispairs": 0,
+            "wrong": 27
+          },
+          "rank_pool": {
+            "accepted": 221,
+            "correct": 219,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "shrinkage_discriminant": {
+            "accepted": 197,
+            "correct": 139,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "singleton_intersection": {
+            "accepted": 199,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 204,
+            "correct": 169,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "trained_pairs_nb": {
+            "accepted": 208,
+            "correct": 168,
+            "mispairs": 0,
+            "wrong": 40
+          },
+          "weighted_margin": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "identity": {
+          "backoff_pairs_nb": {
+            "accepted": 3109,
+            "correct": 2705,
+            "mispairs": 0,
+            "wrong": 404
+          },
+          "conditional_pair_nb": {
+            "accepted": 3122,
+            "correct": 2693,
+            "mispairs": 0,
+            "wrong": 429
+          },
+          "cross_confirm": {
+            "accepted": 3136,
+            "correct": 3120,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "density_tree_pool": {
+            "accepted": 3104,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 3124,
+            "correct": 3098,
+            "mispairs": 0,
+            "wrong": 26
+          },
+          "full_mixture": {
+            "accepted": 3126,
+            "correct": 3093,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "geometric_confirm": {
+            "accepted": 3123,
+            "correct": 3109,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "harmonic_confirm": {
+            "accepted": 3136,
+            "correct": 3122,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "label_intersection": {
+            "accepted": 3043,
+            "correct": 3021,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "log_pool": {
+            "accepted": 3105,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 3193,
+            "correct": 2653,
+            "mispairs": 0,
+            "wrong": 540
+          },
+          "ordinal_nb": {
+            "accepted": 3114,
+            "correct": 2414,
+            "mispairs": 0,
+            "wrong": 700
+          },
+          "paired_nb": {
+            "accepted": 3124,
+            "correct": 2546,
+            "mispairs": 0,
+            "wrong": 578
+          },
+          "pooled_backoff_nb": {
+            "accepted": 3139,
+            "correct": 2717,
+            "mispairs": 0,
+            "wrong": 422
+          },
+          "rank_pool": {
+            "accepted": 3383,
+            "correct": 3327,
+            "mispairs": 0,
+            "wrong": 56
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "singleton_intersection": {
+            "accepted": 3035,
+            "correct": 3019,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "smooth_pairs_nb": {
+            "accepted": 3139,
+            "correct": 2621,
+            "mispairs": 0,
+            "wrong": 518
+          },
+          "trained_pairs_nb": {
+            "accepted": 3112,
+            "correct": 2587,
+            "mispairs": 0,
+            "wrong": 525
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "interval_mixed_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 2713,
+            "correct": 2362,
+            "mispairs": 0,
+            "wrong": 351
+          },
+          "conditional_pair_nb": {
+            "accepted": 2728,
+            "correct": 2347,
+            "mispairs": 0,
+            "wrong": 381
+          },
+          "cross_confirm": {
+            "accepted": 2733,
+            "correct": 2718,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2703,
+            "correct": 2690,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2724,
+            "correct": 2702,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2725,
+            "correct": 2696,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "geometric_confirm": {
+            "accepted": 2724,
+            "correct": 2711,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "harmonic_confirm": {
+            "accepted": 2734,
+            "correct": 2721,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "label_intersection": {
+            "accepted": 2649,
+            "correct": 2631,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "log_pool": {
+            "accepted": 2707,
+            "correct": 2693,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2789,
+            "correct": 2312,
+            "mispairs": 0,
+            "wrong": 477
+          },
+          "ordinal_nb": {
+            "accepted": 2713,
+            "correct": 2108,
+            "mispairs": 0,
+            "wrong": 605
+          },
+          "paired_nb": {
+            "accepted": 2723,
+            "correct": 2221,
+            "mispairs": 0,
+            "wrong": 502
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2737,
+            "correct": 2366,
+            "mispairs": 0,
+            "wrong": 371
+          },
+          "rank_pool": {
+            "accepted": 2949,
+            "correct": 2896,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2695,
+            "correct": 1936,
+            "mispairs": 0,
+            "wrong": 759
+          },
+          "singleton_intersection": {
+            "accepted": 2643,
+            "correct": 2628,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2735,
+            "correct": 2282,
+            "mispairs": 0,
+            "wrong": 453
+          },
+          "trained_pairs_nb": {
+            "accepted": 2719,
+            "correct": 2248,
+            "mispairs": 0,
+            "wrong": 471
+          },
+          "weighted_margin": {
+            "accepted": 2750,
+            "correct": 2731,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "interval_mixed_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 2713,
+            "correct": 2362,
+            "mispairs": 0,
+            "wrong": 351
+          },
+          "conditional_pair_nb": {
+            "accepted": 2728,
+            "correct": 2347,
+            "mispairs": 0,
+            "wrong": 381
+          },
+          "cross_confirm": {
+            "accepted": 2733,
+            "correct": 2718,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2703,
+            "correct": 2690,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2724,
+            "correct": 2702,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2725,
+            "correct": 2696,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "geometric_confirm": {
+            "accepted": 2724,
+            "correct": 2711,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "harmonic_confirm": {
+            "accepted": 2734,
+            "correct": 2721,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "label_intersection": {
+            "accepted": 2649,
+            "correct": 2631,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "log_pool": {
+            "accepted": 2707,
+            "correct": 2693,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2789,
+            "correct": 2312,
+            "mispairs": 0,
+            "wrong": 477
+          },
+          "ordinal_nb": {
+            "accepted": 2713,
+            "correct": 2108,
+            "mispairs": 0,
+            "wrong": 605
+          },
+          "paired_nb": {
+            "accepted": 2723,
+            "correct": 2221,
+            "mispairs": 0,
+            "wrong": 502
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2737,
+            "correct": 2366,
+            "mispairs": 0,
+            "wrong": 371
+          },
+          "rank_pool": {
+            "accepted": 2949,
+            "correct": 2896,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2695,
+            "correct": 1936,
+            "mispairs": 0,
+            "wrong": 759
+          },
+          "singleton_intersection": {
+            "accepted": 2643,
+            "correct": 2628,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2735,
+            "correct": 2282,
+            "mispairs": 0,
+            "wrong": 453
+          },
+          "trained_pairs_nb": {
+            "accepted": 2719,
+            "correct": 2248,
+            "mispairs": 0,
+            "wrong": 471
+          },
+          "weighted_margin": {
+            "accepted": 2750,
+            "correct": 2731,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "interval_mixed_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 2713,
+            "correct": 2362,
+            "mispairs": 0,
+            "wrong": 351
+          },
+          "conditional_pair_nb": {
+            "accepted": 2728,
+            "correct": 2347,
+            "mispairs": 0,
+            "wrong": 381
+          },
+          "cross_confirm": {
+            "accepted": 2733,
+            "correct": 2718,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2703,
+            "correct": 2690,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2724,
+            "correct": 2702,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2725,
+            "correct": 2696,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "geometric_confirm": {
+            "accepted": 2724,
+            "correct": 2711,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "harmonic_confirm": {
+            "accepted": 2734,
+            "correct": 2721,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "label_intersection": {
+            "accepted": 2649,
+            "correct": 2631,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "log_pool": {
+            "accepted": 2707,
+            "correct": 2693,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2789,
+            "correct": 2312,
+            "mispairs": 0,
+            "wrong": 477
+          },
+          "ordinal_nb": {
+            "accepted": 2713,
+            "correct": 2108,
+            "mispairs": 0,
+            "wrong": 605
+          },
+          "paired_nb": {
+            "accepted": 2723,
+            "correct": 2221,
+            "mispairs": 0,
+            "wrong": 502
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2737,
+            "correct": 2366,
+            "mispairs": 0,
+            "wrong": 371
+          },
+          "rank_pool": {
+            "accepted": 2949,
+            "correct": 2896,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2695,
+            "correct": 1936,
+            "mispairs": 0,
+            "wrong": 759
+          },
+          "singleton_intersection": {
+            "accepted": 2643,
+            "correct": 2628,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2735,
+            "correct": 2282,
+            "mispairs": 0,
+            "wrong": 453
+          },
+          "trained_pairs_nb": {
+            "accepted": 2719,
+            "correct": 2248,
+            "mispairs": 0,
+            "wrong": 471
+          },
+          "weighted_margin": {
+            "accepted": 2750,
+            "correct": 2731,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "interval_mixed_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 200,
+            "correct": 175,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "conditional_pair_nb": {
+            "accepted": 204,
+            "correct": 176,
+            "mispairs": 0,
+            "wrong": 28
+          },
+          "cross_confirm": {
+            "accepted": 203,
+            "correct": 202,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 199,
+            "correct": 198,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 200,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "geometric_confirm": {
+            "accepted": 202,
+            "correct": 202,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 203,
+            "correct": 203,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "label_intersection": {
+            "accepted": 198,
+            "correct": 197,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 199,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 207,
+            "correct": 172,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "ordinal_nb": {
+            "accepted": 211,
+            "correct": 157,
+            "mispairs": 0,
+            "wrong": 54
+          },
+          "paired_nb": {
+            "accepted": 197,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "pooled_backoff_nb": {
+            "accepted": 200,
+            "correct": 173,
+            "mispairs": 0,
+            "wrong": 27
+          },
+          "rank_pool": {
+            "accepted": 221,
+            "correct": 219,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "shrinkage_discriminant": {
+            "accepted": 197,
+            "correct": 139,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "singleton_intersection": {
+            "accepted": 199,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 204,
+            "correct": 169,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "trained_pairs_nb": {
+            "accepted": 208,
+            "correct": 168,
+            "mispairs": 0,
+            "wrong": 40
+          },
+          "weighted_margin": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "overlap": {
+          "backoff_pairs_nb": {
+            "accepted": 2954,
+            "correct": 2558,
+            "mispairs": 0,
+            "wrong": 396
+          },
+          "conditional_pair_nb": {
+            "accepted": 2961,
+            "correct": 2545,
+            "mispairs": 0,
+            "wrong": 416
+          },
+          "cross_confirm": {
+            "accepted": 2976,
+            "correct": 2961,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2945,
+            "correct": 2934,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "dev_brier_pool": {
+            "accepted": 2965,
+            "correct": 2941,
+            "mispairs": 0,
+            "wrong": 24
+          },
+          "full_mixture": {
+            "accepted": 2968,
+            "correct": 2937,
+            "mispairs": 0,
+            "wrong": 31
+          },
+          "geometric_confirm": {
+            "accepted": 2964,
+            "correct": 2952,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "harmonic_confirm": {
+            "accepted": 2976,
+            "correct": 2963,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "label_intersection": {
+            "accepted": 2883,
+            "correct": 2863,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "log_pool": {
+            "accepted": 2946,
+            "correct": 2934,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "optimal_pairs_nb": {
+            "accepted": 3031,
+            "correct": 2504,
+            "mispairs": 0,
+            "wrong": 527
+          },
+          "ordinal_nb": {
+            "accepted": 2959,
+            "correct": 2280,
+            "mispairs": 0,
+            "wrong": 679
+          },
+          "paired_nb": {
+            "accepted": 2961,
+            "correct": 2396,
+            "mispairs": 0,
+            "wrong": 565
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2982,
+            "correct": 2570,
+            "mispairs": 0,
+            "wrong": 412
+          },
+          "rank_pool": {
+            "accepted": 3216,
+            "correct": 3162,
+            "mispairs": 0,
+            "wrong": 54
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2952,
+            "correct": 2108,
+            "mispairs": 0,
+            "wrong": 844
+          },
+          "singleton_intersection": {
+            "accepted": 2876,
+            "correct": 2862,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2981,
+            "correct": 2475,
+            "mispairs": 0,
+            "wrong": 506
+          },
+          "trained_pairs_nb": {
+            "accepted": 2957,
+            "correct": 2442,
+            "mispairs": 0,
+            "wrong": 515
+          },
+          "weighted_margin": {
+            "accepted": 2991,
+            "correct": 2972,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "reconciled_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 3109,
+            "correct": 2705,
+            "mispairs": 0,
+            "wrong": 404
+          },
+          "conditional_pair_nb": {
+            "accepted": 3122,
+            "correct": 2693,
+            "mispairs": 0,
+            "wrong": 429
+          },
+          "cross_confirm": {
+            "accepted": 3136,
+            "correct": 3120,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "density_tree_pool": {
+            "accepted": 3104,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 3124,
+            "correct": 3098,
+            "mispairs": 0,
+            "wrong": 26
+          },
+          "full_mixture": {
+            "accepted": 3126,
+            "correct": 3093,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "geometric_confirm": {
+            "accepted": 3123,
+            "correct": 3109,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "harmonic_confirm": {
+            "accepted": 3136,
+            "correct": 3122,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "label_intersection": {
+            "accepted": 3043,
+            "correct": 3021,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "log_pool": {
+            "accepted": 3105,
+            "correct": 3091,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 3193,
+            "correct": 2653,
+            "mispairs": 0,
+            "wrong": 540
+          },
+          "ordinal_nb": {
+            "accepted": 3114,
+            "correct": 2414,
+            "mispairs": 0,
+            "wrong": 700
+          },
+          "paired_nb": {
+            "accepted": 3124,
+            "correct": 2546,
+            "mispairs": 0,
+            "wrong": 578
+          },
+          "pooled_backoff_nb": {
+            "accepted": 3139,
+            "correct": 2717,
+            "mispairs": 0,
+            "wrong": 422
+          },
+          "rank_pool": {
+            "accepted": 3383,
+            "correct": 3327,
+            "mispairs": 0,
+            "wrong": 56
+          },
+          "shrinkage_discriminant": {
+            "accepted": 3101,
+            "correct": 2225,
+            "mispairs": 0,
+            "wrong": 876
+          },
+          "singleton_intersection": {
+            "accepted": 3035,
+            "correct": 3019,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "smooth_pairs_nb": {
+            "accepted": 3139,
+            "correct": 2621,
+            "mispairs": 0,
+            "wrong": 518
+          },
+          "trained_pairs_nb": {
+            "accepted": 3112,
+            "correct": 2587,
+            "mispairs": 0,
+            "wrong": 525
+          },
+          "weighted_margin": {
+            "accepted": 3152,
+            "correct": 3132,
+            "mispairs": 0,
+            "wrong": 20
+          }
+        },
+        "reconciled_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 2771,
+            "correct": 2414,
+            "mispairs": 0,
+            "wrong": 357
+          },
+          "conditional_pair_nb": {
+            "accepted": 2786,
+            "correct": 2399,
+            "mispairs": 0,
+            "wrong": 387
+          },
+          "cross_confirm": {
+            "accepted": 2791,
+            "correct": 2776,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2760,
+            "correct": 2747,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2780,
+            "correct": 2758,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2780,
+            "correct": 2751,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "geometric_confirm": {
+            "accepted": 2782,
+            "correct": 2769,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "harmonic_confirm": {
+            "accepted": 2792,
+            "correct": 2779,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "label_intersection": {
+            "accepted": 2704,
+            "correct": 2686,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "log_pool": {
+            "accepted": 2764,
+            "correct": 2750,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2850,
+            "correct": 2364,
+            "mispairs": 0,
+            "wrong": 486
+          },
+          "ordinal_nb": {
+            "accepted": 2770,
+            "correct": 2148,
+            "mispairs": 0,
+            "wrong": 622
+          },
+          "paired_nb": {
+            "accepted": 2776,
+            "correct": 2267,
+            "mispairs": 0,
+            "wrong": 509
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2797,
+            "correct": 2420,
+            "mispairs": 0,
+            "wrong": 377
+          },
+          "rank_pool": {
+            "accepted": 3011,
+            "correct": 2958,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2753,
+            "correct": 1982,
+            "mispairs": 0,
+            "wrong": 771
+          },
+          "singleton_intersection": {
+            "accepted": 2698,
+            "correct": 2683,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2792,
+            "correct": 2329,
+            "mispairs": 0,
+            "wrong": 463
+          },
+          "trained_pairs_nb": {
+            "accepted": 2770,
+            "correct": 2294,
+            "mispairs": 0,
+            "wrong": 476
+          },
+          "weighted_margin": {
+            "accepted": 2810,
+            "correct": 2791,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "reconciled_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 2735,
+            "correct": 2380,
+            "mispairs": 0,
+            "wrong": 355
+          },
+          "conditional_pair_nb": {
+            "accepted": 2751,
+            "correct": 2366,
+            "mispairs": 0,
+            "wrong": 385
+          },
+          "cross_confirm": {
+            "accepted": 2754,
+            "correct": 2739,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "density_tree_pool": {
+            "accepted": 2725,
+            "correct": 2712,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "dev_brier_pool": {
+            "accepted": 2748,
+            "correct": 2726,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "full_mixture": {
+            "accepted": 2749,
+            "correct": 2720,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "geometric_confirm": {
+            "accepted": 2745,
+            "correct": 2732,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "harmonic_confirm": {
+            "accepted": 2755,
+            "correct": 2742,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "label_intersection": {
+            "accepted": 2669,
+            "correct": 2651,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "log_pool": {
+            "accepted": 2730,
+            "correct": 2716,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2814,
+            "correct": 2332,
+            "mispairs": 0,
+            "wrong": 482
+          },
+          "ordinal_nb": {
+            "accepted": 2738,
+            "correct": 2126,
+            "mispairs": 0,
+            "wrong": 612
+          },
+          "paired_nb": {
+            "accepted": 2744,
+            "correct": 2240,
+            "mispairs": 0,
+            "wrong": 504
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2760,
+            "correct": 2386,
+            "mispairs": 0,
+            "wrong": 374
+          },
+          "rank_pool": {
+            "accepted": 2975,
+            "correct": 2922,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2721,
+            "correct": 1953,
+            "mispairs": 0,
+            "wrong": 768
+          },
+          "singleton_intersection": {
+            "accepted": 2664,
+            "correct": 2649,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2760,
+            "correct": 2303,
+            "mispairs": 0,
+            "wrong": 457
+          },
+          "trained_pairs_nb": {
+            "accepted": 2742,
+            "correct": 2268,
+            "mispairs": 0,
+            "wrong": 474
+          },
+          "weighted_margin": {
+            "accepted": 2772,
+            "correct": 2753,
+            "mispairs": 0,
+            "wrong": 19
+          }
+        },
+        "reconciled_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 200,
+            "correct": 175,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "conditional_pair_nb": {
+            "accepted": 204,
+            "correct": 176,
+            "mispairs": 0,
+            "wrong": 28
+          },
+          "cross_confirm": {
+            "accepted": 203,
+            "correct": 202,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 199,
+            "correct": 198,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 200,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "geometric_confirm": {
+            "accepted": 202,
+            "correct": 202,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 203,
+            "correct": 203,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "label_intersection": {
+            "accepted": 198,
+            "correct": 197,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 199,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 207,
+            "correct": 172,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "ordinal_nb": {
+            "accepted": 211,
+            "correct": 157,
+            "mispairs": 0,
+            "wrong": 54
+          },
+          "paired_nb": {
+            "accepted": 197,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "pooled_backoff_nb": {
+            "accepted": 200,
+            "correct": 173,
+            "mispairs": 0,
+            "wrong": 27
+          },
+          "rank_pool": {
+            "accepted": 221,
+            "correct": 219,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "shrinkage_discriminant": {
+            "accepted": 197,
+            "correct": 139,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "singleton_intersection": {
+            "accepted": 199,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 204,
+            "correct": 169,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "trained_pairs_nb": {
+            "accepted": 208,
+            "correct": 168,
+            "mispairs": 0,
+            "wrong": 40
+          },
+          "weighted_margin": {
+            "accepted": 201,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "left_rows": 3597,
+      "right_rows": 3597
+    },
+    "dense_dropout": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 1052,
+            "correct": 914,
+            "mispairs": 0,
+            "wrong": 138
+          },
+          "conditional_pair_nb": {
+            "accepted": 1053,
+            "correct": 908,
+            "mispairs": 0,
+            "wrong": 145
+          },
+          "cross_confirm": {
+            "accepted": 1058,
+            "correct": 1055,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 1045,
+            "correct": 1041,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 1054,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 1053,
+            "correct": 1047,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "geometric_confirm": {
+            "accepted": 1051,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 1057,
+            "correct": 1054,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 1027,
+            "correct": 1017,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "log_pool": {
+            "accepted": 1048,
+            "correct": 1044,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1060,
+            "correct": 893,
+            "mispairs": 0,
+            "wrong": 167
+          },
+          "ordinal_nb": {
+            "accepted": 1048,
+            "correct": 817,
+            "mispairs": 0,
+            "wrong": 231
+          },
+          "paired_nb": {
+            "accepted": 1064,
+            "correct": 875,
+            "mispairs": 0,
+            "wrong": 189
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1054,
+            "correct": 915,
+            "mispairs": 0,
+            "wrong": 139
+          },
+          "rank_pool": {
+            "accepted": 1147,
+            "correct": 1122,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "singleton_intersection": {
+            "accepted": 1020,
+            "correct": 1016,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1056,
+            "correct": 886,
+            "mispairs": 0,
+            "wrong": 170
+          },
+          "trained_pairs_nb": {
+            "accepted": 1048,
+            "correct": 887,
+            "mispairs": 0,
+            "wrong": 161
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "exact_mixed_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 210,
+            "correct": 180,
+            "mispairs": 0,
+            "wrong": 30
+          },
+          "conditional_pair_nb": {
+            "accepted": 211,
+            "correct": 181,
+            "mispairs": 0,
+            "wrong": 30
+          },
+          "cross_confirm": {
+            "accepted": 208,
+            "correct": 207,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 206,
+            "correct": 206,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 209,
+            "correct": 208,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 209,
+            "correct": 208,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "geometric_confirm": {
+            "accepted": 203,
+            "correct": 203,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 206,
+            "correct": 205,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "label_intersection": {
+            "accepted": 200,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 209,
+            "correct": 209,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 213,
+            "correct": 184,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "ordinal_nb": {
+            "accepted": 215,
+            "correct": 161,
+            "mispairs": 0,
+            "wrong": 54
+          },
+          "paired_nb": {
+            "accepted": 219,
+            "correct": 179,
+            "mispairs": 0,
+            "wrong": 40
+          },
+          "pooled_backoff_nb": {
+            "accepted": 215,
+            "correct": 185,
+            "mispairs": 0,
+            "wrong": 30
+          },
+          "rank_pool": {
+            "accepted": 229,
+            "correct": 222,
+            "mispairs": 0,
+            "wrong": 7
+          },
+          "shrinkage_discriminant": {
+            "accepted": 212,
+            "correct": 154,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "singleton_intersection": {
+            "accepted": 197,
+            "correct": 197,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 218,
+            "correct": 176,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "trained_pairs_nb": {
+            "accepted": 206,
+            "correct": 175,
+            "mispairs": 0,
+            "wrong": 31
+          },
+          "weighted_margin": {
+            "accepted": 215,
+            "correct": 213,
+            "mispairs": 0,
+            "wrong": 2
+          }
+        },
+        "exact_mixed_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 152,
+            "correct": 134,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "conditional_pair_nb": {
+            "accepted": 153,
+            "correct": 132,
+            "mispairs": 0,
+            "wrong": 21
+          },
+          "cross_confirm": {
+            "accepted": 154,
+            "correct": 153,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 149,
+            "correct": 149,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 152,
+            "correct": 151,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "full_mixture": {
+            "accepted": 153,
+            "correct": 152,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "geometric_confirm": {
+            "accepted": 153,
+            "correct": 153,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 154,
+            "correct": 153,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "label_intersection": {
+            "accepted": 151,
+            "correct": 150,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 152,
+            "correct": 152,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 151,
+            "correct": 133,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "ordinal_nb": {
+            "accepted": 150,
+            "correct": 121,
+            "mispairs": 0,
+            "wrong": 29
+          },
+          "paired_nb": {
+            "accepted": 150,
+            "correct": 131,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "pooled_backoff_nb": {
+            "accepted": 153,
+            "correct": 134,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "rank_pool": {
+            "accepted": 163,
+            "correct": 161,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "shrinkage_discriminant": {
+            "accepted": 157,
+            "correct": 115,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "singleton_intersection": {
+            "accepted": 143,
+            "correct": 143,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 152,
+            "correct": 132,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "trained_pairs_nb": {
+            "accepted": 151,
+            "correct": 133,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "weighted_margin": {
+            "accepted": 156,
+            "correct": 154,
+            "mispairs": 0,
+            "wrong": 2
+          }
+        },
+        "exact_mixed_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "conditional_pair_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "cross_confirm": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "full_mixture": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "geometric_confirm": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "label_intersection": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "log_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "ordinal_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "paired_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "pooled_backoff_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "rank_pool": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "shrinkage_discriminant": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "singleton_intersection": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "trained_pairs_nb": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "weighted_margin": {
+            "accepted": 0,
+            "correct": 0,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "guarded_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 1052,
+            "correct": 914,
+            "mispairs": 0,
+            "wrong": 138
+          },
+          "conditional_pair_nb": {
+            "accepted": 1053,
+            "correct": 908,
+            "mispairs": 0,
+            "wrong": 145
+          },
+          "cross_confirm": {
+            "accepted": 1058,
+            "correct": 1055,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 1045,
+            "correct": 1041,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 1054,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 1053,
+            "correct": 1047,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "geometric_confirm": {
+            "accepted": 1051,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 1057,
+            "correct": 1054,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 1027,
+            "correct": 1017,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "log_pool": {
+            "accepted": 1048,
+            "correct": 1044,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1060,
+            "correct": 893,
+            "mispairs": 0,
+            "wrong": 167
+          },
+          "ordinal_nb": {
+            "accepted": 1048,
+            "correct": 817,
+            "mispairs": 0,
+            "wrong": 231
+          },
+          "paired_nb": {
+            "accepted": 1064,
+            "correct": 875,
+            "mispairs": 0,
+            "wrong": 189
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1054,
+            "correct": 915,
+            "mispairs": 0,
+            "wrong": 139
+          },
+          "rank_pool": {
+            "accepted": 1147,
+            "correct": 1122,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "singleton_intersection": {
+            "accepted": 1020,
+            "correct": 1016,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1056,
+            "correct": 886,
+            "mispairs": 0,
+            "wrong": 170
+          },
+          "trained_pairs_nb": {
+            "accepted": 1048,
+            "correct": 887,
+            "mispairs": 0,
+            "wrong": 161
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "guarded_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 786,
+            "correct": 678,
+            "mispairs": 0,
+            "wrong": 108
+          },
+          "conditional_pair_nb": {
+            "accepted": 786,
+            "correct": 675,
+            "mispairs": 0,
+            "wrong": 111
+          },
+          "cross_confirm": {
+            "accepted": 787,
+            "correct": 784,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 780,
+            "correct": 776,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 785,
+            "correct": 780,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "full_mixture": {
+            "accepted": 785,
+            "correct": 780,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "geometric_confirm": {
+            "accepted": 783,
+            "correct": 780,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 786,
+            "correct": 783,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 761,
+            "correct": 753,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "log_pool": {
+            "accepted": 783,
+            "correct": 779,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 789,
+            "correct": 659,
+            "mispairs": 0,
+            "wrong": 130
+          },
+          "ordinal_nb": {
+            "accepted": 780,
+            "correct": 609,
+            "mispairs": 0,
+            "wrong": 171
+          },
+          "paired_nb": {
+            "accepted": 800,
+            "correct": 646,
+            "mispairs": 0,
+            "wrong": 154
+          },
+          "pooled_backoff_nb": {
+            "accepted": 787,
+            "correct": 678,
+            "mispairs": 0,
+            "wrong": 109
+          },
+          "rank_pool": {
+            "accepted": 858,
+            "correct": 838,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "shrinkage_discriminant": {
+            "accepted": 788,
+            "correct": 575,
+            "mispairs": 0,
+            "wrong": 213
+          },
+          "singleton_intersection": {
+            "accepted": 755,
+            "correct": 751,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 792,
+            "correct": 655,
+            "mispairs": 0,
+            "wrong": 137
+          },
+          "trained_pairs_nb": {
+            "accepted": 781,
+            "correct": 652,
+            "mispairs": 0,
+            "wrong": 129
+          },
+          "weighted_margin": {
+            "accepted": 795,
+            "correct": 789,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "guarded_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 718,
+            "correct": 620,
+            "mispairs": 0,
+            "wrong": 98
+          },
+          "conditional_pair_nb": {
+            "accepted": 716,
+            "correct": 614,
+            "mispairs": 0,
+            "wrong": 102
+          },
+          "cross_confirm": {
+            "accepted": 722,
+            "correct": 719,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 713,
+            "correct": 709,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 721,
+            "correct": 715,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 722,
+            "correct": 716,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "geometric_confirm": {
+            "accepted": 720,
+            "correct": 717,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 723,
+            "correct": 720,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 697,
+            "correct": 689,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "log_pool": {
+            "accepted": 715,
+            "correct": 711,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 715,
+            "correct": 594,
+            "mispairs": 0,
+            "wrong": 121
+          },
+          "ordinal_nb": {
+            "accepted": 708,
+            "correct": 552,
+            "mispairs": 0,
+            "wrong": 156
+          },
+          "paired_nb": {
+            "accepted": 728,
+            "correct": 587,
+            "mispairs": 0,
+            "wrong": 141
+          },
+          "pooled_backoff_nb": {
+            "accepted": 718,
+            "correct": 619,
+            "mispairs": 0,
+            "wrong": 99
+          },
+          "rank_pool": {
+            "accepted": 783,
+            "correct": 766,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "shrinkage_discriminant": {
+            "accepted": 724,
+            "correct": 525,
+            "mispairs": 0,
+            "wrong": 199
+          },
+          "singleton_intersection": {
+            "accepted": 692,
+            "correct": 688,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 718,
+            "correct": 596,
+            "mispairs": 0,
+            "wrong": 122
+          },
+          "trained_pairs_nb": {
+            "accepted": 712,
+            "correct": 593,
+            "mispairs": 0,
+            "wrong": 119
+          },
+          "weighted_margin": {
+            "accepted": 726,
+            "correct": 720,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "guarded_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 165,
+            "correct": 149,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "conditional_pair_nb": {
+            "accepted": 167,
+            "correct": 151,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "cross_confirm": {
+            "accepted": 165,
+            "correct": 165,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 164,
+            "correct": 164,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "full_mixture": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "geometric_confirm": {
+            "accepted": 164,
+            "correct": 164,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 165,
+            "correct": 165,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "label_intersection": {
+            "accepted": 159,
+            "correct": 158,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 164,
+            "correct": 146,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "ordinal_nb": {
+            "accepted": 161,
+            "correct": 130,
+            "mispairs": 0,
+            "wrong": 31
+          },
+          "paired_nb": {
+            "accepted": 162,
+            "correct": 134,
+            "mispairs": 0,
+            "wrong": 28
+          },
+          "pooled_backoff_nb": {
+            "accepted": 165,
+            "correct": 150,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "rank_pool": {
+            "accepted": 174,
+            "correct": 169,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "shrinkage_discriminant": {
+            "accepted": 158,
+            "correct": 124,
+            "mispairs": 0,
+            "wrong": 34
+          },
+          "singleton_intersection": {
+            "accepted": 159,
+            "correct": 159,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 160,
+            "correct": 142,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "trained_pairs_nb": {
+            "accepted": 158,
+            "correct": 138,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "weighted_margin": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "identity": {
+          "backoff_pairs_nb": {
+            "accepted": 1052,
+            "correct": 914,
+            "mispairs": 0,
+            "wrong": 138
+          },
+          "conditional_pair_nb": {
+            "accepted": 1053,
+            "correct": 908,
+            "mispairs": 0,
+            "wrong": 145
+          },
+          "cross_confirm": {
+            "accepted": 1058,
+            "correct": 1055,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 1045,
+            "correct": 1041,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 1054,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 1053,
+            "correct": 1047,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "geometric_confirm": {
+            "accepted": 1051,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 1057,
+            "correct": 1054,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 1027,
+            "correct": 1017,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "log_pool": {
+            "accepted": 1048,
+            "correct": 1044,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1060,
+            "correct": 893,
+            "mispairs": 0,
+            "wrong": 167
+          },
+          "ordinal_nb": {
+            "accepted": 1048,
+            "correct": 817,
+            "mispairs": 0,
+            "wrong": 231
+          },
+          "paired_nb": {
+            "accepted": 1064,
+            "correct": 875,
+            "mispairs": 0,
+            "wrong": 189
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1054,
+            "correct": 915,
+            "mispairs": 0,
+            "wrong": 139
+          },
+          "rank_pool": {
+            "accepted": 1147,
+            "correct": 1122,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "singleton_intersection": {
+            "accepted": 1020,
+            "correct": 1016,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1056,
+            "correct": 886,
+            "mispairs": 0,
+            "wrong": 170
+          },
+          "trained_pairs_nb": {
+            "accepted": 1048,
+            "correct": 887,
+            "mispairs": 0,
+            "wrong": 161
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "interval_mixed_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 656,
+            "correct": 568,
+            "mispairs": 0,
+            "wrong": 88
+          },
+          "conditional_pair_nb": {
+            "accepted": 652,
+            "correct": 563,
+            "mispairs": 0,
+            "wrong": 89
+          },
+          "cross_confirm": {
+            "accepted": 659,
+            "correct": 657,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "density_tree_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 657,
+            "correct": 652,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "full_mixture": {
+            "accepted": 658,
+            "correct": 653,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "geometric_confirm": {
+            "accepted": 659,
+            "correct": 656,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 660,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "label_intersection": {
+            "accepted": 636,
+            "correct": 628,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "log_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 654,
+            "correct": 543,
+            "mispairs": 0,
+            "wrong": 111
+          },
+          "ordinal_nb": {
+            "accepted": 646,
+            "correct": 506,
+            "mispairs": 0,
+            "wrong": 140
+          },
+          "paired_nb": {
+            "accepted": 666,
+            "correct": 533,
+            "mispairs": 0,
+            "wrong": 133
+          },
+          "pooled_backoff_nb": {
+            "accepted": 655,
+            "correct": 567,
+            "mispairs": 0,
+            "wrong": 88
+          },
+          "rank_pool": {
+            "accepted": 718,
+            "correct": 702,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "shrinkage_discriminant": {
+            "accepted": 664,
+            "correct": 481,
+            "mispairs": 0,
+            "wrong": 183
+          },
+          "singleton_intersection": {
+            "accepted": 633,
+            "correct": 629,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 657,
+            "correct": 545,
+            "mispairs": 0,
+            "wrong": 112
+          },
+          "trained_pairs_nb": {
+            "accepted": 652,
+            "correct": 542,
+            "mispairs": 0,
+            "wrong": 110
+          },
+          "weighted_margin": {
+            "accepted": 662,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "interval_mixed_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 656,
+            "correct": 568,
+            "mispairs": 0,
+            "wrong": 88
+          },
+          "conditional_pair_nb": {
+            "accepted": 652,
+            "correct": 563,
+            "mispairs": 0,
+            "wrong": 89
+          },
+          "cross_confirm": {
+            "accepted": 659,
+            "correct": 657,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "density_tree_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 657,
+            "correct": 652,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "full_mixture": {
+            "accepted": 658,
+            "correct": 653,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "geometric_confirm": {
+            "accepted": 659,
+            "correct": 656,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 660,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "label_intersection": {
+            "accepted": 636,
+            "correct": 628,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "log_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 654,
+            "correct": 543,
+            "mispairs": 0,
+            "wrong": 111
+          },
+          "ordinal_nb": {
+            "accepted": 646,
+            "correct": 506,
+            "mispairs": 0,
+            "wrong": 140
+          },
+          "paired_nb": {
+            "accepted": 666,
+            "correct": 533,
+            "mispairs": 0,
+            "wrong": 133
+          },
+          "pooled_backoff_nb": {
+            "accepted": 655,
+            "correct": 567,
+            "mispairs": 0,
+            "wrong": 88
+          },
+          "rank_pool": {
+            "accepted": 718,
+            "correct": 702,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "shrinkage_discriminant": {
+            "accepted": 664,
+            "correct": 481,
+            "mispairs": 0,
+            "wrong": 183
+          },
+          "singleton_intersection": {
+            "accepted": 633,
+            "correct": 629,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 657,
+            "correct": 545,
+            "mispairs": 0,
+            "wrong": 112
+          },
+          "trained_pairs_nb": {
+            "accepted": 652,
+            "correct": 542,
+            "mispairs": 0,
+            "wrong": 110
+          },
+          "weighted_margin": {
+            "accepted": 662,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "interval_mixed_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 656,
+            "correct": 568,
+            "mispairs": 0,
+            "wrong": 88
+          },
+          "conditional_pair_nb": {
+            "accepted": 652,
+            "correct": 563,
+            "mispairs": 0,
+            "wrong": 89
+          },
+          "cross_confirm": {
+            "accepted": 659,
+            "correct": 657,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "density_tree_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 657,
+            "correct": 652,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "full_mixture": {
+            "accepted": 658,
+            "correct": 653,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "geometric_confirm": {
+            "accepted": 659,
+            "correct": 656,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 660,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "label_intersection": {
+            "accepted": 636,
+            "correct": 628,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "log_pool": {
+            "accepted": 653,
+            "correct": 649,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 654,
+            "correct": 543,
+            "mispairs": 0,
+            "wrong": 111
+          },
+          "ordinal_nb": {
+            "accepted": 646,
+            "correct": 506,
+            "mispairs": 0,
+            "wrong": 140
+          },
+          "paired_nb": {
+            "accepted": 666,
+            "correct": 533,
+            "mispairs": 0,
+            "wrong": 133
+          },
+          "pooled_backoff_nb": {
+            "accepted": 655,
+            "correct": 567,
+            "mispairs": 0,
+            "wrong": 88
+          },
+          "rank_pool": {
+            "accepted": 718,
+            "correct": 702,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "shrinkage_discriminant": {
+            "accepted": 664,
+            "correct": 481,
+            "mispairs": 0,
+            "wrong": 183
+          },
+          "singleton_intersection": {
+            "accepted": 633,
+            "correct": 629,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 657,
+            "correct": 545,
+            "mispairs": 0,
+            "wrong": 112
+          },
+          "trained_pairs_nb": {
+            "accepted": 652,
+            "correct": 542,
+            "mispairs": 0,
+            "wrong": 110
+          },
+          "weighted_margin": {
+            "accepted": 662,
+            "correct": 658,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "interval_mixed_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 165,
+            "correct": 149,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "conditional_pair_nb": {
+            "accepted": 167,
+            "correct": 151,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "cross_confirm": {
+            "accepted": 165,
+            "correct": 165,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 164,
+            "correct": 164,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "full_mixture": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "geometric_confirm": {
+            "accepted": 164,
+            "correct": 164,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 165,
+            "correct": 165,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "label_intersection": {
+            "accepted": 159,
+            "correct": 158,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 164,
+            "correct": 146,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "ordinal_nb": {
+            "accepted": 161,
+            "correct": 130,
+            "mispairs": 0,
+            "wrong": 31
+          },
+          "paired_nb": {
+            "accepted": 162,
+            "correct": 134,
+            "mispairs": 0,
+            "wrong": 28
+          },
+          "pooled_backoff_nb": {
+            "accepted": 165,
+            "correct": 150,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "rank_pool": {
+            "accepted": 174,
+            "correct": 169,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "shrinkage_discriminant": {
+            "accepted": 158,
+            "correct": 124,
+            "mispairs": 0,
+            "wrong": 34
+          },
+          "singleton_intersection": {
+            "accepted": 159,
+            "correct": 159,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 160,
+            "correct": 142,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "trained_pairs_nb": {
+            "accepted": 158,
+            "correct": 138,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "weighted_margin": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        },
+        "overlap": {
+          "backoff_pairs_nb": {
+            "accepted": 1016,
+            "correct": 879,
+            "mispairs": 6,
+            "wrong": 137
+          },
+          "conditional_pair_nb": {
+            "accepted": 1014,
+            "correct": 873,
+            "mispairs": 5,
+            "wrong": 141
+          },
+          "cross_confirm": {
+            "accepted": 1019,
+            "correct": 1017,
+            "mispairs": 5,
+            "wrong": 2
+          },
+          "density_tree_pool": {
+            "accepted": 1004,
+            "correct": 1002,
+            "mispairs": 4,
+            "wrong": 2
+          },
+          "dev_brier_pool": {
+            "accepted": 1014,
+            "correct": 1010,
+            "mispairs": 4,
+            "wrong": 4
+          },
+          "full_mixture": {
+            "accepted": 1014,
+            "correct": 1010,
+            "mispairs": 4,
+            "wrong": 4
+          },
+          "geometric_confirm": {
+            "accepted": 1010,
+            "correct": 1009,
+            "mispairs": 4,
+            "wrong": 1
+          },
+          "harmonic_confirm": {
+            "accepted": 1018,
+            "correct": 1016,
+            "mispairs": 5,
+            "wrong": 2
+          },
+          "label_intersection": {
+            "accepted": 987,
+            "correct": 979,
+            "mispairs": 5,
+            "wrong": 8
+          },
+          "log_pool": {
+            "accepted": 1007,
+            "correct": 1005,
+            "mispairs": 4,
+            "wrong": 2
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1022,
+            "correct": 858,
+            "mispairs": 6,
+            "wrong": 164
+          },
+          "ordinal_nb": {
+            "accepted": 1010,
+            "correct": 784,
+            "mispairs": 5,
+            "wrong": 226
+          },
+          "paired_nb": {
+            "accepted": 1023,
+            "correct": 837,
+            "mispairs": 5,
+            "wrong": 186
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1018,
+            "correct": 880,
+            "mispairs": 5,
+            "wrong": 138
+          },
+          "rank_pool": {
+            "accepted": 1105,
+            "correct": 1082,
+            "mispairs": 6,
+            "wrong": 23
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1016,
+            "correct": 736,
+            "mispairs": 6,
+            "wrong": 280
+          },
+          "singleton_intersection": {
+            "accepted": 981,
+            "correct": 979,
+            "mispairs": 5,
+            "wrong": 2
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1022,
+            "correct": 852,
+            "mispairs": 7,
+            "wrong": 170
+          },
+          "trained_pairs_nb": {
+            "accepted": 1007,
+            "correct": 848,
+            "mispairs": 4,
+            "wrong": 159
+          },
+          "weighted_margin": {
+            "accepted": 1029,
+            "correct": 1023,
+            "mispairs": 6,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 1052,
+            "correct": 914,
+            "mispairs": 0,
+            "wrong": 138
+          },
+          "conditional_pair_nb": {
+            "accepted": 1053,
+            "correct": 908,
+            "mispairs": 0,
+            "wrong": 145
+          },
+          "cross_confirm": {
+            "accepted": 1058,
+            "correct": 1055,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 1045,
+            "correct": 1041,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 1054,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 1053,
+            "correct": 1047,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "geometric_confirm": {
+            "accepted": 1051,
+            "correct": 1048,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 1057,
+            "correct": 1054,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 1027,
+            "correct": 1017,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "log_pool": {
+            "accepted": 1048,
+            "correct": 1044,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1060,
+            "correct": 893,
+            "mispairs": 0,
+            "wrong": 167
+          },
+          "ordinal_nb": {
+            "accepted": 1048,
+            "correct": 817,
+            "mispairs": 0,
+            "wrong": 231
+          },
+          "paired_nb": {
+            "accepted": 1064,
+            "correct": 875,
+            "mispairs": 0,
+            "wrong": 189
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1054,
+            "correct": 915,
+            "mispairs": 0,
+            "wrong": 139
+          },
+          "rank_pool": {
+            "accepted": 1147,
+            "correct": 1122,
+            "mispairs": 0,
+            "wrong": 25
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1050,
+            "correct": 765,
+            "mispairs": 0,
+            "wrong": 285
+          },
+          "singleton_intersection": {
+            "accepted": 1020,
+            "correct": 1016,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1056,
+            "correct": 886,
+            "mispairs": 0,
+            "wrong": 170
+          },
+          "trained_pairs_nb": {
+            "accepted": 1048,
+            "correct": 887,
+            "mispairs": 0,
+            "wrong": 161
+          },
+          "weighted_margin": {
+            "accepted": 1069,
+            "correct": 1063,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 787,
+            "correct": 679,
+            "mispairs": 0,
+            "wrong": 108
+          },
+          "conditional_pair_nb": {
+            "accepted": 787,
+            "correct": 676,
+            "mispairs": 0,
+            "wrong": 111
+          },
+          "cross_confirm": {
+            "accepted": 788,
+            "correct": 785,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 781,
+            "correct": 777,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 786,
+            "correct": 781,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "full_mixture": {
+            "accepted": 786,
+            "correct": 781,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "geometric_confirm": {
+            "accepted": 784,
+            "correct": 781,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 787,
+            "correct": 784,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 762,
+            "correct": 754,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "log_pool": {
+            "accepted": 784,
+            "correct": 780,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 790,
+            "correct": 660,
+            "mispairs": 0,
+            "wrong": 130
+          },
+          "ordinal_nb": {
+            "accepted": 781,
+            "correct": 610,
+            "mispairs": 0,
+            "wrong": 171
+          },
+          "paired_nb": {
+            "accepted": 801,
+            "correct": 647,
+            "mispairs": 0,
+            "wrong": 154
+          },
+          "pooled_backoff_nb": {
+            "accepted": 788,
+            "correct": 679,
+            "mispairs": 0,
+            "wrong": 109
+          },
+          "rank_pool": {
+            "accepted": 859,
+            "correct": 839,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "shrinkage_discriminant": {
+            "accepted": 789,
+            "correct": 576,
+            "mispairs": 0,
+            "wrong": 213
+          },
+          "singleton_intersection": {
+            "accepted": 756,
+            "correct": 752,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 793,
+            "correct": 656,
+            "mispairs": 0,
+            "wrong": 137
+          },
+          "trained_pairs_nb": {
+            "accepted": 782,
+            "correct": 653,
+            "mispairs": 0,
+            "wrong": 129
+          },
+          "weighted_margin": {
+            "accepted": 796,
+            "correct": 790,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 719,
+            "correct": 621,
+            "mispairs": 0,
+            "wrong": 98
+          },
+          "conditional_pair_nb": {
+            "accepted": 717,
+            "correct": 615,
+            "mispairs": 0,
+            "wrong": 102
+          },
+          "cross_confirm": {
+            "accepted": 723,
+            "correct": 720,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 714,
+            "correct": 710,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 722,
+            "correct": 716,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 723,
+            "correct": 717,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "geometric_confirm": {
+            "accepted": 721,
+            "correct": 718,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 724,
+            "correct": 721,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 698,
+            "correct": 690,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "log_pool": {
+            "accepted": 716,
+            "correct": 712,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 716,
+            "correct": 595,
+            "mispairs": 0,
+            "wrong": 121
+          },
+          "ordinal_nb": {
+            "accepted": 709,
+            "correct": 553,
+            "mispairs": 0,
+            "wrong": 156
+          },
+          "paired_nb": {
+            "accepted": 729,
+            "correct": 588,
+            "mispairs": 0,
+            "wrong": 141
+          },
+          "pooled_backoff_nb": {
+            "accepted": 719,
+            "correct": 620,
+            "mispairs": 0,
+            "wrong": 99
+          },
+          "rank_pool": {
+            "accepted": 784,
+            "correct": 767,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "shrinkage_discriminant": {
+            "accepted": 725,
+            "correct": 526,
+            "mispairs": 0,
+            "wrong": 199
+          },
+          "singleton_intersection": {
+            "accepted": 693,
+            "correct": 689,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 719,
+            "correct": 597,
+            "mispairs": 0,
+            "wrong": 122
+          },
+          "trained_pairs_nb": {
+            "accepted": 713,
+            "correct": 594,
+            "mispairs": 0,
+            "wrong": 119
+          },
+          "weighted_margin": {
+            "accepted": 727,
+            "correct": 721,
+            "mispairs": 0,
+            "wrong": 6
+          }
+        },
+        "reconciled_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 165,
+            "correct": 149,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "conditional_pair_nb": {
+            "accepted": 167,
+            "correct": 151,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "cross_confirm": {
+            "accepted": 165,
+            "correct": 165,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "density_tree_pool": {
+            "accepted": 164,
+            "correct": 164,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "full_mixture": {
+            "accepted": 162,
+            "correct": 162,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "geometric_confirm": {
+            "accepted": 164,
+            "correct": 164,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "harmonic_confirm": {
+            "accepted": 165,
+            "correct": 165,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "label_intersection": {
+            "accepted": 159,
+            "correct": 158,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "optimal_pairs_nb": {
+            "accepted": 164,
+            "correct": 146,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "ordinal_nb": {
+            "accepted": 161,
+            "correct": 130,
+            "mispairs": 0,
+            "wrong": 31
+          },
+          "paired_nb": {
+            "accepted": 162,
+            "correct": 134,
+            "mispairs": 0,
+            "wrong": 28
+          },
+          "pooled_backoff_nb": {
+            "accepted": 165,
+            "correct": 150,
+            "mispairs": 0,
+            "wrong": 15
+          },
+          "rank_pool": {
+            "accepted": 174,
+            "correct": 169,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "shrinkage_discriminant": {
+            "accepted": 158,
+            "correct": 124,
+            "mispairs": 0,
+            "wrong": 34
+          },
+          "singleton_intersection": {
+            "accepted": 159,
+            "correct": 159,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "smooth_pairs_nb": {
+            "accepted": 160,
+            "correct": 142,
+            "mispairs": 0,
+            "wrong": 18
+          },
+          "trained_pairs_nb": {
+            "accepted": 158,
+            "correct": 138,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "weighted_margin": {
+            "accepted": 163,
+            "correct": 163,
+            "mispairs": 0,
+            "wrong": 0
+          }
+        }
+      },
+      "left_rows": 1812,
+      "right_rows": 2415
+    },
+    "mild_dropout": {
+      "joins": {
+        "exact_mixed_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 2138,
+            "correct": 1861,
+            "mispairs": 0,
+            "wrong": 277
+          },
+          "conditional_pair_nb": {
+            "accepted": 2144,
+            "correct": 1852,
+            "mispairs": 0,
+            "wrong": 292
+          },
+          "cross_confirm": {
+            "accepted": 2154,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "density_tree_pool": {
+            "accepted": 2135,
+            "correct": 2124,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "dev_brier_pool": {
+            "accepted": 2138,
+            "correct": 2119,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "full_mixture": {
+            "accepted": 2141,
+            "correct": 2118,
+            "mispairs": 0,
+            "wrong": 23
+          },
+          "geometric_confirm": {
+            "accepted": 2145,
+            "correct": 2134,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "harmonic_confirm": {
+            "accepted": 2153,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "label_intersection": {
+            "accepted": 2087,
+            "correct": 2067,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "log_pool": {
+            "accepted": 2128,
+            "correct": 2116,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2192,
+            "correct": 1822,
+            "mispairs": 0,
+            "wrong": 370
+          },
+          "ordinal_nb": {
+            "accepted": 2149,
+            "correct": 1665,
+            "mispairs": 0,
+            "wrong": 484
+          },
+          "paired_nb": {
+            "accepted": 2157,
+            "correct": 1750,
+            "mispairs": 0,
+            "wrong": 407
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2163,
+            "correct": 1874,
+            "mispairs": 0,
+            "wrong": 289
+          },
+          "rank_pool": {
+            "accepted": 2320,
+            "correct": 2278,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "singleton_intersection": {
+            "accepted": 2080,
+            "correct": 2066,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2154,
+            "correct": 1798,
+            "mispairs": 0,
+            "wrong": 356
+          },
+          "trained_pairs_nb": {
+            "accepted": 2123,
+            "correct": 1777,
+            "mispairs": 0,
+            "wrong": 346
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "exact_mixed_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 382,
+            "correct": 338,
+            "mispairs": 0,
+            "wrong": 44
+          },
+          "conditional_pair_nb": {
+            "accepted": 384,
+            "correct": 340,
+            "mispairs": 0,
+            "wrong": 44
+          },
+          "cross_confirm": {
+            "accepted": 387,
+            "correct": 384,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 383,
+            "correct": 380,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "dev_brier_pool": {
+            "accepted": 377,
+            "correct": 373,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "full_mixture": {
+            "accepted": 374,
+            "correct": 370,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "geometric_confirm": {
+            "accepted": 383,
+            "correct": 380,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 383,
+            "correct": 380,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 369,
+            "correct": 366,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "log_pool": {
+            "accepted": 384,
+            "correct": 381,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "optimal_pairs_nb": {
+            "accepted": 386,
+            "correct": 333,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "ordinal_nb": {
+            "accepted": 380,
+            "correct": 295,
+            "mispairs": 0,
+            "wrong": 85
+          },
+          "paired_nb": {
+            "accepted": 383,
+            "correct": 314,
+            "mispairs": 0,
+            "wrong": 69
+          },
+          "pooled_backoff_nb": {
+            "accepted": 392,
+            "correct": 346,
+            "mispairs": 0,
+            "wrong": 46
+          },
+          "rank_pool": {
+            "accepted": 412,
+            "correct": 406,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "shrinkage_discriminant": {
+            "accepted": 373,
+            "correct": 280,
+            "mispairs": 0,
+            "wrong": 93
+          },
+          "singleton_intersection": {
+            "accepted": 370,
+            "correct": 367,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "smooth_pairs_nb": {
+            "accepted": 382,
+            "correct": 323,
+            "mispairs": 0,
+            "wrong": 59
+          },
+          "trained_pairs_nb": {
+            "accepted": 374,
+            "correct": 321,
+            "mispairs": 0,
+            "wrong": 53
+          },
+          "weighted_margin": {
+            "accepted": 390,
+            "correct": 387,
+            "mispairs": 0,
+            "wrong": 3
+          }
+        },
+        "exact_mixed_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 232,
+            "correct": 201,
+            "mispairs": 0,
+            "wrong": 31
+          },
+          "conditional_pair_nb": {
+            "accepted": 236,
+            "correct": 203,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "cross_confirm": {
+            "accepted": 239,
+            "correct": 238,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 233,
+            "correct": 232,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "dev_brier_pool": {
+            "accepted": 238,
+            "correct": 234,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "full_mixture": {
+            "accepted": 240,
+            "correct": 236,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "geometric_confirm": {
+            "accepted": 238,
+            "correct": 237,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "harmonic_confirm": {
+            "accepted": 240,
+            "correct": 239,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "label_intersection": {
+            "accepted": 229,
+            "correct": 228,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 236,
+            "correct": 235,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "optimal_pairs_nb": {
+            "accepted": 246,
+            "correct": 197,
+            "mispairs": 0,
+            "wrong": 49
+          },
+          "ordinal_nb": {
+            "accepted": 243,
+            "correct": 185,
+            "mispairs": 0,
+            "wrong": 58
+          },
+          "paired_nb": {
+            "accepted": 241,
+            "correct": 199,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "pooled_backoff_nb": {
+            "accepted": 241,
+            "correct": 207,
+            "mispairs": 0,
+            "wrong": 34
+          },
+          "rank_pool": {
+            "accepted": 259,
+            "correct": 257,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "shrinkage_discriminant": {
+            "accepted": 244,
+            "correct": 173,
+            "mispairs": 0,
+            "wrong": 71
+          },
+          "singleton_intersection": {
+            "accepted": 232,
+            "correct": 230,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "smooth_pairs_nb": {
+            "accepted": 237,
+            "correct": 192,
+            "mispairs": 0,
+            "wrong": 45
+          },
+          "trained_pairs_nb": {
+            "accepted": 241,
+            "correct": 198,
+            "mispairs": 0,
+            "wrong": 43
+          },
+          "weighted_margin": {
+            "accepted": 245,
+            "correct": 244,
+            "mispairs": 0,
+            "wrong": 1
+          }
+        },
+        "exact_mixed_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 62,
+            "correct": 50,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "conditional_pair_nb": {
+            "accepted": 63,
+            "correct": 50,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "cross_confirm": {
+            "accepted": 55,
+            "correct": 54,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "density_tree_pool": {
+            "accepted": 55,
+            "correct": 55,
+            "mispairs": 0,
+            "wrong": 0
+          },
+          "dev_brier_pool": {
+            "accepted": 59,
+            "correct": 57,
+            "mispairs": 0,
+            "wrong": 2
+          },
+          "full_mixture": {
+            "accepted": 59,
+            "correct": 56,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "geometric_confirm": {
+            "accepted": 55,
+            "correct": 54,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "harmonic_confirm": {
+            "accepted": 55,
+            "correct": 54,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "label_intersection": {
+            "accepted": 58,
+            "correct": 57,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "log_pool": {
+            "accepted": 58,
+            "correct": 57,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "optimal_pairs_nb": {
+            "accepted": 67,
+            "correct": 48,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "ordinal_nb": {
+            "accepted": 63,
+            "correct": 40,
+            "mispairs": 0,
+            "wrong": 23
+          },
+          "paired_nb": {
+            "accepted": 63,
+            "correct": 42,
+            "mispairs": 0,
+            "wrong": 21
+          },
+          "pooled_backoff_nb": {
+            "accepted": 62,
+            "correct": 50,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "rank_pool": {
+            "accepted": 66,
+            "correct": 63,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "shrinkage_discriminant": {
+            "accepted": 60,
+            "correct": 38,
+            "mispairs": 0,
+            "wrong": 22
+          },
+          "singleton_intersection": {
+            "accepted": 55,
+            "correct": 54,
+            "mispairs": 0,
+            "wrong": 1
+          },
+          "smooth_pairs_nb": {
+            "accepted": 62,
+            "correct": 46,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "trained_pairs_nb": {
+            "accepted": 61,
+            "correct": 47,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "weighted_margin": {
+            "accepted": 60,
+            "correct": 59,
+            "mispairs": 0,
+            "wrong": 1
+          }
+        },
+        "guarded_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 2138,
+            "correct": 1861,
+            "mispairs": 0,
+            "wrong": 277
+          },
+          "conditional_pair_nb": {
+            "accepted": 2144,
+            "correct": 1852,
+            "mispairs": 0,
+            "wrong": 292
+          },
+          "cross_confirm": {
+            "accepted": 2154,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "density_tree_pool": {
+            "accepted": 2135,
+            "correct": 2124,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "dev_brier_pool": {
+            "accepted": 2138,
+            "correct": 2119,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "full_mixture": {
+            "accepted": 2141,
+            "correct": 2118,
+            "mispairs": 0,
+            "wrong": 23
+          },
+          "geometric_confirm": {
+            "accepted": 2145,
+            "correct": 2134,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "harmonic_confirm": {
+            "accepted": 2153,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "label_intersection": {
+            "accepted": 2087,
+            "correct": 2067,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "log_pool": {
+            "accepted": 2128,
+            "correct": 2116,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2192,
+            "correct": 1822,
+            "mispairs": 0,
+            "wrong": 370
+          },
+          "ordinal_nb": {
+            "accepted": 2149,
+            "correct": 1665,
+            "mispairs": 0,
+            "wrong": 484
+          },
+          "paired_nb": {
+            "accepted": 2157,
+            "correct": 1750,
+            "mispairs": 0,
+            "wrong": 407
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2163,
+            "correct": 1874,
+            "mispairs": 0,
+            "wrong": 289
+          },
+          "rank_pool": {
+            "accepted": 2320,
+            "correct": 2278,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "singleton_intersection": {
+            "accepted": 2080,
+            "correct": 2066,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2154,
+            "correct": 1798,
+            "mispairs": 0,
+            "wrong": 356
+          },
+          "trained_pairs_nb": {
+            "accepted": 2123,
+            "correct": 1777,
+            "mispairs": 0,
+            "wrong": 346
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "guarded_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 1894,
+            "correct": 1650,
+            "mispairs": 0,
+            "wrong": 244
+          },
+          "conditional_pair_nb": {
+            "accepted": 1899,
+            "correct": 1643,
+            "mispairs": 0,
+            "wrong": 256
+          },
+          "cross_confirm": {
+            "accepted": 1917,
+            "correct": 1907,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1900,
+            "correct": 1892,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1905,
+            "correct": 1891,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "full_mixture": {
+            "accepted": 1907,
+            "correct": 1890,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "geometric_confirm": {
+            "accepted": 1910,
+            "correct": 1901,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "harmonic_confirm": {
+            "accepted": 1917,
+            "correct": 1908,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "label_intersection": {
+            "accepted": 1853,
+            "correct": 1836,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "log_pool": {
+            "accepted": 1893,
+            "correct": 1884,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1944,
+            "correct": 1613,
+            "mispairs": 0,
+            "wrong": 331
+          },
+          "ordinal_nb": {
+            "accepted": 1908,
+            "correct": 1475,
+            "mispairs": 0,
+            "wrong": 433
+          },
+          "paired_nb": {
+            "accepted": 1911,
+            "correct": 1552,
+            "mispairs": 0,
+            "wrong": 359
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1921,
+            "correct": 1666,
+            "mispairs": 0,
+            "wrong": 255
+          },
+          "rank_pool": {
+            "accepted": 2060,
+            "correct": 2024,
+            "mispairs": 0,
+            "wrong": 36
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1881,
+            "correct": 1344,
+            "mispairs": 0,
+            "wrong": 537
+          },
+          "singleton_intersection": {
+            "accepted": 1849,
+            "correct": 1837,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1914,
+            "correct": 1591,
+            "mispairs": 0,
+            "wrong": 323
+          },
+          "trained_pairs_nb": {
+            "accepted": 1884,
+            "correct": 1568,
+            "mispairs": 0,
+            "wrong": 316
+          },
+          "weighted_margin": {
+            "accepted": 1928,
+            "correct": 1917,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "guarded_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 1828,
+            "correct": 1591,
+            "mispairs": 0,
+            "wrong": 237
+          },
+          "conditional_pair_nb": {
+            "accepted": 1837,
+            "correct": 1588,
+            "mispairs": 0,
+            "wrong": 249
+          },
+          "cross_confirm": {
+            "accepted": 1849,
+            "correct": 1839,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1831,
+            "correct": 1823,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1838,
+            "correct": 1825,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "full_mixture": {
+            "accepted": 1842,
+            "correct": 1826,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "geometric_confirm": {
+            "accepted": 1841,
+            "correct": 1832,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "harmonic_confirm": {
+            "accepted": 1850,
+            "correct": 1841,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "label_intersection": {
+            "accepted": 1790,
+            "correct": 1773,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "log_pool": {
+            "accepted": 1825,
+            "correct": 1816,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1880,
+            "correct": 1557,
+            "mispairs": 0,
+            "wrong": 323
+          },
+          "ordinal_nb": {
+            "accepted": 1842,
+            "correct": 1424,
+            "mispairs": 0,
+            "wrong": 418
+          },
+          "paired_nb": {
+            "accepted": 1842,
+            "correct": 1494,
+            "mispairs": 0,
+            "wrong": 348
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1856,
+            "correct": 1608,
+            "mispairs": 0,
+            "wrong": 248
+          },
+          "rank_pool": {
+            "accepted": 1989,
+            "correct": 1954,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1812,
+            "correct": 1283,
+            "mispairs": 0,
+            "wrong": 529
+          },
+          "singleton_intersection": {
+            "accepted": 1785,
+            "correct": 1773,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1849,
+            "correct": 1538,
+            "mispairs": 0,
+            "wrong": 311
+          },
+          "trained_pairs_nb": {
+            "accepted": 1817,
+            "correct": 1510,
+            "mispairs": 0,
+            "wrong": 307
+          },
+          "weighted_margin": {
+            "accepted": 1862,
+            "correct": 1851,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "guarded_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 300,
+            "correct": 257,
+            "mispairs": 0,
+            "wrong": 43
+          },
+          "conditional_pair_nb": {
+            "accepted": 303,
+            "correct": 259,
+            "mispairs": 0,
+            "wrong": 44
+          },
+          "cross_confirm": {
+            "accepted": 301,
+            "correct": 298,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 298,
+            "correct": 295,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "dev_brier_pool": {
+            "accepted": 302,
+            "correct": 296,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 302,
+            "correct": 294,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "geometric_confirm": {
+            "accepted": 301,
+            "correct": 298,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 302,
+            "correct": 299,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 297,
+            "correct": 294,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "log_pool": {
+            "accepted": 299,
+            "correct": 295,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 313,
+            "correct": 256,
+            "mispairs": 0,
+            "wrong": 57
+          },
+          "ordinal_nb": {
+            "accepted": 303,
+            "correct": 231,
+            "mispairs": 0,
+            "wrong": 72
+          },
+          "paired_nb": {
+            "accepted": 308,
+            "correct": 239,
+            "mispairs": 0,
+            "wrong": 69
+          },
+          "pooled_backoff_nb": {
+            "accepted": 305,
+            "correct": 260,
+            "mispairs": 0,
+            "wrong": 45
+          },
+          "rank_pool": {
+            "accepted": 331,
+            "correct": 322,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "shrinkage_discriminant": {
+            "accepted": 305,
+            "correct": 220,
+            "mispairs": 0,
+            "wrong": 85
+          },
+          "singleton_intersection": {
+            "accepted": 292,
+            "correct": 289,
+            "mispairs": 0,
+            "wrong": 3
+          },
+          "smooth_pairs_nb": {
+            "accepted": 306,
+            "correct": 255,
+            "mispairs": 0,
+            "wrong": 51
+          },
+          "trained_pairs_nb": {
+            "accepted": 305,
+            "correct": 251,
+            "mispairs": 0,
+            "wrong": 54
+          },
+          "weighted_margin": {
+            "accepted": 305,
+            "correct": 301,
+            "mispairs": 0,
+            "wrong": 4
+          }
+        },
+        "identity": {
+          "backoff_pairs_nb": {
+            "accepted": 2138,
+            "correct": 1861,
+            "mispairs": 0,
+            "wrong": 277
+          },
+          "conditional_pair_nb": {
+            "accepted": 2144,
+            "correct": 1852,
+            "mispairs": 0,
+            "wrong": 292
+          },
+          "cross_confirm": {
+            "accepted": 2154,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "density_tree_pool": {
+            "accepted": 2135,
+            "correct": 2124,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "dev_brier_pool": {
+            "accepted": 2138,
+            "correct": 2119,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "full_mixture": {
+            "accepted": 2141,
+            "correct": 2118,
+            "mispairs": 0,
+            "wrong": 23
+          },
+          "geometric_confirm": {
+            "accepted": 2145,
+            "correct": 2134,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "harmonic_confirm": {
+            "accepted": 2153,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "label_intersection": {
+            "accepted": 2087,
+            "correct": 2067,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "log_pool": {
+            "accepted": 2128,
+            "correct": 2116,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2192,
+            "correct": 1822,
+            "mispairs": 0,
+            "wrong": 370
+          },
+          "ordinal_nb": {
+            "accepted": 2149,
+            "correct": 1665,
+            "mispairs": 0,
+            "wrong": 484
+          },
+          "paired_nb": {
+            "accepted": 2157,
+            "correct": 1750,
+            "mispairs": 0,
+            "wrong": 407
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2163,
+            "correct": 1874,
+            "mispairs": 0,
+            "wrong": 289
+          },
+          "rank_pool": {
+            "accepted": 2320,
+            "correct": 2278,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "singleton_intersection": {
+            "accepted": 2080,
+            "correct": 2066,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2154,
+            "correct": 1798,
+            "mispairs": 0,
+            "wrong": 356
+          },
+          "trained_pairs_nb": {
+            "accepted": 2123,
+            "correct": 1777,
+            "mispairs": 0,
+            "wrong": 346
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "interval_mixed_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 1797,
+            "correct": 1563,
+            "mispairs": 0,
+            "wrong": 234
+          },
+          "conditional_pair_nb": {
+            "accepted": 1804,
+            "correct": 1559,
+            "mispairs": 0,
+            "wrong": 245
+          },
+          "cross_confirm": {
+            "accepted": 1818,
+            "correct": 1808,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1800,
+            "correct": 1792,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1807,
+            "correct": 1794,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "full_mixture": {
+            "accepted": 1811,
+            "correct": 1795,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "geometric_confirm": {
+            "accepted": 1810,
+            "correct": 1801,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "harmonic_confirm": {
+            "accepted": 1819,
+            "correct": 1810,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "label_intersection": {
+            "accepted": 1759,
+            "correct": 1742,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "log_pool": {
+            "accepted": 1794,
+            "correct": 1785,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1847,
+            "correct": 1529,
+            "mispairs": 0,
+            "wrong": 318
+          },
+          "ordinal_nb": {
+            "accepted": 1812,
+            "correct": 1400,
+            "mispairs": 0,
+            "wrong": 412
+          },
+          "paired_nb": {
+            "accepted": 1810,
+            "correct": 1467,
+            "mispairs": 0,
+            "wrong": 343
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1822,
+            "correct": 1578,
+            "mispairs": 0,
+            "wrong": 244
+          },
+          "rank_pool": {
+            "accepted": 1957,
+            "correct": 1922,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1784,
+            "correct": 1264,
+            "mispairs": 0,
+            "wrong": 520
+          },
+          "singleton_intersection": {
+            "accepted": 1754,
+            "correct": 1742,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1817,
+            "correct": 1510,
+            "mispairs": 0,
+            "wrong": 307
+          },
+          "trained_pairs_nb": {
+            "accepted": 1788,
+            "correct": 1483,
+            "mispairs": 0,
+            "wrong": 305
+          },
+          "weighted_margin": {
+            "accepted": 1830,
+            "correct": 1819,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "interval_mixed_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 1797,
+            "correct": 1563,
+            "mispairs": 0,
+            "wrong": 234
+          },
+          "conditional_pair_nb": {
+            "accepted": 1804,
+            "correct": 1559,
+            "mispairs": 0,
+            "wrong": 245
+          },
+          "cross_confirm": {
+            "accepted": 1818,
+            "correct": 1808,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1800,
+            "correct": 1792,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1807,
+            "correct": 1794,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "full_mixture": {
+            "accepted": 1811,
+            "correct": 1795,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "geometric_confirm": {
+            "accepted": 1810,
+            "correct": 1801,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "harmonic_confirm": {
+            "accepted": 1819,
+            "correct": 1810,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "label_intersection": {
+            "accepted": 1759,
+            "correct": 1742,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "log_pool": {
+            "accepted": 1794,
+            "correct": 1785,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1847,
+            "correct": 1529,
+            "mispairs": 0,
+            "wrong": 318
+          },
+          "ordinal_nb": {
+            "accepted": 1812,
+            "correct": 1400,
+            "mispairs": 0,
+            "wrong": 412
+          },
+          "paired_nb": {
+            "accepted": 1810,
+            "correct": 1467,
+            "mispairs": 0,
+            "wrong": 343
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1822,
+            "correct": 1578,
+            "mispairs": 0,
+            "wrong": 244
+          },
+          "rank_pool": {
+            "accepted": 1957,
+            "correct": 1922,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1784,
+            "correct": 1264,
+            "mispairs": 0,
+            "wrong": 520
+          },
+          "singleton_intersection": {
+            "accepted": 1754,
+            "correct": 1742,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1817,
+            "correct": 1510,
+            "mispairs": 0,
+            "wrong": 307
+          },
+          "trained_pairs_nb": {
+            "accepted": 1788,
+            "correct": 1483,
+            "mispairs": 0,
+            "wrong": 305
+          },
+          "weighted_margin": {
+            "accepted": 1830,
+            "correct": 1819,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "interval_mixed_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 1797,
+            "correct": 1563,
+            "mispairs": 0,
+            "wrong": 234
+          },
+          "conditional_pair_nb": {
+            "accepted": 1804,
+            "correct": 1559,
+            "mispairs": 0,
+            "wrong": 245
+          },
+          "cross_confirm": {
+            "accepted": 1818,
+            "correct": 1808,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1800,
+            "correct": 1792,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1807,
+            "correct": 1794,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "full_mixture": {
+            "accepted": 1811,
+            "correct": 1795,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "geometric_confirm": {
+            "accepted": 1810,
+            "correct": 1801,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "harmonic_confirm": {
+            "accepted": 1819,
+            "correct": 1810,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "label_intersection": {
+            "accepted": 1759,
+            "correct": 1742,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "log_pool": {
+            "accepted": 1794,
+            "correct": 1785,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1847,
+            "correct": 1529,
+            "mispairs": 0,
+            "wrong": 318
+          },
+          "ordinal_nb": {
+            "accepted": 1812,
+            "correct": 1400,
+            "mispairs": 0,
+            "wrong": 412
+          },
+          "paired_nb": {
+            "accepted": 1810,
+            "correct": 1467,
+            "mispairs": 0,
+            "wrong": 343
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1822,
+            "correct": 1578,
+            "mispairs": 0,
+            "wrong": 244
+          },
+          "rank_pool": {
+            "accepted": 1957,
+            "correct": 1922,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1784,
+            "correct": 1264,
+            "mispairs": 0,
+            "wrong": 520
+          },
+          "singleton_intersection": {
+            "accepted": 1754,
+            "correct": 1742,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1817,
+            "correct": 1510,
+            "mispairs": 0,
+            "wrong": 307
+          },
+          "trained_pairs_nb": {
+            "accepted": 1788,
+            "correct": 1483,
+            "mispairs": 0,
+            "wrong": 305
+          },
+          "weighted_margin": {
+            "accepted": 1830,
+            "correct": 1819,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "interval_mixed_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 244,
+            "correct": 211,
+            "mispairs": 0,
+            "wrong": 33
+          },
+          "conditional_pair_nb": {
+            "accepted": 245,
+            "correct": 213,
+            "mispairs": 0,
+            "wrong": 32
+          },
+          "cross_confirm": {
+            "accepted": 252,
+            "correct": 249,
+            "mispairs": 1,
+            "wrong": 3
+          },
+          "density_tree_pool": {
+            "accepted": 249,
+            "correct": 245,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 248,
+            "correct": 244,
+            "mispairs": 0,
+            "wrong": 4
+          },
+          "full_mixture": {
+            "accepted": 248,
+            "correct": 243,
+            "mispairs": 0,
+            "wrong": 5
+          },
+          "geometric_confirm": {
+            "accepted": 252,
+            "correct": 249,
+            "mispairs": 1,
+            "wrong": 3
+          },
+          "harmonic_confirm": {
+            "accepted": 253,
+            "correct": 250,
+            "mispairs": 1,
+            "wrong": 3
+          },
+          "label_intersection": {
+            "accepted": 245,
+            "correct": 242,
+            "mispairs": 1,
+            "wrong": 3
+          },
+          "log_pool": {
+            "accepted": 247,
+            "correct": 243,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "optimal_pairs_nb": {
+            "accepted": 252,
+            "correct": 211,
+            "mispairs": 0,
+            "wrong": 41
+          },
+          "ordinal_nb": {
+            "accepted": 245,
+            "correct": 194,
+            "mispairs": 1,
+            "wrong": 51
+          },
+          "paired_nb": {
+            "accepted": 251,
+            "correct": 200,
+            "mispairs": 1,
+            "wrong": 51
+          },
+          "pooled_backoff_nb": {
+            "accepted": 249,
+            "correct": 214,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "rank_pool": {
+            "accepted": 272,
+            "correct": 265,
+            "mispairs": 1,
+            "wrong": 7
+          },
+          "shrinkage_discriminant": {
+            "accepted": 251,
+            "correct": 185,
+            "mispairs": 1,
+            "wrong": 66
+          },
+          "singleton_intersection": {
+            "accepted": 244,
+            "correct": 241,
+            "mispairs": 1,
+            "wrong": 3
+          },
+          "smooth_pairs_nb": {
+            "accepted": 248,
+            "correct": 212,
+            "mispairs": 0,
+            "wrong": 36
+          },
+          "trained_pairs_nb": {
+            "accepted": 251,
+            "correct": 208,
+            "mispairs": 1,
+            "wrong": 43
+          },
+          "weighted_margin": {
+            "accepted": 251,
+            "correct": 247,
+            "mispairs": 1,
+            "wrong": 4
+          }
+        },
+        "overlap": {
+          "backoff_pairs_nb": {
+            "accepted": 2032,
+            "correct": 1761,
+            "mispairs": 3,
+            "wrong": 271
+          },
+          "conditional_pair_nb": {
+            "accepted": 2034,
+            "correct": 1752,
+            "mispairs": 3,
+            "wrong": 282
+          },
+          "cross_confirm": {
+            "accepted": 2042,
+            "correct": 2031,
+            "mispairs": 2,
+            "wrong": 11
+          },
+          "density_tree_pool": {
+            "accepted": 2022,
+            "correct": 2013,
+            "mispairs": 2,
+            "wrong": 9
+          },
+          "dev_brier_pool": {
+            "accepted": 2026,
+            "correct": 2009,
+            "mispairs": 2,
+            "wrong": 17
+          },
+          "full_mixture": {
+            "accepted": 2030,
+            "correct": 2009,
+            "mispairs": 2,
+            "wrong": 21
+          },
+          "geometric_confirm": {
+            "accepted": 2032,
+            "correct": 2023,
+            "mispairs": 2,
+            "wrong": 9
+          },
+          "harmonic_confirm": {
+            "accepted": 2041,
+            "correct": 2031,
+            "mispairs": 2,
+            "wrong": 10
+          },
+          "label_intersection": {
+            "accepted": 1975,
+            "correct": 1957,
+            "mispairs": 3,
+            "wrong": 18
+          },
+          "log_pool": {
+            "accepted": 2015,
+            "correct": 2005,
+            "mispairs": 2,
+            "wrong": 10
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2082,
+            "correct": 1722,
+            "mispairs": 3,
+            "wrong": 360
+          },
+          "ordinal_nb": {
+            "accepted": 2036,
+            "correct": 1569,
+            "mispairs": 1,
+            "wrong": 467
+          },
+          "paired_nb": {
+            "accepted": 2043,
+            "correct": 1647,
+            "mispairs": 2,
+            "wrong": 396
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2057,
+            "correct": 1775,
+            "mispairs": 3,
+            "wrong": 282
+          },
+          "rank_pool": {
+            "accepted": 2204,
+            "correct": 2164,
+            "mispairs": 2,
+            "wrong": 40
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2008,
+            "correct": 1428,
+            "mispairs": 3,
+            "wrong": 580
+          },
+          "singleton_intersection": {
+            "accepted": 1968,
+            "correct": 1956,
+            "mispairs": 2,
+            "wrong": 12
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2045,
+            "correct": 1698,
+            "mispairs": 2,
+            "wrong": 347
+          },
+          "trained_pairs_nb": {
+            "accepted": 2017,
+            "correct": 1679,
+            "mispairs": 2,
+            "wrong": 338
+          },
+          "weighted_margin": {
+            "accepted": 2053,
+            "correct": 2041,
+            "mispairs": 2,
+            "wrong": 12
+          }
+        },
+        "reconciled_jitter_0": {
+          "backoff_pairs_nb": {
+            "accepted": 2138,
+            "correct": 1861,
+            "mispairs": 0,
+            "wrong": 277
+          },
+          "conditional_pair_nb": {
+            "accepted": 2144,
+            "correct": 1852,
+            "mispairs": 0,
+            "wrong": 292
+          },
+          "cross_confirm": {
+            "accepted": 2154,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "density_tree_pool": {
+            "accepted": 2135,
+            "correct": 2124,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "dev_brier_pool": {
+            "accepted": 2138,
+            "correct": 2119,
+            "mispairs": 0,
+            "wrong": 19
+          },
+          "full_mixture": {
+            "accepted": 2141,
+            "correct": 2118,
+            "mispairs": 0,
+            "wrong": 23
+          },
+          "geometric_confirm": {
+            "accepted": 2145,
+            "correct": 2134,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "harmonic_confirm": {
+            "accepted": 2153,
+            "correct": 2142,
+            "mispairs": 0,
+            "wrong": 11
+          },
+          "label_intersection": {
+            "accepted": 2087,
+            "correct": 2067,
+            "mispairs": 0,
+            "wrong": 20
+          },
+          "log_pool": {
+            "accepted": 2128,
+            "correct": 2116,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "optimal_pairs_nb": {
+            "accepted": 2192,
+            "correct": 1822,
+            "mispairs": 0,
+            "wrong": 370
+          },
+          "ordinal_nb": {
+            "accepted": 2149,
+            "correct": 1665,
+            "mispairs": 0,
+            "wrong": 484
+          },
+          "paired_nb": {
+            "accepted": 2157,
+            "correct": 1750,
+            "mispairs": 0,
+            "wrong": 407
+          },
+          "pooled_backoff_nb": {
+            "accepted": 2163,
+            "correct": 1874,
+            "mispairs": 0,
+            "wrong": 289
+          },
+          "rank_pool": {
+            "accepted": 2320,
+            "correct": 2278,
+            "mispairs": 0,
+            "wrong": 42
+          },
+          "shrinkage_discriminant": {
+            "accepted": 2117,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 606
+          },
+          "singleton_intersection": {
+            "accepted": 2080,
+            "correct": 2066,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "smooth_pairs_nb": {
+            "accepted": 2154,
+            "correct": 1798,
+            "mispairs": 0,
+            "wrong": 356
+          },
+          "trained_pairs_nb": {
+            "accepted": 2123,
+            "correct": 1777,
+            "mispairs": 0,
+            "wrong": 346
+          },
+          "weighted_margin": {
+            "accepted": 2165,
+            "correct": 2152,
+            "mispairs": 0,
+            "wrong": 13
+          }
+        },
+        "reconciled_jitter_1": {
+          "backoff_pairs_nb": {
+            "accepted": 1895,
+            "correct": 1651,
+            "mispairs": 0,
+            "wrong": 244
+          },
+          "conditional_pair_nb": {
+            "accepted": 1900,
+            "correct": 1644,
+            "mispairs": 0,
+            "wrong": 256
+          },
+          "cross_confirm": {
+            "accepted": 1918,
+            "correct": 1908,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1901,
+            "correct": 1893,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1906,
+            "correct": 1892,
+            "mispairs": 0,
+            "wrong": 14
+          },
+          "full_mixture": {
+            "accepted": 1908,
+            "correct": 1891,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "geometric_confirm": {
+            "accepted": 1911,
+            "correct": 1902,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "harmonic_confirm": {
+            "accepted": 1918,
+            "correct": 1909,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "label_intersection": {
+            "accepted": 1854,
+            "correct": 1837,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "log_pool": {
+            "accepted": 1894,
+            "correct": 1885,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1945,
+            "correct": 1614,
+            "mispairs": 0,
+            "wrong": 331
+          },
+          "ordinal_nb": {
+            "accepted": 1909,
+            "correct": 1476,
+            "mispairs": 0,
+            "wrong": 433
+          },
+          "paired_nb": {
+            "accepted": 1912,
+            "correct": 1553,
+            "mispairs": 0,
+            "wrong": 359
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1922,
+            "correct": 1667,
+            "mispairs": 0,
+            "wrong": 255
+          },
+          "rank_pool": {
+            "accepted": 2061,
+            "correct": 2025,
+            "mispairs": 0,
+            "wrong": 36
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1882,
+            "correct": 1345,
+            "mispairs": 0,
+            "wrong": 537
+          },
+          "singleton_intersection": {
+            "accepted": 1850,
+            "correct": 1838,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1915,
+            "correct": 1592,
+            "mispairs": 0,
+            "wrong": 323
+          },
+          "trained_pairs_nb": {
+            "accepted": 1885,
+            "correct": 1569,
+            "mispairs": 0,
+            "wrong": 316
+          },
+          "weighted_margin": {
+            "accepted": 1929,
+            "correct": 1918,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "reconciled_jitter_2": {
+          "backoff_pairs_nb": {
+            "accepted": 1829,
+            "correct": 1592,
+            "mispairs": 0,
+            "wrong": 237
+          },
+          "conditional_pair_nb": {
+            "accepted": 1838,
+            "correct": 1589,
+            "mispairs": 0,
+            "wrong": 249
+          },
+          "cross_confirm": {
+            "accepted": 1850,
+            "correct": 1840,
+            "mispairs": 0,
+            "wrong": 10
+          },
+          "density_tree_pool": {
+            "accepted": 1832,
+            "correct": 1824,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "dev_brier_pool": {
+            "accepted": 1839,
+            "correct": 1826,
+            "mispairs": 0,
+            "wrong": 13
+          },
+          "full_mixture": {
+            "accepted": 1843,
+            "correct": 1827,
+            "mispairs": 0,
+            "wrong": 16
+          },
+          "geometric_confirm": {
+            "accepted": 1842,
+            "correct": 1833,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "harmonic_confirm": {
+            "accepted": 1851,
+            "correct": 1842,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "label_intersection": {
+            "accepted": 1791,
+            "correct": 1774,
+            "mispairs": 0,
+            "wrong": 17
+          },
+          "log_pool": {
+            "accepted": 1826,
+            "correct": 1817,
+            "mispairs": 0,
+            "wrong": 9
+          },
+          "optimal_pairs_nb": {
+            "accepted": 1881,
+            "correct": 1558,
+            "mispairs": 0,
+            "wrong": 323
+          },
+          "ordinal_nb": {
+            "accepted": 1843,
+            "correct": 1425,
+            "mispairs": 0,
+            "wrong": 418
+          },
+          "paired_nb": {
+            "accepted": 1843,
+            "correct": 1495,
+            "mispairs": 0,
+            "wrong": 348
+          },
+          "pooled_backoff_nb": {
+            "accepted": 1857,
+            "correct": 1609,
+            "mispairs": 0,
+            "wrong": 248
+          },
+          "rank_pool": {
+            "accepted": 1990,
+            "correct": 1955,
+            "mispairs": 0,
+            "wrong": 35
+          },
+          "shrinkage_discriminant": {
+            "accepted": 1813,
+            "correct": 1284,
+            "mispairs": 0,
+            "wrong": 529
+          },
+          "singleton_intersection": {
+            "accepted": 1786,
+            "correct": 1774,
+            "mispairs": 0,
+            "wrong": 12
+          },
+          "smooth_pairs_nb": {
+            "accepted": 1850,
+            "correct": 1539,
+            "mispairs": 0,
+            "wrong": 311
+          },
+          "trained_pairs_nb": {
+            "accepted": 1818,
+            "correct": 1511,
+            "mispairs": 0,
+            "wrong": 307
+          },
+          "weighted_margin": {
+            "accepted": 1863,
+            "correct": 1852,
+            "mispairs": 0,
+            "wrong": 11
+          }
+        },
+        "reconciled_jitter_5": {
+          "backoff_pairs_nb": {
+            "accepted": 300,
+            "correct": 257,
+            "mispairs": 0,
+            "wrong": 43
+          },
+          "conditional_pair_nb": {
+            "accepted": 303,
+            "correct": 259,
+            "mispairs": 0,
+            "wrong": 44
+          },
+          "cross_confirm": {
+            "accepted": 302,
+            "correct": 298,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "density_tree_pool": {
+            "accepted": 299,
+            "correct": 295,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "dev_brier_pool": {
+            "accepted": 302,
+            "correct": 296,
+            "mispairs": 0,
+            "wrong": 6
+          },
+          "full_mixture": {
+            "accepted": 302,
+            "correct": 294,
+            "mispairs": 0,
+            "wrong": 8
+          },
+          "geometric_confirm": {
+            "accepted": 302,
+            "correct": 298,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "harmonic_confirm": {
+            "accepted": 303,
+            "correct": 299,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "label_intersection": {
+            "accepted": 298,
+            "correct": 294,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "log_pool": {
+            "accepted": 300,
+            "correct": 295,
+            "mispairs": 1,
+            "wrong": 5
+          },
+          "optimal_pairs_nb": {
+            "accepted": 313,
+            "correct": 256,
+            "mispairs": 0,
+            "wrong": 57
+          },
+          "ordinal_nb": {
+            "accepted": 304,
+            "correct": 231,
+            "mispairs": 1,
+            "wrong": 73
+          },
+          "paired_nb": {
+            "accepted": 309,
+            "correct": 239,
+            "mispairs": 1,
+            "wrong": 70
+          },
+          "pooled_backoff_nb": {
+            "accepted": 305,
+            "correct": 260,
+            "mispairs": 0,
+            "wrong": 45
+          },
+          "rank_pool": {
+            "accepted": 332,
+            "correct": 322,
+            "mispairs": 1,
+            "wrong": 10
+          },
+          "shrinkage_discriminant": {
+            "accepted": 306,
+            "correct": 220,
+            "mispairs": 1,
+            "wrong": 86
+          },
+          "singleton_intersection": {
+            "accepted": 293,
+            "correct": 289,
+            "mispairs": 1,
+            "wrong": 4
+          },
+          "smooth_pairs_nb": {
+            "accepted": 306,
+            "correct": 255,
+            "mispairs": 0,
+            "wrong": 51
+          },
+          "trained_pairs_nb": {
+            "accepted": 306,
+            "correct": 251,
+            "mispairs": 1,
+            "wrong": 55
+          },
+          "weighted_margin": {
+            "accepted": 306,
+            "correct": 301,
+            "mispairs": 1,
+            "wrong": 5
+          }
+        }
+      },
+      "left_rows": 2885,
+      "right_rows": 3086
+    }
+  },
+  "optimal_cutoff": 0.22305786435637492,
+  "optimal_order": [
+    [
+      0,
+      13
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      6,
+      15
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      12,
+      14
+    ]
+  ],
+  "ordinal_cutoff": 0.20930227208261837,
+  "paired_cutoff": 0.22231378799237894,
+  "pooled_backoff_cutoff": 0.3748087337443388,
+  "rank_pool_cutoff": 0.5,
+  "singleton_limits": [
+    0.375,
+    0.719268068028695
+  ],
+  "smooth_cutoff": 0.17486723876191324,
+  "source_sha256": "3b5f07a334697b6cace4fbae22940393a18fee596e73f68d97ce5973d52dc60f",
+  "train_rows": 12925,
+  "trained_order": [
+    [
+      12,
+      14
+    ],
+    [
+      10,
+      11
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      6,
+      9
+    ],
+    [
+      13,
+      15
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "trained_pair_cutoff": 0.22856491095326215,
+  "weighted_margin_cutoff": 69,
+  "weights": [
+    3,
+    1,
+    2
+  ]
+}

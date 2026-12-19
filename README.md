@@ -87,6 +87,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006: Letter Training-Only Descriptor Smoothing](research/artifacts/stb-fm-0006-letter-smooth-pairs-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-smooth-pairs-20261219.zip)): measured research evidence.
 - [STB-FM-0006: Letter Descriptor Marginal Backoff](research/artifacts/stb-fm-0006-letter-marginal-backoff-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-marginal-backoff-20261219.zip)): measured research evidence.
 - [STB-FM-0006: Letter Pooled-Joint Backoff](research/artifacts/stb-fm-0006-letter-pooled-backoff-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-pooled-backoff-20261219.zip)): measured research evidence.
+- [STB-FM-0006: Letter Conditional Richness Backoff](research/artifacts/stb-fm-0006-letter-conditional-backoff-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-conditional-backoff-20261219.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
