@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 165,
+  "cycle_count": 166,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T215321Z",
-    "scheduled_for_utc": "2026-12-19T21:53:21Z",
-    "title": "STB-FM-0006 split-stable rescue check",
+    "cycle_id": "STB-FM-0006-20261219T222321Z",
+    "scheduled_for_utc": "2026-12-19T22:23:21Z",
+    "title": "STB-FM-0006 view-B-only rescue ranking",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T215321Z.json",
-    "sha256": "9496cc78a0f3a08ac57566eb15086b43e37d10ce9bde0d1bbb98ec262a27a5da"
+    "path": "research/cycles/STB-FM-0006-20261219T222321Z.json",
+    "sha256": "2049e7abe4548d43259062b5a4f76ce4841036e34e65014cbf8fc116d7865f47"
   },
   "cycles": [
     {
@@ -1331,6 +1331,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T215321Z.json",
       "sha256": "9496cc78a0f3a08ac57566eb15086b43e37d10ce9bde0d1bbb98ec262a27a5da"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T222321Z",
+      "scheduled_for_utc": "2026-12-19T22:23:21Z",
+      "title": "STB-FM-0006 view-B-only rescue ranking",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T222321Z.json",
+      "sha256": "2049e7abe4548d43259062b5a4f76ce4841036e34e65014cbf8fc116d7865f47"
     }
   ],
   "historical_anchors": {
@@ -2643,6 +2651,18 @@
       "size_bytes": 137107,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-partition-rescue-20261219/SHA256SUMS",
       "manifest_sha256": "564788d5721cb36da90258d91bf1dd53facc460399db7673a8f48b946b77b1ff",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 view-B-only rescue ranking",
+      "related_cycle_id": "STB-FM-0006-20261219T222321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-view-b-only-ranking-20261219.zip",
+      "sha256": "96f0c7e51e83d8546e8969d43a3c401f22053e189b29295fe833fee4937210c1",
+      "size_bytes": 138067,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-view-b-only-ranking-20261219/SHA256SUMS",
+      "manifest_sha256": "c04dd2bd405a84fcecf98c1d79cbcce1d5b78e5363a7218a54c87ed1179c4a79",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

@@ -1,0 +1,46 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T222321Z",
+  "scheduled_for_utc": "2026-12-19T22:23:21Z",
+  "title": "STB-FM-0006 view-B-only rescue ranking",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T22:24:28.442317+00:00",
+  "result": "Using view-B margin alone improves coverage but all full held doses miss 90% precision. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_eligible": 251,
+    "cutoff": 0.041666666666666685,
+    "full_held_correct_wrong": [
+      [
+        123,
+        20
+      ],
+      [
+        106,
+        24
+      ],
+      [
+        93,
+        20
+      ],
+      [
+        123,
+        15
+      ],
+      [
+        122,
+        16
+      ]
+    ]
+  },
+  "evidence_report_sha256": "62e26cf40e9a14ee7ac3b2ca6ec1febca282db19604ef09b112fa607b6345610",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
