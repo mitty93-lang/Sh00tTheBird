@@ -1,0 +1,71 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T105321Z",
+  "scheduled_for_utc": "2026-12-19T10:53:21Z",
+  "title": "STB-FM-0006: Tree-Supported Letter Abstention Recovery",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T10:55:58.250568+00:00",
+  "result": "Weighted-tree confirmation made a dual-spline fallback pass a fixed independent development precision gate; retained all baseline predictions and recovered correct held cases without added errors on the three declared guarded slices. Engineering only, no promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "development_eligible": 82,
+    "cutoff": 0.24652777777777776,
+    "dense_jitter2": {
+      "combined": [
+        723,
+        3
+      ],
+      "harmonic": [
+        720,
+        3
+      ],
+      "added": [
+        3,
+        0
+      ]
+    },
+    "clean": {
+      "combined": [
+        3136,
+        14
+      ],
+      "harmonic": [
+        3122,
+        14
+      ],
+      "added": [
+        14,
+        0
+      ]
+    },
+    "mild_jitter2": {
+      "combined": [
+        1851,
+        9
+      ],
+      "harmonic": [
+        1841,
+        9
+      ],
+      "added": [
+        10,
+        0
+      ]
+    },
+    "tests": 99,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "462af4b52b31e355c095495523ef5f14bfac1098a99e19069f30f6b8a4da16b7",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 142,
+  "cycle_count": 143,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T102321Z",
-    "scheduled_for_utc": "2026-12-19T10:23:21Z",
-    "title": "STB-FM-0006: Letter Harmonic Abstention Recovery",
+    "cycle_id": "STB-FM-0006-20261219T105321Z",
+    "scheduled_for_utc": "2026-12-19T10:53:21Z",
+    "title": "STB-FM-0006: Tree-Supported Letter Abstention Recovery",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T102321Z.json",
-    "sha256": "69bb8e77b5b4fa3dc595e359f1e39f1046c9b684160e53eb83e04548b723bca7"
+    "path": "research/cycles/STB-FM-0006-20261219T105321Z.json",
+    "sha256": "c27a29df28d03b2db701e28480ac73570c0266c5d013476df36a374ed4599e52"
   },
   "cycles": [
     {
@@ -1147,6 +1147,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T102321Z.json",
       "sha256": "69bb8e77b5b4fa3dc595e359f1e39f1046c9b684160e53eb83e04548b723bca7"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T105321Z",
+      "scheduled_for_utc": "2026-12-19T10:53:21Z",
+      "title": "STB-FM-0006: Tree-Supported Letter Abstention Recovery",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T105321Z.json",
+      "sha256": "c27a29df28d03b2db701e28480ac73570c0266c5d013476df36a374ed4599e52"
     }
   ],
   "historical_anchors": {
@@ -2183,6 +2191,18 @@
       "size_bytes": 77149,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-harmonic-recovery-20261219/SHA256SUMS",
       "manifest_sha256": "427011fe1a51ec0bb479548dea9dfb48048656a016da460a9a30995bae5dfc1e",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Tree-Supported Letter Abstention Recovery",
+      "related_cycle_id": "STB-FM-0006-20261219T105321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-tree-spline-recovery-20261219.zip",
+      "sha256": "e334ee307c3350e3ca0e173aee6512eb1e122b79d7ff911a67c72abe9a4817d0",
+      "size_bytes": 78732,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-tree-spline-recovery-20261219/SHA256SUMS",
+      "manifest_sha256": "08755e400ce4bb44ff2d0cc53b71a6ea0031ec94e7186757ae8d21730332ead0",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

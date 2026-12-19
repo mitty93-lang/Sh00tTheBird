@@ -97,6 +97,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006: Letter Training-Quantile Splines](research/artifacts/stb-fm-0006-letter-quantile-splines-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-quantile-splines-20261219.zip)): measured research evidence.
 - [STB-FM-0006: Letter Dual-Spline Confirmation](research/artifacts/stb-fm-0006-letter-dual-spline-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-dual-spline-20261219.zip)): measured research evidence.
 - [STB-FM-0006: Letter Harmonic Abstention Recovery](research/artifacts/stb-fm-0006-letter-harmonic-recovery-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-harmonic-recovery-20261219.zip)): measured research evidence.
+- [STB-FM-0006: Tree-Supported Letter Abstention Recovery](research/artifacts/stb-fm-0006-letter-tree-spline-recovery-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-tree-spline-recovery-20261219.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
