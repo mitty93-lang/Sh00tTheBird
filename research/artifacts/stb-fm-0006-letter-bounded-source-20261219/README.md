@@ -1,0 +1,6 @@
+# STB-FM-0006: Letter Bounded Source Confidence
+Synthicsoft Labs LLC; Adam Joseph Rivers, CEO & Founder.
+
+Rank unanimous recovery predictions by 80% original tree/spline margin and 20% average candidate votes from two source specialists. Development-only fixed minimum 10 and 90% empirical gate. All 72 previous held cells preserved. Held correct/wrong: complete guarded_jitter_0: tiebreak_reopens 15/0, source_view_reopens 12/0, harmonic_tiebreak 3137/14; dense_dropout guarded_jitter_2: tiebreak_reopens 4/0, source_view_reopens 3/0, harmonic_tiebreak 724/3; mild_dropout guarded_jitter_2: tiebreak_reopens 9/0, source_view_reopens 9/0, harmonic_tiebreak 1850/9; complete descriptor_sparse_down: tiebreak_reopens 21/0, source_view_reopens 19/0, harmonic_tiebreak 2716/16; dense_dropout descriptor_sparse_down: tiebreak_reopens 6/0, source_view_reopens 6/0, harmonic_tiebreak 716/3; mild_dropout descriptor_sparse_down: tiebreak_reopens 13/0, source_view_reopens 12/0, harmonic_tiebreak 1822/8. No promotion/default changes.
+
+Replay `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B evaluate.py /path/to/uci.zip` using pinned UCI Letter Recognition (David Slate, CC BY 4.0, https://archive.ics.uci.edu/dataset/59/letter), not bundled. Timing/descriptor stress is synthetic.

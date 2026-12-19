@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 148,
+  "cycle_count": 149,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T132321Z",
-    "scheduled_for_utc": "2026-12-19T13:23:21Z",
-    "title": "STB-FM-0006: Letter Source-View Margin Recovery",
+    "cycle_id": "STB-FM-0006-20261219T135321Z",
+    "scheduled_for_utc": "2026-12-19T13:53:21Z",
+    "title": "STB-FM-0006: Letter Bounded Source Confidence",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T132321Z.json",
-    "sha256": "d370769474af78e6469f478a0706e9fc1bfc2cd35ec6c61b3ab4a096f46547be"
+    "path": "research/cycles/STB-FM-0006-20261219T135321Z.json",
+    "sha256": "7df42dd9d27b94d1188f1b03f1ba544526dd637204b34ebcb5869399a966389b"
   },
   "cycles": [
     {
@@ -1195,6 +1195,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T132321Z.json",
       "sha256": "d370769474af78e6469f478a0706e9fc1bfc2cd35ec6c61b3ab4a096f46547be"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T135321Z",
+      "scheduled_for_utc": "2026-12-19T13:53:21Z",
+      "title": "STB-FM-0006: Letter Bounded Source Confidence",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T135321Z.json",
+      "sha256": "7df42dd9d27b94d1188f1b03f1ba544526dd637204b34ebcb5869399a966389b"
     }
   ],
   "historical_anchors": {
@@ -2303,6 +2311,18 @@
       "size_bytes": 91730,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-view-margin-recovery-20261219/SHA256SUMS",
       "manifest_sha256": "b61f44b6514182f6b2a329fccbd80ed1b459f6d476477629e78cc9b5d5d7e05e",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Bounded Source Confidence",
+      "related_cycle_id": "STB-FM-0006-20261219T135321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-bounded-source-20261219.zip",
+      "sha256": "b94e4270e4196d2ec61f4d9832ff8816781a6a03c32f5edbb746c2cdfc65c77b",
+      "size_bytes": 96572,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-bounded-source-20261219/SHA256SUMS",
+      "manifest_sha256": "8dd5dd04bd158e6bbb2ab36ff99fe0ba07dd2ec50136b143bc55d31101b4468a",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
