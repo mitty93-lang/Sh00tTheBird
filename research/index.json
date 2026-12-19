@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 144,
+  "cycle_count": 145,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T112321Z",
-    "scheduled_for_utc": "2026-12-19T11:23:21Z",
-    "title": "STB-FM-0006: Letter Recovery Burst Stress",
+    "cycle_id": "STB-FM-0006-20261219T115321Z",
+    "scheduled_for_utc": "2026-12-19T11:53:21Z",
+    "title": "STB-FM-0006: Per-Descriptor Drift Stress",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T112321Z.json",
-    "sha256": "3bd8e4bba50db7250a97c6de96675755d8361201fbedebd53d4f36261c3266b6"
+    "path": "research/cycles/STB-FM-0006-20261219T115321Z.json",
+    "sha256": "8eb165dac44636545bdcee32a8c8bdc05e7fa14b2289c38666396099e311956f"
   },
   "cycles": [
     {
@@ -1163,6 +1163,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T112321Z.json",
       "sha256": "3bd8e4bba50db7250a97c6de96675755d8361201fbedebd53d4f36261c3266b6"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T115321Z",
+      "scheduled_for_utc": "2026-12-19T11:53:21Z",
+      "title": "STB-FM-0006: Per-Descriptor Drift Stress",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T115321Z.json",
+      "sha256": "8eb165dac44636545bdcee32a8c8bdc05e7fa14b2289c38666396099e311956f"
     }
   ],
   "historical_anchors": {
@@ -2223,6 +2231,18 @@
       "size_bytes": 82495,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-burst-stress-20261219/SHA256SUMS",
       "manifest_sha256": "5b2ea90aad77343e123ccd93ad48cd494485cc276c4c6d1a9d8f0cda8e374c5c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Per-Descriptor Drift Stress",
+      "related_cycle_id": "STB-FM-0006-20261219T115321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-descriptor-drift-20261219.zip",
+      "sha256": "8b31adbbcd074cc6a58c45b572d60d0e9a2838d61fb6f98b8e4dcfa6a86ec0c7",
+      "size_bytes": 86229,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-descriptor-drift-20261219/SHA256SUMS",
+      "manifest_sha256": "6ec0ca51b9ae6fbdee6c62c2911463c241a552cb91fcb11982531961aa46e3a2",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

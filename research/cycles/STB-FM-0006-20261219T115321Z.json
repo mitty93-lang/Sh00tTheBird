@@ -1,0 +1,70 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T115321Z",
+  "scheduled_for_utc": "2026-12-19T11:53:21Z",
+  "title": "STB-FM-0006: Per-Descriptor Drift Stress",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T11:53:58.486446+00:00",
+  "result": "Nine new descriptor stress cells exposed added errors under sparse downward shifts across each dropout regime, unlike other tested drift schedules. No nomination.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "new_cells": 9,
+    "prior_cells": 63,
+    "dense_added": {
+      "down": [
+        6,
+        1
+      ],
+      "alternating": [
+        4,
+        0
+      ],
+      "paired": [
+        3,
+        0
+      ]
+    },
+    "clean_added": {
+      "down": [
+        21,
+        1
+      ],
+      "alternating": [
+        18,
+        0
+      ],
+      "paired": [
+        14,
+        0
+      ]
+    },
+    "mild_added": {
+      "down": [
+        13,
+        1
+      ],
+      "alternating": [
+        14,
+        0
+      ],
+      "paired": [
+        9,
+        0
+      ]
+    },
+    "tests": 103
+  },
+  "evidence_report_sha256": "e575e0c74650900b1b4a3c3dfddae72627ed00e510d9e8e916df3d65d97294cc",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
