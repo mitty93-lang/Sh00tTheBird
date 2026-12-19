@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 149,
+  "cycle_count": 150,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T135321Z",
-    "scheduled_for_utc": "2026-12-19T13:53:21Z",
-    "title": "STB-FM-0006: Letter Bounded Source Confidence",
+    "cycle_id": "STB-FM-0006-20261219T142321Z",
+    "scheduled_for_utc": "2026-12-19T14:23:21Z",
+    "title": "STB-FM-0006: Letter Recovery Cohort Accounting",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T135321Z.json",
-    "sha256": "7df42dd9d27b94d1188f1b03f1ba544526dd637204b34ebcb5869399a966389b"
+    "path": "research/cycles/STB-FM-0006-20261219T142321Z.json",
+    "sha256": "ad3fa135fa78dcba468bba2926cb85b2b80b2b2826b8707d65a00cbb45d6410f"
   },
   "cycles": [
     {
@@ -1203,6 +1203,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T135321Z.json",
       "sha256": "7df42dd9d27b94d1188f1b03f1ba544526dd637204b34ebcb5869399a966389b"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T142321Z",
+      "scheduled_for_utc": "2026-12-19T14:23:21Z",
+      "title": "STB-FM-0006: Letter Recovery Cohort Accounting",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T142321Z.json",
+      "sha256": "ad3fa135fa78dcba468bba2926cb85b2b80b2b2826b8707d65a00cbb45d6410f"
     }
   ],
   "historical_anchors": {
@@ -2323,6 +2331,18 @@
       "size_bytes": 96572,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-bounded-source-20261219/SHA256SUMS",
       "manifest_sha256": "8dd5dd04bd158e6bbb2ab36ff99fe0ba07dd2ec50136b143bc55d31101b4468a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Recovery Cohort Accounting",
+      "related_cycle_id": "STB-FM-0006-20261219T142321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-recovery-cohorts-20261219.zip",
+      "sha256": "a5a886c2264e0c816b8a6d73978c0f3bb2c3bcf62067e6826f47e2eb4e0b3dc2",
+      "size_bytes": 98191,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-recovery-cohorts-20261219/SHA256SUMS",
+      "manifest_sha256": "928f7be6b8b58af007a2a3fea501a7640c61a99d0823765f09ef05a84b7ae676",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

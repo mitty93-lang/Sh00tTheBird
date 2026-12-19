@@ -1,0 +1,44 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T142321Z",
+  "scheduled_for_utc": "2026-12-19T14:23:21Z",
+  "title": "STB-FM-0006: Letter Recovery Cohort Accounting",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T14:23:59.538323+00:00",
+  "result": "Timing stress produced 81 traces from 15 unique held examples; descriptor drift 111 from 46; primary guarded 28 from 15. No errors or mispairs observed among these recovery cohorts, which may overlap. No default change.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "prior_cells": 72,
+    "cohorts": {
+      "timing": {
+        "traces": 81,
+        "unique": 15,
+        "wrong": 0
+      },
+      "descriptor": {
+        "traces": 111,
+        "unique": 46,
+        "wrong": 0
+      },
+      "primary": {
+        "traces": 28,
+        "unique": 15,
+        "wrong": 0
+      }
+    },
+    "tests": 110
+  },
+  "evidence_report_sha256": "1eedeb5fdbc9d73d64b946598177e645c0a7c299e7a8aea5f65e81d8322f61f4",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
