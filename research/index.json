@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 133,
+  "cycle_count": 134,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T055321Z",
-    "scheduled_for_utc": "2026-12-19T05:53:21Z",
-    "title": "STB-FM-0006: Letter Conditional Richness Backoff",
+    "cycle_id": "STB-FM-0006-20261219T062321Z",
+    "scheduled_for_utc": "2026-12-19T06:23:21Z",
+    "title": "STB-FM-0006: Letter Sparse Discriminative Pairs",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T055321Z.json",
-    "sha256": "b86669d558d15dfc5e91d55c5a8d6c9e68047c19dcdde843420dc2ccecee47b5"
+    "path": "research/cycles/STB-FM-0006-20261219T062321Z.json",
+    "sha256": "f8ba5552abebb0432377ebdda74a111093633b9ab4373736301534e7305eda1e"
   },
   "cycles": [
     {
@@ -1075,6 +1075,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T055321Z.json",
       "sha256": "b86669d558d15dfc5e91d55c5a8d6c9e68047c19dcdde843420dc2ccecee47b5"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T062321Z",
+      "scheduled_for_utc": "2026-12-19T06:23:21Z",
+      "title": "STB-FM-0006: Letter Sparse Discriminative Pairs",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T062321Z.json",
+      "sha256": "f8ba5552abebb0432377ebdda74a111093633b9ab4373736301534e7305eda1e"
     }
   ],
   "historical_anchors": {
@@ -2003,6 +2011,18 @@
       "size_bytes": 63104,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-conditional-backoff-20261219/SHA256SUMS",
       "manifest_sha256": "b1841d2e179ca5c982ca80f0427ff61da81945fecf837f3aa7ee249a833b87bb",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Sparse Discriminative Pairs",
+      "related_cycle_id": "STB-FM-0006-20261219T062321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-discriminative-pairs-20261219.zip",
+      "sha256": "5c50ed78eb32168b5bc1a1554f67f68e4bbe0592b9a0fa6719263784f5776be8",
+      "size_bytes": 64827,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-discriminative-pairs-20261219/SHA256SUMS",
+      "manifest_sha256": "d459ac49cb37de425a055569a6c3ff8b5e86f68f0fd9c9312405ef94e054138a",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
