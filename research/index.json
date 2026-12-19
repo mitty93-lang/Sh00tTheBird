@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 161,
+  "cycle_count": 162,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T195321Z",
-    "scheduled_for_utc": "2026-12-19T19:53:21Z",
-    "title": "STB-FM-0006 two-view routing transfer",
+    "cycle_id": "STB-FM-0006-20261219T202321Z",
+    "scheduled_for_utc": "2026-12-19T20:23:21Z",
+    "title": "STB-FM-0006 view-B corroborated rescue",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T195321Z.json",
-    "sha256": "2576b2dea834a711e5dd9ab4aca07670bd40de5fce5318a9ac70515676c24a99"
+    "path": "research/cycles/STB-FM-0006-20261219T202321Z.json",
+    "sha256": "dbff62f89750ba6d564ba7b8dab931cdf088d275b6ce6d1dd19eae8b863ac640"
   },
   "cycles": [
     {
@@ -1299,6 +1299,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T195321Z.json",
       "sha256": "2576b2dea834a711e5dd9ab4aca07670bd40de5fce5318a9ac70515676c24a99"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T202321Z",
+      "scheduled_for_utc": "2026-12-19T20:23:21Z",
+      "title": "STB-FM-0006 view-B corroborated rescue",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T202321Z.json",
+      "sha256": "dbff62f89750ba6d564ba7b8dab931cdf088d275b6ce6d1dd19eae8b863ac640"
     }
   ],
   "historical_anchors": {
@@ -2563,6 +2571,18 @@
       "size_bytes": 131008,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-two-view-routing-transfer-20261219/SHA256SUMS",
       "manifest_sha256": "7af6e8ca20b8ad535798130d1c2f44ce3cc4fa20f593f1c0db602636132e6347",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 view-B corroborated rescue",
+      "related_cycle_id": "STB-FM-0006-20261219T202321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-view-b-abstention-rescue-20261219.zip",
+      "sha256": "6e974d87d333082483ec9190aebe463be696b6d3f3b9f1709ae4df72809766ff",
+      "size_bytes": 132493,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-view-b-abstention-rescue-20261219/SHA256SUMS",
+      "manifest_sha256": "5be1e462b1957e29d1a7e0889a0e4186009f4c3cca6488bb03ea1cd190355f75",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

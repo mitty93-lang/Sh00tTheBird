@@ -1,0 +1,31 @@
+"""Accept candidate additions only if unseen by the baseline and corroborated by B."""
+import numpy as np
+from class_routing import mix
+from specialist_rescue import fit_rescue
+
+def confidence(P):
+    z=np.sort(P,axis=1);return np.argmax(P,axis=1),z[:,-1]-z[:,-2]
+
+def eligible(c,r,b,cut):
+    _,og=confidence(c); p,pg=confidence(r);bp,bg=confidence(b)
+    return p,np.minimum(pg,bg),(og<cut)&(p==bp)
+
+def evaluate(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,base_cut):
+    def evidence(ids,d):
+        u=matrix(rows,ids,cols,d);v=matrix(rows,ids,cols_b,0)
+        A=a.predict_proba(u);S=s.predict_proba(u);B=b.predict_proba(v)
+        return eligible((A+B)/2,(mix(A,S,weights)+B)/2,B,base_cut)
+    scores=[];active=[];good=[]
+    y=np.array([rows[i][0] for i in dev])
+    for k in (-1,0,1):
+        p,g,ok=evidence(dev,k);scores.extend(g);active.extend(ok);good.extend(a.classes_[p]==y)
+    limit=fit_rescue(scores,active,good)
+    hold={}
+    for name,ids in roster:
+        y=np.array([rows[i][0] for i in ids]);d={}
+        for k in (-2,-1,0,1,2):
+            p,g,ok=evidence(ids,k);yes=ok&(g>=limit) if limit is not None else ok&False
+            d[str(k)]=[int(sum(yes&(a.classes_[p]==y))),int(sum(yes&(a.classes_[p]!=y)))]
+        hold[name]=d
+    return {'development_observations':len(scores),'development_eligible':int(sum(active)),
+            'threshold':limit,'held_added_correct_wrong':hold}

@@ -1,0 +1,44 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T202321Z",
+  "scheduled_for_utc": "2026-12-19T20:23:21Z",
+  "title": "STB-FM-0006 view-B corroborated rescue",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T20:24:21.639726+00:00",
+  "result": "Development-qualified corroboration reopened some held predictions but missed the precision acceptance bar. No change to defaults.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_eligible": 795,
+    "dev_obs": 6438,
+    "cutoff": 0.0708333333333333,
+    "held_order": [
+      "-2",
+      "0",
+      "+2"
+    ],
+    "held_rescue": [
+      [
+        388,
+        57
+      ],
+      [
+        227,
+        48
+      ],
+      [
+        382,
+        52
+      ]
+    ]
+  },
+  "evidence_report_sha256": "520f52d892e1525965c2122e369363105377a39b2cbf87b526cd08adc5b70678",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
