@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 155,
+  "cycle_count": 156,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T165321Z",
-    "scheduled_for_utc": "2026-12-19T16:53:21Z",
-    "title": "STB-FM-0006 signed-neighbor corroboration",
+    "cycle_id": "STB-FM-0006-20261219T172321Z",
+    "scheduled_for_utc": "2026-12-19T17:23:21Z",
+    "title": "STB-FM-0006 view-A signed training",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T165321Z.json",
-    "sha256": "b5b0a9a0634d7d10122fed1ff8fd4369a8b14eb9149abd33e03c8c5abab17d7b"
+    "path": "research/cycles/STB-FM-0006-20261219T172321Z.json",
+    "sha256": "7b919550675268b358f630b744305fcbdbf8b7e7df303d097b9ab51e57e2bb54"
   },
   "cycles": [
     {
@@ -1251,6 +1251,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T165321Z.json",
       "sha256": "b5b0a9a0634d7d10122fed1ff8fd4369a8b14eb9149abd33e03c8c5abab17d7b"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T172321Z",
+      "scheduled_for_utc": "2026-12-19T17:23:21Z",
+      "title": "STB-FM-0006 view-A signed training",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T172321Z.json",
+      "sha256": "7b919550675268b358f630b744305fcbdbf8b7e7df303d097b9ab51e57e2bb54"
     }
   ],
   "historical_anchors": {
@@ -2443,6 +2451,18 @@
       "size_bytes": 118562,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-signed-neighbor-guard-20261219/SHA256SUMS",
       "manifest_sha256": "ffb9f68b367487a02278b48bfde61227cb717dcab4c591b1480ea65f124889b1",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 view-A signed training",
+      "related_cycle_id": "STB-FM-0006-20261219T172321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-view-a-signed-training-20261219.zip",
+      "sha256": "b5c436481ca4159b933173738937d9a8ae63eaa6ee55e9933bc39ee9e55e4f58",
+      "size_bytes": 120567,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-view-a-signed-training-20261219/SHA256SUMS",
+      "manifest_sha256": "b0097f86fe16a23e5312c65f364f92df529e8c720adade5aba9a8f14253b281b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

@@ -110,6 +110,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006 signed sparse drift doses](research/artifacts/stb-fm-0006-letter-signed-dose-drift-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-signed-dose-drift-20261219.zip)): measured research evidence.
 - [STB-FM-0006 paired drift outcomes](research/artifacts/stb-fm-0006-letter-paired-drift-flows-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-paired-drift-flows-20261219.zip)): measured research evidence.
 - [STB-FM-0006 signed-neighbor corroboration](research/artifacts/stb-fm-0006-letter-signed-neighbor-guard-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-signed-neighbor-guard-20261219.zip)): measured research evidence.
+- [STB-FM-0006 view-A signed training](research/artifacts/stb-fm-0006-letter-view-a-signed-training-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-view-a-signed-training-20261219.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

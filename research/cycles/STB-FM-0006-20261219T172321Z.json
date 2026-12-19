@@ -1,0 +1,59 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T172321Z",
+  "scheduled_for_utc": "2026-12-19T17:23:21Z",
+  "title": "STB-FM-0006 view-A signed training",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T17:26:00.544166+00:00",
+  "result": "Matched 48-tree fits with same training counts yield a clean/shift robustness tradeoff. Defaults unchanged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "rows_each": 38775,
+    "trees_each": 48,
+    "dev_nominal_targets": 1824,
+    "order": [
+      "-2",
+      "0",
+      "+2"
+    ],
+    "clean_control_correct_wrong": [
+      [
+        2306,
+        207
+      ],
+      [
+        2903,
+        120
+      ],
+      [
+        2343,
+        201
+      ]
+    ],
+    "signed_training_correct_wrong": [
+      [
+        2538,
+        209
+      ],
+      [
+        2865,
+        163
+      ],
+      [
+        2555,
+        182
+      ]
+    ]
+  },
+  "evidence_report_sha256": "a7b935dd9ae0064bdce76254823281edadac1cd2ee60b97c727d72f880196135",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
