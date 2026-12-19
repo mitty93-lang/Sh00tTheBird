@@ -1,0 +1,81 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T015321Z",
+  "scheduled_for_utc": "2026-12-19T01:53:21Z",
+  "title": "STB-FM-0006: Letter Per-Label Singleton Floors",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T01:53:33.015447+00:00",
+  "result": "Per-label development score floors added errors against global singleton controls in each reported held regime; no promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "label": [
+        689,
+        8
+      ],
+      "global": [
+        688,
+        4
+      ],
+      "harmonic": [
+        720,
+        3
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "label": [
+        3021,
+        22
+      ],
+      "global": [
+        3019,
+        16
+      ],
+      "harmonic": [
+        3122,
+        14
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "label": [
+        1773,
+        17
+      ],
+      "global": [
+        1773,
+        12
+      ],
+      "harmonic": [
+        1841,
+        9
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 66,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "57252f34ad0378194dfccfa8f726cc62a4f4ac4101d37f80cd9d37fed4e68b61",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
