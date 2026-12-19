@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 143,
+  "cycle_count": 144,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T105321Z",
-    "scheduled_for_utc": "2026-12-19T10:53:21Z",
-    "title": "STB-FM-0006: Tree-Supported Letter Abstention Recovery",
+    "cycle_id": "STB-FM-0006-20261219T112321Z",
+    "scheduled_for_utc": "2026-12-19T11:23:21Z",
+    "title": "STB-FM-0006: Letter Recovery Burst Stress",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T105321Z.json",
-    "sha256": "c27a29df28d03b2db701e28480ac73570c0266c5d013476df36a374ed4599e52"
+    "path": "research/cycles/STB-FM-0006-20261219T112321Z.json",
+    "sha256": "3bd8e4bba50db7250a97c6de96675755d8361201fbedebd53d4f36261c3266b6"
   },
   "cycles": [
     {
@@ -1155,6 +1155,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T105321Z.json",
       "sha256": "c27a29df28d03b2db701e28480ac73570c0266c5d013476df36a374ed4599e52"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T112321Z",
+      "scheduled_for_utc": "2026-12-19T11:23:21Z",
+      "title": "STB-FM-0006: Letter Recovery Burst Stress",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T112321Z.json",
+      "sha256": "3bd8e4bba50db7250a97c6de96675755d8361201fbedebd53d4f36261c3266b6"
     }
   ],
   "historical_anchors": {
@@ -2203,6 +2211,18 @@
       "size_bytes": 78732,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-tree-spline-recovery-20261219/SHA256SUMS",
       "manifest_sha256": "08755e400ce4bb44ff2d0cc53b71a6ea0031ec94e7186757ae8d21730332ead0",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Recovery Burst Stress",
+      "related_cycle_id": "STB-FM-0006-20261219T112321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-burst-stress-20261219.zip",
+      "sha256": "27a8050b83a50fa38bfc71f64681c1f201555d617719094b9ac0c4cf86068337",
+      "size_bytes": 82495,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-burst-stress-20261219/SHA256SUMS",
+      "manifest_sha256": "5b2ea90aad77343e123ccd93ad48cd494485cc276c4c6d1a9d8f0cda8e374c5c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

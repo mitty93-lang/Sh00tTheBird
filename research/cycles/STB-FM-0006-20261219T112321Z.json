@@ -1,0 +1,70 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T112321Z",
+  "scheduled_for_utc": "2026-12-19T11:23:21Z",
+  "title": "STB-FM-0006: Letter Recovery Burst Stress",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T11:24:40.704528+00:00",
+  "result": "Nine new synthetic timing-perturbation cells preserved all older results. Tree-supported recovery yielded 2–14 correct added predictions per cell with zero added errors or mispairs. No defaults changed.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "new_cells": 9,
+    "prior_cells": 54,
+    "dense_burst_additions": {
+      "stagger": [
+        2,
+        0
+      ],
+      "pulse": [
+        5,
+        0
+      ],
+      "bipolar": [
+        6,
+        0
+      ]
+    },
+    "clean_burst_additions": {
+      "stagger": [
+        10,
+        0
+      ],
+      "pulse": [
+        11,
+        0
+      ],
+      "bipolar": [
+        14,
+        0
+      ]
+    },
+    "mild_burst_additions": {
+      "stagger": [
+        7,
+        0
+      ],
+      "pulse": [
+        7,
+        0
+      ],
+      "bipolar": [
+        10,
+        0
+      ]
+    },
+    "tests": 101
+  },
+  "evidence_report_sha256": "899e25e887d4e582a0d624a2149011010825dc7eef25467f64addd3ff54b4811",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
