@@ -1,0 +1,60 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T195321Z",
+  "scheduled_for_utc": "2026-12-19T19:53:21Z",
+  "title": "STB-FM-0006 two-view routing transfer",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T19:55:47.413584+00:00",
+  "result": "Frozen view-A route partly transfers to same-ID two-view pooling at strong drift, but clean pooling regresses; no promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "paired_roster_counts": [
+      3597,
+      1213,
+      2471
+    ],
+    "dose_order": [
+      "-2",
+      "0",
+      "+2"
+    ],
+    "base_full_correct_wrong": [
+      [
+        2805,
+        24
+      ],
+      [
+        3014,
+        19
+      ],
+      [
+        2826,
+        18
+      ]
+    ],
+    "routed_full_correct_wrong": [
+      [
+        2819,
+        23
+      ],
+      [
+        3009,
+        21
+      ],
+      [
+        2838,
+        18
+      ]
+    ]
+  },
+  "evidence_report_sha256": "efe6936e4e0c484b1c8a34df1d7f05843ce39ba4f753a24d2aa344c652673de4",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

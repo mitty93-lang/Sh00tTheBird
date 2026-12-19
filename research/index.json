@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 160,
+  "cycle_count": 161,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T192321Z",
-    "scheduled_for_utc": "2026-12-19T19:23:21Z",
-    "title": "STB-FM-0006 class-routed specialist mixture",
+    "cycle_id": "STB-FM-0006-20261219T195321Z",
+    "scheduled_for_utc": "2026-12-19T19:53:21Z",
+    "title": "STB-FM-0006 two-view routing transfer",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T192321Z.json",
-    "sha256": "5bf9511bbf772c2a6aa053f6d5d9b31bb1fd7056c83d5e04bffb9111b268e8ec"
+    "path": "research/cycles/STB-FM-0006-20261219T195321Z.json",
+    "sha256": "2576b2dea834a711e5dd9ab4aca07670bd40de5fce5318a9ac70515676c24a99"
   },
   "cycles": [
     {
@@ -1291,6 +1291,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T192321Z.json",
       "sha256": "5bf9511bbf772c2a6aa053f6d5d9b31bb1fd7056c83d5e04bffb9111b268e8ec"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T195321Z",
+      "scheduled_for_utc": "2026-12-19T19:53:21Z",
+      "title": "STB-FM-0006 two-view routing transfer",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T195321Z.json",
+      "sha256": "2576b2dea834a711e5dd9ab4aca07670bd40de5fce5318a9ac70515676c24a99"
     }
   ],
   "historical_anchors": {
@@ -2543,6 +2551,18 @@
       "size_bytes": 129039,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-class-routed-mixture-20261219/SHA256SUMS",
       "manifest_sha256": "c7ab798cedd9b71e7a4cc2300f63f6e6630aa98bdc08ef6a91145c7fbd8416ac",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 two-view routing transfer",
+      "related_cycle_id": "STB-FM-0006-20261219T195321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-two-view-routing-transfer-20261219.zip",
+      "sha256": "46dc80db7309ac2be0f5b731672611a858986827658a8f373f60853cbf7a54b5",
+      "size_bytes": 131008,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-two-view-routing-transfer-20261219/SHA256SUMS",
+      "manifest_sha256": "7af6e8ca20b8ad535798130d1c2f44ce3cc4fa20f593f1c0db602636132e6347",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
