@@ -93,6 +93,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006: Letter Ordinal Main-Effect Residuals](research/artifacts/stb-fm-0006-letter-main-effects-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-main-effects-20261219.zip)): measured research evidence.
 - [STB-FM-0006: Letter Triangular Main-Effect Kernels](research/artifacts/stb-fm-0006-letter-main-kernels-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-main-kernels-20261219.zip)): measured research evidence.
 - [STB-FM-0006: Letter Cumulative Ordinal Effects](research/artifacts/stb-fm-0006-letter-cumulative-effects-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-cumulative-effects-20261219.zip)): measured research evidence.
+- [STB-FM-0006: Letter Piecewise-Linear Main Effects](research/artifacts/stb-fm-0006-letter-spline-effects-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-spline-effects-20261219.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

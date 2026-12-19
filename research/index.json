@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 138,
+  "cycle_count": 139,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T082321Z",
-    "scheduled_for_utc": "2026-12-19T08:23:21Z",
-    "title": "STB-FM-0006: Letter Cumulative Ordinal Effects",
+    "cycle_id": "STB-FM-0006-20261219T085321Z",
+    "scheduled_for_utc": "2026-12-19T08:53:21Z",
+    "title": "STB-FM-0006: Letter Piecewise-Linear Main Effects",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T082321Z.json",
-    "sha256": "c546bb09c697502f86484fd71ffbf4099e184571168af1e3ef85b8015397d4fd"
+    "path": "research/cycles/STB-FM-0006-20261219T085321Z.json",
+    "sha256": "38d8e26b7de2946b7617b5c85ef3900d3ea50d273ef7fbf8ee542c5697ed2e33"
   },
   "cycles": [
     {
@@ -1115,6 +1115,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T082321Z.json",
       "sha256": "c546bb09c697502f86484fd71ffbf4099e184571168af1e3ef85b8015397d4fd"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T085321Z",
+      "scheduled_for_utc": "2026-12-19T08:53:21Z",
+      "title": "STB-FM-0006: Letter Piecewise-Linear Main Effects",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T085321Z.json",
+      "sha256": "38d8e26b7de2946b7617b5c85ef3900d3ea50d273ef7fbf8ee542c5697ed2e33"
     }
   ],
   "historical_anchors": {
@@ -2103,6 +2111,18 @@
       "size_bytes": 71111,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-cumulative-effects-20261219/SHA256SUMS",
       "manifest_sha256": "dfb69423dc74db3ecac42ce68b69510af9da27537648625847a5335f984dc887",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Piecewise-Linear Main Effects",
+      "related_cycle_id": "STB-FM-0006-20261219T085321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-spline-effects-20261219.zip",
+      "sha256": "9b29600595d5c2c160c9e987303f4fc534421aeef645ec4cb27ab456b6a31b78",
+      "size_bytes": 72667,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-spline-effects-20261219/SHA256SUMS",
+      "manifest_sha256": "cf415c134eca3bf36dbf0f3480324d695390a321e64f40a9d3dd77f4ae02618e",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
