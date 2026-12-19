@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 134,
+  "cycle_count": 135,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T062321Z",
-    "scheduled_for_utc": "2026-12-19T06:23:21Z",
-    "title": "STB-FM-0006: Letter Sparse Discriminative Pairs",
+    "cycle_id": "STB-FM-0006-20261219T065321Z",
+    "scheduled_for_utc": "2026-12-19T06:53:21Z",
+    "title": "STB-FM-0006: Letter Multiresolution Discriminative Pairs",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T062321Z.json",
-    "sha256": "f8ba5552abebb0432377ebdda74a111093633b9ab4373736301534e7305eda1e"
+    "path": "research/cycles/STB-FM-0006-20261219T065321Z.json",
+    "sha256": "0628e64bff76738e654c51499bd1e81f030882c876e33b9797c7bd35c63bd195"
   },
   "cycles": [
     {
@@ -1083,6 +1083,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T062321Z.json",
       "sha256": "f8ba5552abebb0432377ebdda74a111093633b9ab4373736301534e7305eda1e"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T065321Z",
+      "scheduled_for_utc": "2026-12-19T06:53:21Z",
+      "title": "STB-FM-0006: Letter Multiresolution Discriminative Pairs",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T065321Z.json",
+      "sha256": "0628e64bff76738e654c51499bd1e81f030882c876e33b9797c7bd35c63bd195"
     }
   ],
   "historical_anchors": {
@@ -2023,6 +2031,18 @@
       "size_bytes": 64827,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-discriminative-pairs-20261219/SHA256SUMS",
       "manifest_sha256": "d459ac49cb37de425a055569a6c3ff8b5e86f68f0fd9c9312405ef94e054138a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Multiresolution Discriminative Pairs",
+      "related_cycle_id": "STB-FM-0006-20261219T065321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-multiresolution-pairs-20261219.zip",
+      "sha256": "cb8fc80493d2b1d2facd9e48e09613147430f2e45229409036b56e12513a6c0a",
+      "size_bytes": 66503,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-multiresolution-pairs-20261219/SHA256SUMS",
+      "manifest_sha256": "0c2d5f04f43fdd76c2e5ec076e3a9286312e4455d3583f45fe6efdbd1f42d64c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
