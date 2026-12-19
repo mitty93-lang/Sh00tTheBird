@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 150,
+  "cycle_count": 151,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T142321Z",
-    "scheduled_for_utc": "2026-12-19T14:23:21Z",
-    "title": "STB-FM-0006: Letter Recovery Cohort Accounting",
+    "cycle_id": "STB-FM-0006-20261219T145321Z",
+    "scheduled_for_utc": "2026-12-19T14:53:21Z",
+    "title": "STB-FM-0006: Two-View Descriptor Drift",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T142321Z.json",
-    "sha256": "ad3fa135fa78dcba468bba2926cb85b2b80b2b2826b8707d65a00cbb45d6410f"
+    "path": "research/cycles/STB-FM-0006-20261219T145321Z.json",
+    "sha256": "87f310cc3608614b629ecaa1614edd4256426a447ee148caa801d82f4126979d"
   },
   "cycles": [
     {
@@ -1211,6 +1211,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T142321Z.json",
       "sha256": "ad3fa135fa78dcba468bba2926cb85b2b80b2b2826b8707d65a00cbb45d6410f"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T145321Z",
+      "scheduled_for_utc": "2026-12-19T14:53:21Z",
+      "title": "STB-FM-0006: Two-View Descriptor Drift",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T145321Z.json",
+      "sha256": "87f310cc3608614b629ecaa1614edd4256426a447ee148caa801d82f4126979d"
     }
   ],
   "historical_anchors": {
@@ -2343,6 +2351,18 @@
       "size_bytes": 98191,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-recovery-cohorts-20261219/SHA256SUMS",
       "manifest_sha256": "928f7be6b8b58af007a2a3fea501a7640c61a99d0823765f09ef05a84b7ae676",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Two-View Descriptor Drift",
+      "related_cycle_id": "STB-FM-0006-20261219T145321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-two-view-drift-20261219.zip",
+      "sha256": "e16ba94aefb68c1dd1a81f82191591195a050cfae56dfe2da48982536aeb93c2",
+      "size_bytes": 102754,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-two-view-drift-20261219/SHA256SUMS",
+      "manifest_sha256": "4208cb916e9d598f40f8b08ff46148a83fd5d056d8fd689a187e84bffab3119f",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

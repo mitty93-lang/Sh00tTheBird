@@ -1,0 +1,70 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T145321Z",
+  "scheduled_for_utc": "2026-12-19T14:53:21Z",
+  "title": "STB-FM-0006: Two-View Descriptor Drift",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T14:54:08.657100+00:00",
+  "result": "Nine new correlated source/merged drift cells preserved all 72 controls. Sparse-down drift introduced incorrect recoveries when both specialists also saw drift. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "prior_cells": 72,
+    "new_cells": 9,
+    "sparse_down_additions": {
+      "clean": [
+        16,
+        2
+      ],
+      "dense": [
+        6,
+        1
+      ],
+      "mild": [
+        8,
+        1
+      ]
+    },
+    "alternate_additions": {
+      "clean": [
+        16,
+        0
+      ],
+      "dense": [
+        5,
+        0
+      ],
+      "mild": [
+        13,
+        0
+      ]
+    },
+    "paired_additions": {
+      "clean": [
+        12,
+        0
+      ],
+      "dense": [
+        3,
+        0
+      ],
+      "mild": [
+        8,
+        0
+      ]
+    },
+    "tests": 111
+  },
+  "evidence_report_sha256": "e2afcd054bcf0fb0dd97b742047fb354ca0451a748c4afec896d4270252fc258",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
