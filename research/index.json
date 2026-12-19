@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 126,
+  "cycle_count": 127,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T022321Z",
-    "scheduled_for_utc": "2026-12-19T02:23:21Z",
-    "title": "STB-FM-0006: Letter Ordinal Descriptor Tables",
+    "cycle_id": "STB-FM-0006-20261219T025321Z",
+    "scheduled_for_utc": "2026-12-19T02:53:21Z",
+    "title": "STB-FM-0006: Letter Adjacent-Pair Descriptor Tables",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T022321Z.json",
-    "sha256": "6c684aa36ea4d62f0a4789aff50f0d2fcba32a3a16d72e53f12324b398b26db8"
+    "path": "research/cycles/STB-FM-0006-20261219T025321Z.json",
+    "sha256": "6d2882a7af73e627293138d337d459e960a44b2813fe99a309d9b5202018bf32"
   },
   "cycles": [
     {
@@ -1019,6 +1019,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T022321Z.json",
       "sha256": "6c684aa36ea4d62f0a4789aff50f0d2fcba32a3a16d72e53f12324b398b26db8"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T025321Z",
+      "scheduled_for_utc": "2026-12-19T02:53:21Z",
+      "title": "STB-FM-0006: Letter Adjacent-Pair Descriptor Tables",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T025321Z.json",
+      "sha256": "6d2882a7af73e627293138d337d459e960a44b2813fe99a309d9b5202018bf32"
     }
   ],
   "historical_anchors": {
@@ -1863,6 +1871,18 @@
       "size_bytes": 52304,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-ordinal-nb-20261219/SHA256SUMS",
       "manifest_sha256": "d4b0450f18ab7ebf1d7fb31eca8899a003d793a8f67c8054fd45880fb59ed2b9",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Adjacent-Pair Descriptor Tables",
+      "related_cycle_id": "STB-FM-0006-20261219T025321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-paired-nb-20261219.zip",
+      "sha256": "a5b61b059e68b2be8ded257884d01010e22ce999314968992298b06d41edda06",
+      "size_bytes": 53776,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-paired-nb-20261219/SHA256SUMS",
+      "manifest_sha256": "d25d399f8f4adf274a29553f8ffeff76a5caabd6b82ba3cf4dec83a1571bd441",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

@@ -81,6 +81,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006: Letter Singleton Set Intersection](research/artifacts/stb-fm-0006-letter-singleton-intersection-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-singleton-intersection-20261219.zip)): measured research evidence.
 - [STB-FM-0006: Letter Per-Label Singleton Floors](research/artifacts/stb-fm-0006-letter-per-label-sets-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-per-label-sets-20261219.zip)): measured research evidence.
 - [STB-FM-0006: Letter Ordinal Descriptor Tables](research/artifacts/stb-fm-0006-letter-ordinal-nb-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-ordinal-nb-20261219.zip)): measured research evidence.
+- [STB-FM-0006: Letter Adjacent-Pair Descriptor Tables](research/artifacts/stb-fm-0006-letter-paired-nb-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-paired-nb-20261219.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

@@ -1,0 +1,81 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T025321Z",
+  "scheduled_for_utc": "2026-12-19T02:53:21Z",
+  "title": "STB-FM-0006: Letter Adjacent-Pair Descriptor Tables",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T02:53:33.017907+00:00",
+  "result": "Adjacent descriptor tables improved against independent ordinal NB across all reported held slices; did not match weighted trees or harmonic confirmation. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "pair": [
+        587,
+        141
+      ],
+      "ordinal": [
+        552,
+        156
+      ],
+      "harmonic": [
+        720,
+        3
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "pair": [
+        2546,
+        578
+      ],
+      "ordinal": [
+        2414,
+        700
+      ],
+      "harmonic": [
+        3122,
+        14
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "pair": [
+        1494,
+        348
+      ],
+      "ordinal": [
+        1424,
+        418
+      ],
+      "harmonic": [
+        1841,
+        9
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 70,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "1637975dee5c1a5811795d175a5d6a37a76597cd5f739759f136ff9424494ce5",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
