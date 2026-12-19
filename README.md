@@ -117,6 +117,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006 class-routed specialist mixture](research/artifacts/stb-fm-0006-letter-class-routed-mixture-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-class-routed-mixture-20261219.zip)): measured research evidence.
 - [STB-FM-0006 two-view routing transfer](research/artifacts/stb-fm-0006-letter-two-view-routing-transfer-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-two-view-routing-transfer-20261219.zip)): measured research evidence.
 - [STB-FM-0006 view-B corroborated rescue](research/artifacts/stb-fm-0006-letter-view-b-abstention-rescue-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-view-b-abstention-rescue-20261219.zip)): measured research evidence.
+- [STB-FM-0006 cellwise rescue acceptance](research/artifacts/stb-fm-0006-letter-cellwise-rescue-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-cellwise-rescue-20261219.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

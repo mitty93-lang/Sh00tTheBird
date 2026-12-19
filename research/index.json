@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 162,
+  "cycle_count": 163,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T202321Z",
-    "scheduled_for_utc": "2026-12-19T20:23:21Z",
-    "title": "STB-FM-0006 view-B corroborated rescue",
+    "cycle_id": "STB-FM-0006-20261219T205321Z",
+    "scheduled_for_utc": "2026-12-19T20:53:21Z",
+    "title": "STB-FM-0006 cellwise rescue acceptance",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T202321Z.json",
-    "sha256": "dbff62f89750ba6d564ba7b8dab931cdf088d275b6ce6d1dd19eae8b863ac640"
+    "path": "research/cycles/STB-FM-0006-20261219T205321Z.json",
+    "sha256": "9e6a9441faaaf57981a813f67bf8880eb67ed332f90170a8ba175494492a446c"
   },
   "cycles": [
     {
@@ -1307,6 +1307,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T202321Z.json",
       "sha256": "dbff62f89750ba6d564ba7b8dab931cdf088d275b6ce6d1dd19eae8b863ac640"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T205321Z",
+      "scheduled_for_utc": "2026-12-19T20:53:21Z",
+      "title": "STB-FM-0006 cellwise rescue acceptance",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T205321Z.json",
+      "sha256": "9e6a9441faaaf57981a813f67bf8880eb67ed332f90170a8ba175494492a446c"
     }
   ],
   "historical_anchors": {
@@ -2583,6 +2591,18 @@
       "size_bytes": 132493,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-view-b-abstention-rescue-20261219/SHA256SUMS",
       "manifest_sha256": "5be1e462b1957e29d1a7e0889a0e4186009f4c3cca6488bb03ea1cd190355f75",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 cellwise rescue acceptance",
+      "related_cycle_id": "STB-FM-0006-20261219T205321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-cellwise-rescue-20261219.zip",
+      "sha256": "4b6dedc2b454ba089e81b526a8385ac5d366bb824e6fde76663be38f59c7923c",
+      "size_bytes": 133483,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-cellwise-rescue-20261219/SHA256SUMS",
+      "manifest_sha256": "96169de9d600e642428196c81faee6cc95504272501e892bd2cbd974d32a3b7b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
