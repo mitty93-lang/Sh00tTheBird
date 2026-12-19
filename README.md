@@ -77,6 +77,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006: Letter Reciprocal-Rank Fusion](research/artifacts/stb-fm-0006-letter-rank-pool-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-rank-pool-20261218.zip)): measured research evidence.
 - [STB-FM-0006: Letter Cross-Model Confirmation](research/artifacts/stb-fm-0006-letter-cross-confirm-20261218/README.md) ([download](research/artifacts/stb-fm-0006-letter-cross-confirm-20261218.zip)): measured research evidence.
 - [STB-FM-0006: Letter Harmonic Cross-Confirmation](research/artifacts/stb-fm-0006-letter-harmonic-confirm-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-harmonic-confirm-20261219.zip)): measured research evidence.
+- [STB-FM-0006: Letter Geometric Cross-Confirmation](research/artifacts/stb-fm-0006-letter-geometric-confirm-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-geometric-confirm-20261219.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
