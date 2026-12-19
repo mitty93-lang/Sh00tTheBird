@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 166,
+  "cycle_count": 167,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T222321Z",
-    "scheduled_for_utc": "2026-12-19T22:23:21Z",
-    "title": "STB-FM-0006 view-B-only rescue ranking",
+    "cycle_id": "STB-FM-0006-20261219T225321Z",
+    "scheduled_for_utc": "2026-12-19T22:53:21Z",
+    "title": "STB-FM-0006 geometric source-margin ranking",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T222321Z.json",
-    "sha256": "2049e7abe4548d43259062b5a4f76ce4841036e34e65014cbf8fc116d7865f47"
+    "path": "research/cycles/STB-FM-0006-20261219T225321Z.json",
+    "sha256": "59b80e01a5a17ea954724a68d9e1cb2f6de3d1fb0ff94b0a142e500406abc35a"
   },
   "cycles": [
     {
@@ -1339,6 +1339,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T222321Z.json",
       "sha256": "2049e7abe4548d43259062b5a4f76ce4841036e34e65014cbf8fc116d7865f47"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T225321Z",
+      "scheduled_for_utc": "2026-12-19T22:53:21Z",
+      "title": "STB-FM-0006 geometric source-margin ranking",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T225321Z.json",
+      "sha256": "59b80e01a5a17ea954724a68d9e1cb2f6de3d1fb0ff94b0a142e500406abc35a"
     }
   ],
   "historical_anchors": {
@@ -2663,6 +2671,18 @@
       "size_bytes": 138067,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-view-b-only-ranking-20261219/SHA256SUMS",
       "manifest_sha256": "c04dd2bd405a84fcecf98c1d79cbcce1d5b78e5363a7218a54c87ed1179c4a79",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 geometric source-margin ranking",
+      "related_cycle_id": "STB-FM-0006-20261219T225321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-geometric-source-rank-20261219.zip",
+      "sha256": "065bb937a4e1e9769a1b16cb7c94e2a77a5c22e1062db17ccf4636941ae64018",
+      "size_bytes": 138884,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-geometric-source-rank-20261219/SHA256SUMS",
+      "manifest_sha256": "b54a41413f56af3172ff26cea6cfa3586bb1c7f43053e4be66d84a68b4aa527b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
