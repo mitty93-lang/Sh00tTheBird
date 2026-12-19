@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 128,
+  "cycle_count": 129,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T032321Z",
-    "scheduled_for_utc": "2026-12-19T03:23:21Z",
-    "title": "STB-FM-0006: Letter Training-Only Descriptor Pairing",
+    "cycle_id": "STB-FM-0006-20261219T035321Z",
+    "scheduled_for_utc": "2026-12-19T03:53:21Z",
+    "title": "STB-FM-0006: Exact Letter Descriptor Pair Matching",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T032321Z.json",
-    "sha256": "9e99f2f2ad6478d095369862a78ad0a56873b790ce34f41fea7dc106a895ef94"
+    "path": "research/cycles/STB-FM-0006-20261219T035321Z.json",
+    "sha256": "b732ae71e4768236ac043709b98c585a0ec6b856663bf4fe09056f00384058c5"
   },
   "cycles": [
     {
@@ -1035,6 +1035,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T032321Z.json",
       "sha256": "9e99f2f2ad6478d095369862a78ad0a56873b790ce34f41fea7dc106a895ef94"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T035321Z",
+      "scheduled_for_utc": "2026-12-19T03:53:21Z",
+      "title": "STB-FM-0006: Exact Letter Descriptor Pair Matching",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T035321Z.json",
+      "sha256": "b732ae71e4768236ac043709b98c585a0ec6b856663bf4fe09056f00384058c5"
     }
   ],
   "historical_anchors": {
@@ -1903,6 +1911,18 @@
       "size_bytes": 55542,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-trained-pairs-20261219/SHA256SUMS",
       "manifest_sha256": "d0128cc0d8d04899fb638e617b8b75216a6d8e0dae787d67fdf82d74e29a72d7",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Exact Letter Descriptor Pair Matching",
+      "related_cycle_id": "STB-FM-0006-20261219T035321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-optimal-pairs-20261219.zip",
+      "sha256": "59197c2237ae02ef7ec220b5594c4b0d6ccd60845e9d98b0aa06dccb2ef47c43",
+      "size_bytes": 57186,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-optimal-pairs-20261219/SHA256SUMS",
+      "manifest_sha256": "cd5e9dfffa61f870415a425e6822b8811975c0bbb01682e83b0d460c7caed389",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

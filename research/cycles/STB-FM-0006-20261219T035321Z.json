@@ -1,0 +1,81 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T035321Z",
+  "scheduled_for_utc": "2026-12-19T03:53:21Z",
+  "title": "STB-FM-0006: Exact Letter Descriptor Pair Matching",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T03:53:33.708526+00:00",
+  "result": "Exact training association matching added correct answers and errors relative to greedy; no weighted or harmonic baseline promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "exact": [
+        594,
+        121
+      ],
+      "greedy": [
+        593,
+        119
+      ],
+      "harmonic": [
+        720,
+        3
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "exact": [
+        2653,
+        540
+      ],
+      "greedy": [
+        2587,
+        525
+      ],
+      "harmonic": [
+        3122,
+        14
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "exact": [
+        1557,
+        323
+      ],
+      "greedy": [
+        1510,
+        307
+      ],
+      "harmonic": [
+        1841,
+        9
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 73,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "7670fca3b728f78cb3005181d06392b653d45397456c616233d37acb2d0aca17",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
