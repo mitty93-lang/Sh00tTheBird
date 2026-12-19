@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 137,
+  "cycle_count": 138,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T075321Z",
-    "scheduled_for_utc": "2026-12-19T07:53:21Z",
-    "title": "STB-FM-0006: Letter Triangular Main-Effect Kernels",
+    "cycle_id": "STB-FM-0006-20261219T082321Z",
+    "scheduled_for_utc": "2026-12-19T08:23:21Z",
+    "title": "STB-FM-0006: Letter Cumulative Ordinal Effects",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T075321Z.json",
-    "sha256": "ee49dbe1f1d4aaa618165c79435adc040840ff47ff43d8e23275b4c6d278a302"
+    "path": "research/cycles/STB-FM-0006-20261219T082321Z.json",
+    "sha256": "c546bb09c697502f86484fd71ffbf4099e184571168af1e3ef85b8015397d4fd"
   },
   "cycles": [
     {
@@ -1107,6 +1107,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T075321Z.json",
       "sha256": "ee49dbe1f1d4aaa618165c79435adc040840ff47ff43d8e23275b4c6d278a302"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T082321Z",
+      "scheduled_for_utc": "2026-12-19T08:23:21Z",
+      "title": "STB-FM-0006: Letter Cumulative Ordinal Effects",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T082321Z.json",
+      "sha256": "c546bb09c697502f86484fd71ffbf4099e184571168af1e3ef85b8015397d4fd"
     }
   ],
   "historical_anchors": {
@@ -2083,6 +2091,18 @@
       "size_bytes": 69635,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-main-kernels-20261219/SHA256SUMS",
       "manifest_sha256": "28de2f8c97358d86ed0180b0331a6fafab8fcc6ecfbb8454e59b67a8fbebe84d",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Cumulative Ordinal Effects",
+      "related_cycle_id": "STB-FM-0006-20261219T082321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-cumulative-effects-20261219.zip",
+      "sha256": "fc58f50bbc9364ffb2b68a7a28f3a9a39dd353bd5e5e9066f3f9205cddb85803",
+      "size_bytes": 71111,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-cumulative-effects-20261219/SHA256SUMS",
+      "manifest_sha256": "dfb69423dc74db3ecac42ce68b69510af9da27537648625847a5335f984dc887",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

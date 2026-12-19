@@ -1,0 +1,93 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T082321Z",
+  "scheduled_for_utc": "2026-12-19T08:23:21Z",
+  "title": "STB-FM-0006: Letter Cumulative Ordinal Effects",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T08:23:48.164764+00:00",
+  "result": "Cumulative ordinal threshold features underperformed the fixed main-effect kernels on matched held data. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "cumulative": [
+        614,
+        101
+      ],
+      "kernel": [
+        618,
+        84
+      ],
+      "main": [
+        620,
+        92
+      ],
+      "harmonic": [
+        720,
+        3
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "cumulative": [
+        2703,
+        400
+      ],
+      "kernel": [
+        2731,
+        342
+      ],
+      "main": [
+        2744,
+        343
+      ],
+      "harmonic": [
+        3122,
+        14
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "cumulative": [
+        1604,
+        236
+      ],
+      "kernel": [
+        1615,
+        199
+      ],
+      "main": [
+        1613,
+        195
+      ],
+      "harmonic": [
+        1841,
+        9
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 91,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "086f7f9cd1f36e468e39f39806812d5bbffaccec02423285db265be9e686ac54",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
