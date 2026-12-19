@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 154,
+  "cycle_count": 155,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T162321Z",
-    "scheduled_for_utc": "2026-12-19T16:23:21Z",
-    "title": "STB-FM-0006 paired drift outcomes",
+    "cycle_id": "STB-FM-0006-20261219T165321Z",
+    "scheduled_for_utc": "2026-12-19T16:53:21Z",
+    "title": "STB-FM-0006 signed-neighbor corroboration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T162321Z.json",
-    "sha256": "69654d6247489afa1d83c2e29c58731b42926e22624c766e6e893fd0755c4c10"
+    "path": "research/cycles/STB-FM-0006-20261219T165321Z.json",
+    "sha256": "b5b0a9a0634d7d10122fed1ff8fd4369a8b14eb9149abd33e03c8c5abab17d7b"
   },
   "cycles": [
     {
@@ -1243,6 +1243,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T162321Z.json",
       "sha256": "69654d6247489afa1d83c2e29c58731b42926e22624c766e6e893fd0755c4c10"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T165321Z",
+      "scheduled_for_utc": "2026-12-19T16:53:21Z",
+      "title": "STB-FM-0006 signed-neighbor corroboration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T165321Z.json",
+      "sha256": "b5b0a9a0634d7d10122fed1ff8fd4369a8b14eb9149abd33e03c8c5abab17d7b"
     }
   ],
   "historical_anchors": {
@@ -2423,6 +2431,18 @@
       "size_bytes": 117069,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-paired-drift-flows-20261219/SHA256SUMS",
       "manifest_sha256": "5ebed636a5bd1d44eec18884ab7227c0c65029bc328f2fc1adde06fcd2104349",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 signed-neighbor corroboration",
+      "related_cycle_id": "STB-FM-0006-20261219T165321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-signed-neighbor-guard-20261219.zip",
+      "sha256": "742a221c963c1c2e092cb69ba48927e1acb6c08a5860b76359f9c6c05874ef8c",
+      "size_bytes": 118562,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-signed-neighbor-guard-20261219/SHA256SUMS",
+      "manifest_sha256": "ffb9f68b367487a02278b48bfde61227cb717dcab4c591b1480ea65f124889b1",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

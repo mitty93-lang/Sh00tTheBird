@@ -1,0 +1,53 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T165321Z",
+  "scheduled_for_utc": "2026-12-19T16:53:21Z",
+  "title": "STB-FM-0006 signed-neighbor corroboration",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T16:56:07.717362+00:00",
+  "result": "A development-calibrated signed-neighbor guard removed correct recoveries but preserved errors in all sparse-down cells. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_cells": 18,
+    "development_candidates": 27,
+    "cutoff": 0.2968551452300372,
+    "prior_sparse_down": [
+      [
+        16,
+        2
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "guard_sparse_down": [
+      [
+        14,
+        2
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ]
+  },
+  "evidence_report_sha256": "be7694896899151737d9b6feab5dc019fffff869827c691c19e3c8e4d6cb160f",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
