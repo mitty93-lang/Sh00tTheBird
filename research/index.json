@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 129,
+  "cycle_count": 130,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T035321Z",
-    "scheduled_for_utc": "2026-12-19T03:53:21Z",
-    "title": "STB-FM-0006: Exact Letter Descriptor Pair Matching",
+    "cycle_id": "STB-FM-0006-20261219T042321Z",
+    "scheduled_for_utc": "2026-12-19T04:23:21Z",
+    "title": "STB-FM-0006: Letter Training-Only Descriptor Smoothing",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T035321Z.json",
-    "sha256": "b732ae71e4768236ac043709b98c585a0ec6b856663bf4fe09056f00384058c5"
+    "path": "research/cycles/STB-FM-0006-20261219T042321Z.json",
+    "sha256": "cc047a563c4f7a12ba5c6c8e64e7b1898a7d358f56c35ce23a2b21f176bb6a99"
   },
   "cycles": [
     {
@@ -1043,6 +1043,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T035321Z.json",
       "sha256": "b732ae71e4768236ac043709b98c585a0ec6b856663bf4fe09056f00384058c5"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T042321Z",
+      "scheduled_for_utc": "2026-12-19T04:23:21Z",
+      "title": "STB-FM-0006: Letter Training-Only Descriptor Smoothing",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T042321Z.json",
+      "sha256": "cc047a563c4f7a12ba5c6c8e64e7b1898a7d358f56c35ce23a2b21f176bb6a99"
     }
   ],
   "historical_anchors": {
@@ -1923,6 +1931,18 @@
       "size_bytes": 57186,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-optimal-pairs-20261219/SHA256SUMS",
       "manifest_sha256": "cd5e9dfffa61f870415a425e6822b8811975c0bbb01682e83b0d460c7caed389",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Training-Only Descriptor Smoothing",
+      "related_cycle_id": "STB-FM-0006-20261219T042321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-smooth-pairs-20261219.zip",
+      "sha256": "55b965d2b6d7d0f6ec08feea7970cc0cff428c503d6b33c9ba82c060574b52ae",
+      "size_bytes": 58555,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-smooth-pairs-20261219/SHA256SUMS",
+      "manifest_sha256": "c6ce6460785a6286336e026822880a4003d93dc8f121fce745f45f6c8f064931",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
