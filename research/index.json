@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 130,
+  "cycle_count": 131,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T042321Z",
-    "scheduled_for_utc": "2026-12-19T04:23:21Z",
-    "title": "STB-FM-0006: Letter Training-Only Descriptor Smoothing",
+    "cycle_id": "STB-FM-0006-20261219T045321Z",
+    "scheduled_for_utc": "2026-12-19T04:53:21Z",
+    "title": "STB-FM-0006: Letter Descriptor Marginal Backoff",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T042321Z.json",
-    "sha256": "cc047a563c4f7a12ba5c6c8e64e7b1898a7d358f56c35ce23a2b21f176bb6a99"
+    "path": "research/cycles/STB-FM-0006-20261219T045321Z.json",
+    "sha256": "e2398b18fbcf468c945e0e0ea08117eb6146a692ae83ac4ad419daf23684cf01"
   },
   "cycles": [
     {
@@ -1051,6 +1051,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T042321Z.json",
       "sha256": "cc047a563c4f7a12ba5c6c8e64e7b1898a7d358f56c35ce23a2b21f176bb6a99"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T045321Z",
+      "scheduled_for_utc": "2026-12-19T04:53:21Z",
+      "title": "STB-FM-0006: Letter Descriptor Marginal Backoff",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T045321Z.json",
+      "sha256": "e2398b18fbcf468c945e0e0ea08117eb6146a692ae83ac4ad419daf23684cf01"
     }
   ],
   "historical_anchors": {
@@ -1943,6 +1951,18 @@
       "size_bytes": 58555,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-smooth-pairs-20261219/SHA256SUMS",
       "manifest_sha256": "c6ce6460785a6286336e026822880a4003d93dc8f121fce745f45f6c8f064931",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Descriptor Marginal Backoff",
+      "related_cycle_id": "STB-FM-0006-20261219T045321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-marginal-backoff-20261219.zip",
+      "sha256": "b91e0265b27a8fbc372779aecbc13d1caa55cd306369e1c409e22d9cc46fa21a",
+      "size_bytes": 60221,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-marginal-backoff-20261219/SHA256SUMS",
+      "manifest_sha256": "0cdcb23e005db640e0e1cefee129dd25018a5247307ea8a1900e5042e3fc1935",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

@@ -1,0 +1,6 @@
+# STB-FM-0006: Letter Descriptor Marginal Backoff
+Synthicsoft Labs LLC; Adam Joseph Rivers, CEO & Founder.
+
+Fit class-conditional pair tables on training examples, with 32 fixed pseudocounts distributed according to each class’s smoothed univariate descriptor margins rather than a uniform pseudo-table. Evaluate with a development-only confidence cutoff and unchanged 12,925/2,146/3,597 actual split. All 54 historical comparator cells reproduce exactly. Held correct/wrong: complete: backoff_pairs_nb 2705/404, smooth_pairs_nb 2621/518, optimal_pairs_nb 2653/540, harmonic_confirm 3122/14, weighted_margin 3132/20; dense_dropout: backoff_pairs_nb 620/98, smooth_pairs_nb 596/122, optimal_pairs_nb 594/121, harmonic_confirm 720/3, weighted_margin 720/6; mild_dropout: backoff_pairs_nb 1591/237, smooth_pairs_nb 1538/311, optimal_pairs_nb 1557/323, harmonic_confirm 1841/9, weighted_margin 1851/11. No weights or defaults changed.
+
+Replay with Python, NumPy 2.3.5/scikit-learn 1.8.0: `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B evaluate.py /path/to/uci.zip`. David Slate UCI Letter Recognition CC BY 4.0 (https://archive.ics.uci.edu/dataset/59/letter) is pinned and not bundled. Timing perturbations simulate corpus row offsets.

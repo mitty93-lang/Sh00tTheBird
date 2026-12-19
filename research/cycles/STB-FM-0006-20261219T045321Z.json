@@ -1,0 +1,93 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T045321Z",
+  "scheduled_for_utc": "2026-12-19T04:53:21Z",
+  "title": "STB-FM-0006: Letter Descriptor Marginal Backoff",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T04:53:33.538957+00:00",
+  "result": "Classwise margin-product regularization improved the pair-table model against smoothing and exact uniform tables; weighted/harmonic remain better. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "backoff": [
+        620,
+        98
+      ],
+      "diffused": [
+        596,
+        122
+      ],
+      "exact": [
+        594,
+        121
+      ],
+      "harmonic": [
+        720,
+        3
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "backoff": [
+        2705,
+        404
+      ],
+      "diffused": [
+        2621,
+        518
+      ],
+      "exact": [
+        2653,
+        540
+      ],
+      "harmonic": [
+        3122,
+        14
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "backoff": [
+        1591,
+        237
+      ],
+      "diffused": [
+        1538,
+        311
+      ],
+      "exact": [
+        1557,
+        323
+      ],
+      "harmonic": [
+        1841,
+        9
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 77,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "8a276b41ef75bf288ebc50ec7a06108a031af93c9a19d6391ccc00a2072d6c91",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
