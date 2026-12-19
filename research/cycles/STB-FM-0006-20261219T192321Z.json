@@ -1,0 +1,61 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T192321Z",
+  "scheduled_for_utc": "2026-12-19T19:23:21Z",
+  "title": "STB-FM-0006 class-routed specialist mixture",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T19:24:16.886122+00:00",
+  "result": "Development-only class routes improve correct accepted at five fixed held doses versus repeated-clean specialist, with no increase in wrong accepts. Specialist-level evidence only.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "routes": {
+      "unchanged": 12,
+      "point_three": 3,
+      "point_six": 11
+    },
+    "order": [
+      "-2",
+      "0",
+      "+2"
+    ],
+    "base_correct_wrong": [
+      [
+        2306,
+        207
+      ],
+      [
+        2903,
+        120
+      ],
+      [
+        2343,
+        201
+      ]
+    ],
+    "routed_correct_wrong": [
+      [
+        2365,
+        190
+      ],
+      [
+        2913,
+        120
+      ],
+      [
+        2398,
+        179
+      ]
+    ]
+  },
+  "evidence_report_sha256": "d7a6cab392ba876fa528232e8329c4882c8f86f2e5fab34e271ae29913f2f44a",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

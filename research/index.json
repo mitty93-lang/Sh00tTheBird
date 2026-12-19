@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 159,
+  "cycle_count": 160,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T185321Z",
-    "scheduled_for_utc": "2026-12-19T18:53:21Z",
-    "title": "STB-FM-0006 clean acceptance floor",
+    "cycle_id": "STB-FM-0006-20261219T192321Z",
+    "scheduled_for_utc": "2026-12-19T19:23:21Z",
+    "title": "STB-FM-0006 class-routed specialist mixture",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T185321Z.json",
-    "sha256": "cac1b5e0911ef826232e07920cc3576bac104431f1910ad52d003a203922d5df"
+    "path": "research/cycles/STB-FM-0006-20261219T192321Z.json",
+    "sha256": "5bf9511bbf772c2a6aa053f6d5d9b31bb1fd7056c83d5e04bffb9111b268e8ec"
   },
   "cycles": [
     {
@@ -1283,6 +1283,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T185321Z.json",
       "sha256": "cac1b5e0911ef826232e07920cc3576bac104431f1910ad52d003a203922d5df"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T192321Z",
+      "scheduled_for_utc": "2026-12-19T19:23:21Z",
+      "title": "STB-FM-0006 class-routed specialist mixture",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T192321Z.json",
+      "sha256": "5bf9511bbf772c2a6aa053f6d5d9b31bb1fd7056c83d5e04bffb9111b268e8ec"
     }
   ],
   "historical_anchors": {
@@ -2523,6 +2531,18 @@
       "size_bytes": 126523,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-clean-acceptance-floor-20261219/SHA256SUMS",
       "manifest_sha256": "62389345136b630898a81f394eedf15b4af5cf2d521bc841becc2a8a836db982",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 class-routed specialist mixture",
+      "related_cycle_id": "STB-FM-0006-20261219T192321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-class-routed-mixture-20261219.zip",
+      "sha256": "c4f19f8510e67a3998123fccffd054f58ad65293efcca913b4ac7a1e0652c72f",
+      "size_bytes": 129039,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-class-routed-mixture-20261219/SHA256SUMS",
+      "manifest_sha256": "c7ab798cedd9b71e7a4cc2300f63f6e6630aa98bdc08ef6a91145c7fbd8416ac",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
