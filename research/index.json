@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 157,
+  "cycle_count": 158,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T175321Z",
-    "scheduled_for_utc": "2026-12-19T17:53:21Z",
-    "title": "STB-FM-0006 specialist abstention rescue",
+    "cycle_id": "STB-FM-0006-20261219T182321Z",
+    "scheduled_for_utc": "2026-12-19T18:23:21Z",
+    "title": "STB-FM-0006 robust specialist mixture",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T175321Z.json",
-    "sha256": "149ae8b42623958810a4ddd18883d1a82bfb22d8c34c6e028337ed4cc0915307"
+    "path": "research/cycles/STB-FM-0006-20261219T182321Z.json",
+    "sha256": "e6009657f9c88ad46f1609322768dd91f3d918125d7cdd0a0e0a255556c9a9a8"
   },
   "cycles": [
     {
@@ -1267,6 +1267,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T175321Z.json",
       "sha256": "149ae8b42623958810a4ddd18883d1a82bfb22d8c34c6e028337ed4cc0915307"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T182321Z",
+      "scheduled_for_utc": "2026-12-19T18:23:21Z",
+      "title": "STB-FM-0006 robust specialist mixture",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T182321Z.json",
+      "sha256": "e6009657f9c88ad46f1609322768dd91f3d918125d7cdd0a0e0a255556c9a9a8"
     }
   ],
   "historical_anchors": {
@@ -2483,6 +2491,18 @@
       "size_bytes": 122236,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-specialist-abstention-rescue-20261219/SHA256SUMS",
       "manifest_sha256": "5f8446881da7f2817610b7b769f9509a4bab545110441c9786110eb8a9d8fc13",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 robust specialist mixture",
+      "related_cycle_id": "STB-FM-0006-20261219T182321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-robust-specialist-mixture-20261219.zip",
+      "sha256": "8f37c77413ccbdd8f42431afb0359d05632d4f4593a3f8330a7674b1db37386f",
+      "size_bytes": 124460,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-robust-specialist-mixture-20261219/SHA256SUMS",
+      "manifest_sha256": "9bf2c4eacc7ef87d5d81f10c4cc252351568a1dabd5019e9bfe602c957d87fe5",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

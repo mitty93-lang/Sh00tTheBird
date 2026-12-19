@@ -112,6 +112,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006 signed-neighbor corroboration](research/artifacts/stb-fm-0006-letter-signed-neighbor-guard-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-signed-neighbor-guard-20261219.zip)): measured research evidence.
 - [STB-FM-0006 view-A signed training](research/artifacts/stb-fm-0006-letter-view-a-signed-training-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-view-a-signed-training-20261219.zip)): measured research evidence.
 - [STB-FM-0006 specialist abstention rescue](research/artifacts/stb-fm-0006-letter-specialist-abstention-rescue-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-specialist-abstention-rescue-20261219.zip)): measured research evidence.
+- [STB-FM-0006 robust specialist mixture](research/artifacts/stb-fm-0006-letter-robust-specialist-mixture-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-robust-specialist-mixture-20261219.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

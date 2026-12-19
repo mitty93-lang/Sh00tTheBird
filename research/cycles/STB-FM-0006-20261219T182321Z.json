@@ -1,0 +1,57 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T182321Z",
+  "scheduled_for_utc": "2026-12-19T18:23:21Z",
+  "title": "STB-FM-0006 robust specialist mixture",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T18:24:15.804178+00:00",
+  "result": "Development-selected convex specialist mixture improves strong signed drift, with a clean-error regression. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "signed_weight": 0.9,
+    "order": [
+      "-2",
+      "0",
+      "+2"
+    ],
+    "base_correct_wrong": [
+      [
+        2306,
+        207
+      ],
+      [
+        2903,
+        120
+      ],
+      [
+        2343,
+        201
+      ]
+    ],
+    "mix_correct_wrong": [
+      [
+        2521,
+        196
+      ],
+      [
+        2871,
+        151
+      ],
+      [
+        2529,
+        168
+      ]
+    ]
+  },
+  "evidence_report_sha256": "810876b7726e03d352ade8ac1eed7943e59ffa83cda4ec2c2b82e0e953296ec4",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
