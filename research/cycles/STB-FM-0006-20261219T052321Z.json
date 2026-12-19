@@ -1,0 +1,81 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T052321Z",
+  "scheduled_for_utc": "2026-12-19T05:23:21Z",
+  "title": "STB-FM-0006: Letter Pooled-Joint Backoff",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T05:23:34.677944+00:00",
+  "result": "Mixed class-marginal and pooled-joint backoff had more errors than class-marginal only in all named held regimes. Defaults unchanged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "pooled": [
+        619,
+        99
+      ],
+      "marginal": [
+        620,
+        98
+      ],
+      "harmonic": [
+        720,
+        3
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "pooled": [
+        2717,
+        422
+      ],
+      "marginal": [
+        2705,
+        404
+      ],
+      "harmonic": [
+        3122,
+        14
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "pooled": [
+        1608,
+        248
+      ],
+      "marginal": [
+        1591,
+        237
+      ],
+      "harmonic": [
+        1841,
+        9
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 79,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "2cc8ac3c7df2d82cf8f62ae50eb4891500e80778cce108678293fc3801848eb3",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 131,
+  "cycle_count": 132,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T045321Z",
-    "scheduled_for_utc": "2026-12-19T04:53:21Z",
-    "title": "STB-FM-0006: Letter Descriptor Marginal Backoff",
+    "cycle_id": "STB-FM-0006-20261219T052321Z",
+    "scheduled_for_utc": "2026-12-19T05:23:21Z",
+    "title": "STB-FM-0006: Letter Pooled-Joint Backoff",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T045321Z.json",
-    "sha256": "e2398b18fbcf468c945e0e0ea08117eb6146a692ae83ac4ad419daf23684cf01"
+    "path": "research/cycles/STB-FM-0006-20261219T052321Z.json",
+    "sha256": "f497500770aa598eced87c9e382bc92152a6fac609a63978e4d5f8c4dcca9c5c"
   },
   "cycles": [
     {
@@ -1059,6 +1059,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T045321Z.json",
       "sha256": "e2398b18fbcf468c945e0e0ea08117eb6146a692ae83ac4ad419daf23684cf01"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T052321Z",
+      "scheduled_for_utc": "2026-12-19T05:23:21Z",
+      "title": "STB-FM-0006: Letter Pooled-Joint Backoff",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T052321Z.json",
+      "sha256": "f497500770aa598eced87c9e382bc92152a6fac609a63978e4d5f8c4dcca9c5c"
     }
   ],
   "historical_anchors": {
@@ -1963,6 +1971,18 @@
       "size_bytes": 60221,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-marginal-backoff-20261219/SHA256SUMS",
       "manifest_sha256": "0cdcb23e005db640e0e1cefee129dd25018a5247307ea8a1900e5042e3fc1935",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Pooled-Joint Backoff",
+      "related_cycle_id": "STB-FM-0006-20261219T052321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-pooled-backoff-20261219.zip",
+      "sha256": "75937e848fe1ae942dc69cc6c52c59f71a37c92cdfeabf530d2cb498093fc68d",
+      "size_bytes": 61610,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-pooled-backoff-20261219/SHA256SUMS",
+      "manifest_sha256": "54c75654d5558ec65e8d84d0a8e7fb0b10be34efd9adc8944ebb0292fa64064b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
