@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 123,
+  "cycle_count": 124,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T005321Z",
-    "scheduled_for_utc": "2026-12-19T00:53:21Z",
-    "title": "STB-FM-0006: Letter Geometric Cross-Confirmation",
+    "cycle_id": "STB-FM-0006-20261219T012321Z",
+    "scheduled_for_utc": "2026-12-19T01:23:21Z",
+    "title": "STB-FM-0006: Letter Singleton Set Intersection",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T005321Z.json",
-    "sha256": "003a30a9824ad4bf04fbfd723de833eb925a1404aa3756ae874b21eeb13bcf9f"
+    "path": "research/cycles/STB-FM-0006-20261219T012321Z.json",
+    "sha256": "f5c137ba087bbd035689ff0cb84b5c1e31e0850f85f73c4411f3b83419fcda58"
   },
   "cycles": [
     {
@@ -995,6 +995,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T005321Z.json",
       "sha256": "003a30a9824ad4bf04fbfd723de833eb925a1404aa3756ae874b21eeb13bcf9f"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T012321Z",
+      "scheduled_for_utc": "2026-12-19T01:23:21Z",
+      "title": "STB-FM-0006: Letter Singleton Set Intersection",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T012321Z.json",
+      "sha256": "f5c137ba087bbd035689ff0cb84b5c1e31e0850f85f73c4411f3b83419fcda58"
     }
   ],
   "historical_anchors": {
@@ -1803,6 +1811,18 @@
       "size_bytes": 47512,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-geometric-confirm-20261219/SHA256SUMS",
       "manifest_sha256": "47e9ef46c13a320c337a467e99fff44d17d82fd85a46a525515206932d846377",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Singleton Set Intersection",
+      "related_cycle_id": "STB-FM-0006-20261219T012321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-singleton-intersection-20261219.zip",
+      "sha256": "b7c6fffdb1a20afd09abac78816e91383bbf7cb0147112032e3d523e7f934a0f",
+      "size_bytes": 48886,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-singleton-intersection-20261219/SHA256SUMS",
+      "manifest_sha256": "29b204f7b16d71a5e29570f643d452e4d182348b2a4eb8de5d2f7ec8df1d8a03",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
