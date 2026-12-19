@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 151,
+  "cycle_count": 152,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T145321Z",
-    "scheduled_for_utc": "2026-12-19T14:53:21Z",
-    "title": "STB-FM-0006: Two-View Descriptor Drift",
+    "cycle_id": "STB-FM-0006-20261219T152321Z",
+    "scheduled_for_utc": "2026-12-19T15:23:21Z",
+    "title": "STB-FM-0006 single-view descriptor drift",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T145321Z.json",
-    "sha256": "87f310cc3608614b629ecaa1614edd4256426a447ee148caa801d82f4126979d"
+    "path": "research/cycles/STB-FM-0006-20261219T152321Z.json",
+    "sha256": "8d059c772dab59248ec2e9788e540ff00b7f7712860853a634d8ebca95838a24"
   },
   "cycles": [
     {
@@ -1219,6 +1219,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T145321Z.json",
       "sha256": "87f310cc3608614b629ecaa1614edd4256426a447ee148caa801d82f4126979d"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T152321Z",
+      "scheduled_for_utc": "2026-12-19T15:23:21Z",
+      "title": "STB-FM-0006 single-view descriptor drift",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T152321Z.json",
+      "sha256": "8d059c772dab59248ec2e9788e540ff00b7f7712860853a634d8ebca95838a24"
     }
   ],
   "historical_anchors": {
@@ -2363,6 +2371,18 @@
       "size_bytes": 102754,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-two-view-drift-20261219/SHA256SUMS",
       "manifest_sha256": "4208cb916e9d598f40f8b08ff46148a83fd5d056d8fd689a187e84bffab3119f",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 single-view descriptor drift",
+      "related_cycle_id": "STB-FM-0006-20261219T152321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-single-view-drift-20261219.zip",
+      "sha256": "5f37281bfa39e831eefbf09c3a620653da247f3db30a81fd3b0a0ab84cb65417",
+      "size_bytes": 109286,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-single-view-drift-20261219/SHA256SUMS",
+      "manifest_sha256": "a7874c6f4e6214c679172651dd46dfd6e6dc439986d3375b305eb3eaf5c76053",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

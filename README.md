@@ -106,6 +106,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006: Letter Bounded Source Confidence](research/artifacts/stb-fm-0006-letter-bounded-source-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-bounded-source-20261219.zip)): measured research evidence.
 - [STB-FM-0006: Letter Recovery Cohort Accounting](research/artifacts/stb-fm-0006-letter-recovery-cohorts-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-recovery-cohorts-20261219.zip)): measured research evidence.
 - [STB-FM-0006: Two-View Descriptor Drift](research/artifacts/stb-fm-0006-letter-two-view-drift-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-two-view-drift-20261219.zip)): measured research evidence.
+- [STB-FM-0006 single-view descriptor drift](research/artifacts/stb-fm-0006-letter-single-view-drift-20261219/README.md) ([download](research/artifacts/stb-fm-0006-letter-single-view-drift-20261219.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

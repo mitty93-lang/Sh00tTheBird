@@ -1,0 +1,56 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T152321Z",
+  "scheduled_for_utc": "2026-12-19T15:23:21Z",
+  "title": "STB-FM-0006 single-view descriptor drift",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T15:27:28.945962+00:00",
+  "result": "Single-view sparse-down isolates the tiebreak error increases to view A in these simulated cells; incumbent unchanged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "new_stress_cells": 18,
+    "sparse_down_a_added_correct_wrong": [
+      [
+        16,
+        2
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "sparse_down_b_added_correct_wrong": [
+      [
+        14,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        9,
+        0
+      ]
+    ],
+    "order": [
+      "complete",
+      "dense_dropout",
+      "mild_dropout"
+    ]
+  },
+  "evidence_report_sha256": "ff75436dbb6950f4fc289729127621258dede0e6a40503ccfebccc8b223949a6",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
