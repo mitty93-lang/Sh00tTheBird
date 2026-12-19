@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 167,
+  "cycle_count": 168,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T225321Z",
-    "scheduled_for_utc": "2026-12-19T22:53:21Z",
-    "title": "STB-FM-0006 geometric source-margin ranking",
+    "cycle_id": "STB-FM-0006-20261219T232321Z",
+    "scheduled_for_utc": "2026-12-19T23:23:21Z",
+    "title": "STB-FM-0006 harmonic source-margin ranking",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T225321Z.json",
-    "sha256": "59b80e01a5a17ea954724a68d9e1cb2f6de3d1fb0ff94b0a142e500406abc35a"
+    "path": "research/cycles/STB-FM-0006-20261219T232321Z.json",
+    "sha256": "7da4b413f0fc9df3596e9780823dc006c323da942207d57cce6b4476089eac75"
   },
   "cycles": [
     {
@@ -1347,6 +1347,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T225321Z.json",
       "sha256": "59b80e01a5a17ea954724a68d9e1cb2f6de3d1fb0ff94b0a142e500406abc35a"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T232321Z",
+      "scheduled_for_utc": "2026-12-19T23:23:21Z",
+      "title": "STB-FM-0006 harmonic source-margin ranking",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T232321Z.json",
+      "sha256": "7da4b413f0fc9df3596e9780823dc006c323da942207d57cce6b4476089eac75"
     }
   ],
   "historical_anchors": {
@@ -2683,6 +2691,18 @@
       "size_bytes": 138884,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-geometric-source-rank-20261219/SHA256SUMS",
       "manifest_sha256": "b54a41413f56af3172ff26cea6cfa3586bb1c7f43053e4be66d84a68b4aa527b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 harmonic source-margin ranking",
+      "related_cycle_id": "STB-FM-0006-20261219T232321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-harmonic-source-rank-20261219.zip",
+      "sha256": "9ce0c87bef7c244f73f2f39b0b78378e789cb4ce0c5e6c276533bb8b5068d5cb",
+      "size_bytes": 139778,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-harmonic-source-rank-20261219/SHA256SUMS",
+      "manifest_sha256": "baf35e4d0453bb3469ea8b7dba4495f72ec1d5ba76e076b45aa27301e8bcaae6",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

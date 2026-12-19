@@ -1,0 +1,46 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T232321Z",
+  "scheduled_for_utc": "2026-12-19T23:23:21Z",
+  "title": "STB-FM-0006 harmonic source-margin ranking",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T23:26:14.129917+00:00",
+  "result": "Development-calibrated harmonic confidence failed clean and shifted precision requirements.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_eligible": 251,
+    "threshold": 0.1291946308724832,
+    "full_correct_wrong": [
+      [
+        46,
+        5
+      ],
+      [
+        45,
+        8
+      ],
+      [
+        44,
+        7
+      ],
+      [
+        43,
+        4
+      ],
+      [
+        50,
+        1
+      ]
+    ]
+  },
+  "evidence_report_sha256": "4809674a58c737b9c83a445af4096c528e17c605d9ed925630d898b026d67d57",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
