@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 164,
+  "cycle_count": 165,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T212321Z",
-    "scheduled_for_utc": "2026-12-19T21:23:21Z",
-    "title": "STB-FM-0006 three-head rescue corroboration",
+    "cycle_id": "STB-FM-0006-20261219T215321Z",
+    "scheduled_for_utc": "2026-12-19T21:53:21Z",
+    "title": "STB-FM-0006 split-stable rescue check",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T212321Z.json",
-    "sha256": "31a264c30e0cb9204eb764c8a335f2f22724a40571831564da8c9cdd7336fa82"
+    "path": "research/cycles/STB-FM-0006-20261219T215321Z.json",
+    "sha256": "9496cc78a0f3a08ac57566eb15086b43e37d10ce9bde0d1bbb98ec262a27a5da"
   },
   "cycles": [
     {
@@ -1323,6 +1323,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T212321Z.json",
       "sha256": "31a264c30e0cb9204eb764c8a335f2f22724a40571831564da8c9cdd7336fa82"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T215321Z",
+      "scheduled_for_utc": "2026-12-19T21:53:21Z",
+      "title": "STB-FM-0006 split-stable rescue check",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T215321Z.json",
+      "sha256": "9496cc78a0f3a08ac57566eb15086b43e37d10ce9bde0d1bbb98ec262a27a5da"
     }
   ],
   "historical_anchors": {
@@ -2623,6 +2631,18 @@
       "size_bytes": 134416,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-three-head-rescue-20261219/SHA256SUMS",
       "manifest_sha256": "00641b906e5603d1a54a8128b12670b908e6dc0613a55e33399d47d7b2ec47f1",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 split-stable rescue check",
+      "related_cycle_id": "STB-FM-0006-20261219T215321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-partition-rescue-20261219.zip",
+      "sha256": "263351b67b5fb0e78b40630e8944edd64e66ebab734fdc180222d8fa7d12999e",
+      "size_bytes": 137107,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-partition-rescue-20261219/SHA256SUMS",
+      "manifest_sha256": "564788d5721cb36da90258d91bf1dd53facc460399db7673a8f48b946b77b1ff",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

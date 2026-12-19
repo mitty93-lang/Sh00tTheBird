@@ -1,0 +1,32 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T215321Z",
+  "scheduled_for_utc": "2026-12-19T21:53:21Z",
+  "title": "STB-FM-0006 split-stable rescue check",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T21:54:19.408501+00:00",
+  "result": "No common rescue cutoff passed six development fold/dose cells; all held decisions preserved.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_eligible": [
+      44,
+      38,
+      42,
+      35,
+      54,
+      38
+    ],
+    "cutoff": null,
+    "held_additions": 0
+  },
+  "evidence_report_sha256": "a45cf55ab957b9dc6832b66387cb46aa2402402ee91c785eb7b8c74868cde0ce",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
