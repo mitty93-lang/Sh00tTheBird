@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 163,
+  "cycle_count": 164,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T205321Z",
-    "scheduled_for_utc": "2026-12-19T20:53:21Z",
-    "title": "STB-FM-0006 cellwise rescue acceptance",
+    "cycle_id": "STB-FM-0006-20261219T212321Z",
+    "scheduled_for_utc": "2026-12-19T21:23:21Z",
+    "title": "STB-FM-0006 three-head rescue corroboration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T205321Z.json",
-    "sha256": "9e6a9441faaaf57981a813f67bf8880eb67ed332f90170a8ba175494492a446c"
+    "path": "research/cycles/STB-FM-0006-20261219T212321Z.json",
+    "sha256": "31a264c30e0cb9204eb764c8a335f2f22724a40571831564da8c9cdd7336fa82"
   },
   "cycles": [
     {
@@ -1315,6 +1315,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T205321Z.json",
       "sha256": "9e6a9441faaaf57981a813f67bf8880eb67ed332f90170a8ba175494492a446c"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T212321Z",
+      "scheduled_for_utc": "2026-12-19T21:23:21Z",
+      "title": "STB-FM-0006 three-head rescue corroboration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T212321Z.json",
+      "sha256": "31a264c30e0cb9204eb764c8a335f2f22724a40571831564da8c9cdd7336fa82"
     }
   ],
   "historical_anchors": {
@@ -2603,6 +2611,18 @@
       "size_bytes": 133483,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-cellwise-rescue-20261219/SHA256SUMS",
       "manifest_sha256": "96169de9d600e642428196c81faee6cc95504272501e892bd2cbd974d32a3b7b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 three-head rescue corroboration",
+      "related_cycle_id": "STB-FM-0006-20261219T212321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-three-head-rescue-20261219.zip",
+      "sha256": "9a0f3a0e60521bfa324b0477e5e1896333bb1d5fb39ab215e478c269ecda7ab7",
+      "size_bytes": 134416,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-three-head-rescue-20261219/SHA256SUMS",
+      "manifest_sha256": "00641b906e5603d1a54a8128b12670b908e6dc0613a55e33399d47d7b2ec47f1",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

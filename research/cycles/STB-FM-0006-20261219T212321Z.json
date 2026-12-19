@@ -1,0 +1,51 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T212321Z",
+  "scheduled_for_utc": "2026-12-19T21:23:21Z",
+  "title": "STB-FM-0006 three-head rescue corroboration",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T21:24:25.005300+00:00",
+  "result": "Three-head corroboration reduces the eligible pool and clears 90% on positive full shifts only, no promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 251,
+    "eligible_by_dose": [
+      82,
+      77,
+      92
+    ],
+    "threshold": 0.041666666666666685,
+    "held_correct_wrong": [
+      [
+        83,
+        12
+      ],
+      [
+        68,
+        17
+      ],
+      [
+        63,
+        13
+      ],
+      [
+        86,
+        7
+      ],
+      [
+        82,
+        8
+      ]
+    ]
+  },
+  "evidence_report_sha256": "f1c28ac5891bedfdf0d2f294ad97ef3817674a653f7fece519c2fdbd8bdf29de",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
