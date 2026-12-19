@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 153,
+  "cycle_count": 154,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T155321Z",
-    "scheduled_for_utc": "2026-12-19T15:53:21Z",
-    "title": "STB-FM-0006 signed sparse drift doses",
+    "cycle_id": "STB-FM-0006-20261219T162321Z",
+    "scheduled_for_utc": "2026-12-19T16:23:21Z",
+    "title": "STB-FM-0006 paired drift outcomes",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T155321Z.json",
-    "sha256": "4918d946afef970fb3bac626c7bbdd37a458449109716c6a509605cc00c5029a"
+    "path": "research/cycles/STB-FM-0006-20261219T162321Z.json",
+    "sha256": "69654d6247489afa1d83c2e29c58731b42926e22624c766e6e893fd0755c4c10"
   },
   "cycles": [
     {
@@ -1235,6 +1235,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T155321Z.json",
       "sha256": "4918d946afef970fb3bac626c7bbdd37a458449109716c6a509605cc00c5029a"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T162321Z",
+      "scheduled_for_utc": "2026-12-19T16:23:21Z",
+      "title": "STB-FM-0006 paired drift outcomes",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T162321Z.json",
+      "sha256": "69654d6247489afa1d83c2e29c58731b42926e22624c766e6e893fd0755c4c10"
     }
   ],
   "historical_anchors": {
@@ -2403,6 +2411,18 @@
       "size_bytes": 114843,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-signed-dose-drift-20261219/SHA256SUMS",
       "manifest_sha256": "eb51d31c7291ad250186989bc4eed8d28adf355f260d130985bc892ba0b3bd4e",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 paired drift outcomes",
+      "related_cycle_id": "STB-FM-0006-20261219T162321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-paired-drift-flows-20261219.zip",
+      "sha256": "b530fe7966bb210e44ce73f12f517c4573ff815d1adecee2574e3d67ea236437",
+      "size_bytes": 117069,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-paired-drift-flows-20261219/SHA256SUMS",
+      "manifest_sha256": "5ebed636a5bd1d44eec18884ab7227c0c65029bc328f2fc1adde06fcd2104349",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

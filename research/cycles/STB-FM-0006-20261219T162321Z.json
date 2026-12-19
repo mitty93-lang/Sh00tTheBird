@@ -1,0 +1,38 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T162321Z",
+  "scheduled_for_utc": "2026-12-19T16:23:21Z",
+  "title": "STB-FM-0006 paired drift outcomes",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T16:24:08.301532+00:00",
+  "result": "On exact matched pair identities, minus-two drift mainly turns prior correct predictions into abstentions, not direct errors; new mistakes were formerly skipped.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "new_transition_matrices": 30,
+    "correct_to_skip_harmonic": [
+      211,
+      58,
+      138
+    ],
+    "correct_to_skip_tiebreak": [
+      195,
+      53,
+      128
+    ],
+    "minus_two_correct_to_wrong": [
+      0,
+      0,
+      0
+    ]
+  },
+  "evidence_report_sha256": "bc3ecb21014857fcc1cbbed228a9efe049c0072c6d5f22c4851ca0e9b1837c63",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
