@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 121,
+  "cycle_count": 122,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261218T235321Z",
-    "scheduled_for_utc": "2026-12-18T23:53:21Z",
-    "title": "STB-FM-0006: Letter Cross-Model Confirmation",
+    "cycle_id": "STB-FM-0006-20261219T002321Z",
+    "scheduled_for_utc": "2026-12-19T00:23:21Z",
+    "title": "STB-FM-0006: Letter Harmonic Cross-Confirmation",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261218T235321Z.json",
-    "sha256": "e4d4ede2fe46e5381bdf22afc37863916557c7af0c4d226a8e25091f3a84c8b8"
+    "path": "research/cycles/STB-FM-0006-20261219T002321Z.json",
+    "sha256": "8a782db51a046d898e9006eeca80587004437bdf807b955f6cc2f61407b0effc"
   },
   "cycles": [
     {
@@ -979,6 +979,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261218T235321Z.json",
       "sha256": "e4d4ede2fe46e5381bdf22afc37863916557c7af0c4d226a8e25091f3a84c8b8"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T002321Z",
+      "scheduled_for_utc": "2026-12-19T00:23:21Z",
+      "title": "STB-FM-0006: Letter Harmonic Cross-Confirmation",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T002321Z.json",
+      "sha256": "8a782db51a046d898e9006eeca80587004437bdf807b955f6cc2f61407b0effc"
     }
   ],
   "historical_anchors": {
@@ -1763,6 +1771,18 @@
       "size_bytes": 45285,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-cross-confirm-20261218/SHA256SUMS",
       "manifest_sha256": "89459118b32c53157b08d46dd4722d2088548e33b036ebba749a4411e825c7c7",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Harmonic Cross-Confirmation",
+      "related_cycle_id": "STB-FM-0006-20261219T002321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-harmonic-confirm-20261219.zip",
+      "sha256": "aa57c78ccb6e2581fcb86c204cff8fc667da98c1665a4d2dbfa4a3311c0c9223",
+      "size_bytes": 46346,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-harmonic-confirm-20261219/SHA256SUMS",
+      "manifest_sha256": "e9fe1f362e82fb1c0bc65543938e0c5c439e410de48e23a24a44ff18543ba13d",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

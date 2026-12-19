@@ -1,0 +1,69 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T002321Z",
+  "scheduled_for_utc": "2026-12-19T00:23:21Z",
+  "title": "STB-FM-0006: Letter Harmonic Cross-Confirmation",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T00:23:35.388772+00:00",
+  "result": "Harmonic ranking of concordant labels tied the weighted-tree dense correct count (720) while reducing errors (6 to 3); clean and mild correct counts remain lower. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "harmonic": [
+        720,
+        3
+      ],
+      "minimum": [
+        719,
+        3
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "harmonic": [
+        3122,
+        14
+      ],
+      "minimum": [
+        3120,
+        16
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "harmonic": [
+        1841,
+        9
+      ],
+      "minimum": [
+        1839,
+        10
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 61,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "4e29edd093371a965c850b34dcae22f7512b890c4361b25013ac26d95d54faf6",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
