@@ -1,0 +1,69 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T022321Z",
+  "scheduled_for_utc": "2026-12-19T02:23:21Z",
+  "title": "STB-FM-0006: Letter Ordinal Descriptor Tables",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T02:23:31.742706+00:00",
+  "result": "Fixed Laplace-smoothed categorical descriptor model fit actual pinned training, underperformed weighed trees and harmonic confirmation in each held slice. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "ordinal": [
+        552,
+        156
+      ],
+      "harmonic": [
+        720,
+        3
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "ordinal": [
+        2414,
+        700
+      ],
+      "harmonic": [
+        3122,
+        14
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "ordinal": [
+        1424,
+        418
+      ],
+      "harmonic": [
+        1841,
+        9
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 68,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "4db459908ccab7107e59d6c1b16dac73f96541592be090749165282a9ae77c18",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

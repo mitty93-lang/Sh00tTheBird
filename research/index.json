@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 125,
+  "cycle_count": 126,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T015321Z",
-    "scheduled_for_utc": "2026-12-19T01:53:21Z",
-    "title": "STB-FM-0006: Letter Per-Label Singleton Floors",
+    "cycle_id": "STB-FM-0006-20261219T022321Z",
+    "scheduled_for_utc": "2026-12-19T02:23:21Z",
+    "title": "STB-FM-0006: Letter Ordinal Descriptor Tables",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T015321Z.json",
-    "sha256": "bb7fde48fe146c68f436c49669ccc24304c4062cb680f0bf93383c24cae55c80"
+    "path": "research/cycles/STB-FM-0006-20261219T022321Z.json",
+    "sha256": "6c684aa36ea4d62f0a4789aff50f0d2fcba32a3a16d72e53f12324b398b26db8"
   },
   "cycles": [
     {
@@ -1011,6 +1011,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T015321Z.json",
       "sha256": "bb7fde48fe146c68f436c49669ccc24304c4062cb680f0bf93383c24cae55c80"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T022321Z",
+      "scheduled_for_utc": "2026-12-19T02:23:21Z",
+      "title": "STB-FM-0006: Letter Ordinal Descriptor Tables",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T022321Z.json",
+      "sha256": "6c684aa36ea4d62f0a4789aff50f0d2fcba32a3a16d72e53f12324b398b26db8"
     }
   ],
   "historical_anchors": {
@@ -1843,6 +1851,18 @@
       "size_bytes": 50899,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-per-label-sets-20261219/SHA256SUMS",
       "manifest_sha256": "74beb6ba805c94d59649922fe08b6f54c999730db0b6ca373d7b255f021cf9a5",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Ordinal Descriptor Tables",
+      "related_cycle_id": "STB-FM-0006-20261219T022321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-ordinal-nb-20261219.zip",
+      "sha256": "abc6a7680d4dfc2d7e63d545a2e69b81c06f75fd67a9fc5791a3a2b32a8a42c3",
+      "size_bytes": 52304,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-ordinal-nb-20261219/SHA256SUMS",
+      "manifest_sha256": "d4b0450f18ab7ebf1d7fb31eca8899a003d793a8f67c8054fd45880fb59ed2b9",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
