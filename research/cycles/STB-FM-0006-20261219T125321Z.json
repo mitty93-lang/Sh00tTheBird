@@ -1,0 +1,61 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T125321Z",
+  "scheduled_for_utc": "2026-12-19T12:53:21Z",
+  "title": "STB-FM-0006: Letter Source-View Recovery Confirmation",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T12:55:38.080507+00:00",
+  "result": "Both source-view specialist confirmations eliminated the sparse-down erroneous reopen in each measured regime while preserving all previous harmonic decisions. Engineering evidence only.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "prior_cells": 72,
+    "development_eligible": 36,
+    "cutoff": 0.24652777777777776,
+    "dense_standard_reopened": [
+      3,
+      0
+    ],
+    "sparse_down_source_view": {
+      "clean": [
+        19,
+        0
+      ],
+      "dense": [
+        6,
+        0
+      ],
+      "mild": [
+        12,
+        0
+      ]
+    },
+    "sparse_down_prior": {
+      "clean": [
+        21,
+        1
+      ],
+      "dense": [
+        6,
+        1
+      ],
+      "mild": [
+        13,
+        1
+      ]
+    },
+    "tests": 106
+  },
+  "evidence_report_sha256": "dd2f56e7f6699fa7cacce80ab7a3690a06a638d9624f3962348f9cfc3c6f9daa",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

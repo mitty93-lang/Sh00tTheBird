@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 146,
+  "cycle_count": 147,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T122321Z",
-    "scheduled_for_utc": "2026-12-19T12:23:21Z",
-    "title": "STB-FM-0006: Recovery Descriptor Counterfactual Guard",
+    "cycle_id": "STB-FM-0006-20261219T125321Z",
+    "scheduled_for_utc": "2026-12-19T12:53:21Z",
+    "title": "STB-FM-0006: Letter Source-View Recovery Confirmation",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T122321Z.json",
-    "sha256": "7f88d823483e7a153f78d113ecd68e1b6bd977186e474223099187e223e3431e"
+    "path": "research/cycles/STB-FM-0006-20261219T125321Z.json",
+    "sha256": "9d1b92f26427bd0a4115e13ef66e923e00774823b0d0d7594055cf5feecb79db"
   },
   "cycles": [
     {
@@ -1179,6 +1179,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T122321Z.json",
       "sha256": "7f88d823483e7a153f78d113ecd68e1b6bd977186e474223099187e223e3431e"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T125321Z",
+      "scheduled_for_utc": "2026-12-19T12:53:21Z",
+      "title": "STB-FM-0006: Letter Source-View Recovery Confirmation",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T125321Z.json",
+      "sha256": "9d1b92f26427bd0a4115e13ef66e923e00774823b0d0d7594055cf5feecb79db"
     }
   ],
   "historical_anchors": {
@@ -2263,6 +2271,18 @@
       "size_bytes": 87982,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-drift-counterfactual-20261219/SHA256SUMS",
       "manifest_sha256": "0a944abe4f5850096ea5d72857776f2b3153bc64ed11c3c211682562a16c90c2",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Source-View Recovery Confirmation",
+      "related_cycle_id": "STB-FM-0006-20261219T125321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-source-view-recovery-20261219.zip",
+      "sha256": "0d8a8cc46910e0902adcc374d8cddd280cca52b4519b56db0800998f57f96523",
+      "size_bytes": 90316,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-source-view-recovery-20261219/SHA256SUMS",
+      "manifest_sha256": "5c3a8b9c83cab9cd29207670e76b15fa73b5e6005ac8dce60d1134cce450c80c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

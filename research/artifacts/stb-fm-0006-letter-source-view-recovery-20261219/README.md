@@ -1,0 +1,6 @@
+# STB-FM-0006: Letter Source-View Recovery Confirmation
+Synthicsoft Labs LLC; Adam Joseph Rivers, CEO & Founder.
+
+In harmonic abstentions only, require both independently trained source-view specialists to match the weighted-tree and dual-spline proposed label. Recalibrate acceptance only on original development using the fixed minimum ten cases and 90% precision. Held correct/wrong: complete guarded_jitter_0: source_view_reopens 12/0, tree_reopens 14/0, harmonic_source_view 3134/14; dense_dropout guarded_jitter_2: source_view_reopens 3/0, tree_reopens 3/0, harmonic_source_view 723/3; mild_dropout guarded_jitter_2: source_view_reopens 9/0, tree_reopens 10/0, harmonic_source_view 1850/9; complete descriptor_sparse_down: source_view_reopens 19/0, tree_reopens 21/1, harmonic_source_view 2714/16; dense_dropout descriptor_sparse_down: source_view_reopens 6/0, tree_reopens 6/1, harmonic_source_view 716/3; mild_dropout descriptor_sparse_down: source_view_reopens 12/0, tree_reopens 13/1, harmonic_source_view 1821/8. Prior comparator cells unchanged. No default/weights promotion.
+
+Pinned UCI Letter Recognition (David Slate, CC BY 4.0, https://archive.ics.uci.edu/dataset/59/letter), data not bundled. Replay `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B evaluate.py /path/to/uci.zip`. Simulated row timing and reconstructed-descriptor perturbations are explicit.
