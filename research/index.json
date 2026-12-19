@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 156,
+  "cycle_count": 157,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T172321Z",
-    "scheduled_for_utc": "2026-12-19T17:23:21Z",
-    "title": "STB-FM-0006 view-A signed training",
+    "cycle_id": "STB-FM-0006-20261219T175321Z",
+    "scheduled_for_utc": "2026-12-19T17:53:21Z",
+    "title": "STB-FM-0006 specialist abstention rescue",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T172321Z.json",
-    "sha256": "7b919550675268b358f630b744305fcbdbf8b7e7df303d097b9ab51e57e2bb54"
+    "path": "research/cycles/STB-FM-0006-20261219T175321Z.json",
+    "sha256": "149ae8b42623958810a4ddd18883d1a82bfb22d8c34c6e028337ed4cc0915307"
   },
   "cycles": [
     {
@@ -1259,6 +1259,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T172321Z.json",
       "sha256": "7b919550675268b358f630b744305fcbdbf8b7e7df303d097b9ab51e57e2bb54"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T175321Z",
+      "scheduled_for_utc": "2026-12-19T17:53:21Z",
+      "title": "STB-FM-0006 specialist abstention rescue",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T175321Z.json",
+      "sha256": "149ae8b42623958810a4ddd18883d1a82bfb22d8c34c6e028337ed4cc0915307"
     }
   ],
   "historical_anchors": {
@@ -2463,6 +2471,18 @@
       "size_bytes": 120567,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-view-a-signed-training-20261219/SHA256SUMS",
       "manifest_sha256": "b0097f86fe16a23e5312c65f364f92df529e8c720adade5aba9a8f14253b281b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 specialist abstention rescue",
+      "related_cycle_id": "STB-FM-0006-20261219T175321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-specialist-abstention-rescue-20261219.zip",
+      "sha256": "396977d496166ed9ced2ea1694064fb1c626591391832246c3e8aef34aa44a52",
+      "size_bytes": 122236,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-specialist-abstention-rescue-20261219/SHA256SUMS",
+      "manifest_sha256": "5f8446881da7f2817610b7b769f9509a4bab545110441c9786110eb8a9d8fc13",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

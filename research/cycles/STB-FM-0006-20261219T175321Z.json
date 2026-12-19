@@ -1,0 +1,30 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T175321Z",
+  "scheduled_for_utc": "2026-12-19T17:53:21Z",
+  "title": "STB-FM-0006 specialist abstention rescue",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T17:54:52.886090+00:00",
+  "result": "The development agreement gate found no qualifying threshold, so rescue remained off on the frozen held checks.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_identities": 2146,
+    "development_observations": 6438,
+    "eligible": 714,
+    "minimum_support": 20,
+    "minimum_precision": 0.9,
+    "cutoff": null,
+    "held_doses": 5,
+    "added_held_predictions": 0
+  },
+  "evidence_report_sha256": "81fc3a69ba4827393a34538693d82f8448a724a669bc6c570cd07f4b11dcc87c",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
