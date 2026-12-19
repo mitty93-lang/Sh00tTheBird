@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 136,
+  "cycle_count": 137,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T072321Z",
-    "scheduled_for_utc": "2026-12-19T07:23:21Z",
-    "title": "STB-FM-0006: Letter Ordinal Main-Effect Residuals",
+    "cycle_id": "STB-FM-0006-20261219T075321Z",
+    "scheduled_for_utc": "2026-12-19T07:53:21Z",
+    "title": "STB-FM-0006: Letter Triangular Main-Effect Kernels",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T072321Z.json",
-    "sha256": "b6b7f9e0744c4e5d621927a842607a052ff6ad2ff349c439dc9b2f6f67bda79b"
+    "path": "research/cycles/STB-FM-0006-20261219T075321Z.json",
+    "sha256": "ee49dbe1f1d4aaa618165c79435adc040840ff47ff43d8e23275b4c6d278a302"
   },
   "cycles": [
     {
@@ -1099,6 +1099,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T072321Z.json",
       "sha256": "b6b7f9e0744c4e5d621927a842607a052ff6ad2ff349c439dc9b2f6f67bda79b"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T075321Z",
+      "scheduled_for_utc": "2026-12-19T07:53:21Z",
+      "title": "STB-FM-0006: Letter Triangular Main-Effect Kernels",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T075321Z.json",
+      "sha256": "ee49dbe1f1d4aaa618165c79435adc040840ff47ff43d8e23275b4c6d278a302"
     }
   ],
   "historical_anchors": {
@@ -2063,6 +2071,18 @@
       "size_bytes": 68040,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-main-effects-20261219/SHA256SUMS",
       "manifest_sha256": "846a4a01dc5bec1e64667d0b9d1991da779f9501f62796dbb9837bfa81103d6a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Triangular Main-Effect Kernels",
+      "related_cycle_id": "STB-FM-0006-20261219T075321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-main-kernels-20261219.zip",
+      "sha256": "adc0e3251f1a2cce0f3df0d7ced5f3455f6599a22fec18e84e174e894ad115d7",
+      "size_bytes": 69635,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-main-kernels-20261219/SHA256SUMS",
+      "manifest_sha256": "28de2f8c97358d86ed0180b0331a6fafab8fcc6ecfbb8454e59b67a8fbebe84d",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
