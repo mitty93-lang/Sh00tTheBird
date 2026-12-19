@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 139,
+  "cycle_count": 140,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T085321Z",
-    "scheduled_for_utc": "2026-12-19T08:53:21Z",
-    "title": "STB-FM-0006: Letter Piecewise-Linear Main Effects",
+    "cycle_id": "STB-FM-0006-20261219T092321Z",
+    "scheduled_for_utc": "2026-12-19T09:23:21Z",
+    "title": "STB-FM-0006: Letter Training-Quantile Splines",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T085321Z.json",
-    "sha256": "38d8e26b7de2946b7617b5c85ef3900d3ea50d273ef7fbf8ee542c5697ed2e33"
+    "path": "research/cycles/STB-FM-0006-20261219T092321Z.json",
+    "sha256": "16692a6cb1a07e6a069fe89a901317e75d0896bbb5d070ea7e2efd1728b338db"
   },
   "cycles": [
     {
@@ -1123,6 +1123,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T085321Z.json",
       "sha256": "38d8e26b7de2946b7617b5c85ef3900d3ea50d273ef7fbf8ee542c5697ed2e33"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T092321Z",
+      "scheduled_for_utc": "2026-12-19T09:23:21Z",
+      "title": "STB-FM-0006: Letter Training-Quantile Splines",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T092321Z.json",
+      "sha256": "16692a6cb1a07e6a069fe89a901317e75d0896bbb5d070ea7e2efd1728b338db"
     }
   ],
   "historical_anchors": {
@@ -2123,6 +2131,18 @@
       "size_bytes": 72667,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-spline-effects-20261219/SHA256SUMS",
       "manifest_sha256": "cf415c134eca3bf36dbf0f3480324d695390a321e64f40a9d3dd77f4ae02618e",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Training-Quantile Splines",
+      "related_cycle_id": "STB-FM-0006-20261219T092321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-quantile-splines-20261219.zip",
+      "sha256": "2e225523536dd6fc2c0de710d0bbda715ab78e1819136ad1f1a032c1be4986b5",
+      "size_bytes": 74555,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-quantile-splines-20261219/SHA256SUMS",
+      "manifest_sha256": "257f891156662adba9fca209a26057be0c0a1a4a2eb61749a4ddbfcc107612c0",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
