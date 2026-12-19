@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 141,
+  "cycle_count": 142,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T095321Z",
-    "scheduled_for_utc": "2026-12-19T09:53:21Z",
-    "title": "STB-FM-0006: Letter Dual-Spline Confirmation",
+    "cycle_id": "STB-FM-0006-20261219T102321Z",
+    "scheduled_for_utc": "2026-12-19T10:23:21Z",
+    "title": "STB-FM-0006: Letter Harmonic Abstention Recovery",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T095321Z.json",
-    "sha256": "2e48cf234928051ca834d376a01f2fce872a9812531544612fa4a02e6e47b347"
+    "path": "research/cycles/STB-FM-0006-20261219T102321Z.json",
+    "sha256": "69bb8e77b5b4fa3dc595e359f1e39f1046c9b684160e53eb83e04548b723bca7"
   },
   "cycles": [
     {
@@ -1139,6 +1139,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T095321Z.json",
       "sha256": "2e48cf234928051ca834d376a01f2fce872a9812531544612fa4a02e6e47b347"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T102321Z",
+      "scheduled_for_utc": "2026-12-19T10:23:21Z",
+      "title": "STB-FM-0006: Letter Harmonic Abstention Recovery",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T102321Z.json",
+      "sha256": "69bb8e77b5b4fa3dc595e359f1e39f1046c9b684160e53eb83e04548b723bca7"
     }
   ],
   "historical_anchors": {
@@ -2163,6 +2171,18 @@
       "size_bytes": 75818,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-dual-spline-20261219/SHA256SUMS",
       "manifest_sha256": "c1aa5f245eb2318f64a6ffbeea2b53b9810b5776208439b99c38a4400d8dd2fa",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Harmonic Abstention Recovery",
+      "related_cycle_id": "STB-FM-0006-20261219T102321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-harmonic-recovery-20261219.zip",
+      "sha256": "1cd90d7d285fa5acf22b1be6a69c17efb316c2c4fafb5cd82554cde39b500881",
+      "size_bytes": 77149,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-harmonic-recovery-20261219/SHA256SUMS",
+      "manifest_sha256": "427011fe1a51ec0bb479548dea9dfb48048656a016da460a9a30995bae5dfc1e",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
