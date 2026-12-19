@@ -1,0 +1,93 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T072321Z",
+  "scheduled_for_utc": "2026-12-19T07:23:21Z",
+  "title": "STB-FM-0006: Letter Ordinal Main-Effect Residuals",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T07:23:38.571889+00:00",
+  "result": "Independent ordinal main effects improve multiresolution and marginal-backoff controls across named held regimes, but harmonic remains higher. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "main": [
+        620,
+        92
+      ],
+      "multi": [
+        594,
+        105
+      ],
+      "marginal": [
+        620,
+        98
+      ],
+      "harmonic": [
+        720,
+        3
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "main": [
+        2744,
+        343
+      ],
+      "multi": [
+        2628,
+        434
+      ],
+      "marginal": [
+        2705,
+        404
+      ],
+      "harmonic": [
+        3122,
+        14
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "main": [
+        1613,
+        195
+      ],
+      "multi": [
+        1560,
+        255
+      ],
+      "marginal": [
+        1591,
+        237
+      ],
+      "harmonic": [
+        1841,
+        9
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 87,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "6ece434c87c6b4f6f7edef022b84ee7ec57e1d61a801b68ab4296e0712dadce7",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

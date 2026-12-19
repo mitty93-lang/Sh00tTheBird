@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 135,
+  "cycle_count": 136,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T065321Z",
-    "scheduled_for_utc": "2026-12-19T06:53:21Z",
-    "title": "STB-FM-0006: Letter Multiresolution Discriminative Pairs",
+    "cycle_id": "STB-FM-0006-20261219T072321Z",
+    "scheduled_for_utc": "2026-12-19T07:23:21Z",
+    "title": "STB-FM-0006: Letter Ordinal Main-Effect Residuals",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T065321Z.json",
-    "sha256": "0628e64bff76738e654c51499bd1e81f030882c876e33b9797c7bd35c63bd195"
+    "path": "research/cycles/STB-FM-0006-20261219T072321Z.json",
+    "sha256": "b6b7f9e0744c4e5d621927a842607a052ff6ad2ff349c439dc9b2f6f67bda79b"
   },
   "cycles": [
     {
@@ -1091,6 +1091,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T065321Z.json",
       "sha256": "0628e64bff76738e654c51499bd1e81f030882c876e33b9797c7bd35c63bd195"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T072321Z",
+      "scheduled_for_utc": "2026-12-19T07:23:21Z",
+      "title": "STB-FM-0006: Letter Ordinal Main-Effect Residuals",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T072321Z.json",
+      "sha256": "b6b7f9e0744c4e5d621927a842607a052ff6ad2ff349c439dc9b2f6f67bda79b"
     }
   ],
   "historical_anchors": {
@@ -2043,6 +2051,18 @@
       "size_bytes": 66503,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-multiresolution-pairs-20261219/SHA256SUMS",
       "manifest_sha256": "0c2d5f04f43fdd76c2e5ec076e3a9286312e4455d3583f45fe6efdbd1f42d64c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Ordinal Main-Effect Residuals",
+      "related_cycle_id": "STB-FM-0006-20261219T072321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-main-effects-20261219.zip",
+      "sha256": "39bba362ed1c93da87572479139678eccb46be13f341e349c21c4caed3abec3a",
+      "size_bytes": 68040,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-main-effects-20261219/SHA256SUMS",
+      "manifest_sha256": "846a4a01dc5bec1e64667d0b9d1991da779f9501f62796dbb9837bfa81103d6a",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
