@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 127,
+  "cycle_count": 128,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T025321Z",
-    "scheduled_for_utc": "2026-12-19T02:53:21Z",
-    "title": "STB-FM-0006: Letter Adjacent-Pair Descriptor Tables",
+    "cycle_id": "STB-FM-0006-20261219T032321Z",
+    "scheduled_for_utc": "2026-12-19T03:23:21Z",
+    "title": "STB-FM-0006: Letter Training-Only Descriptor Pairing",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T025321Z.json",
-    "sha256": "6d2882a7af73e627293138d337d459e960a44b2813fe99a309d9b5202018bf32"
+    "path": "research/cycles/STB-FM-0006-20261219T032321Z.json",
+    "sha256": "9e99f2f2ad6478d095369862a78ad0a56873b790ce34f41fea7dc106a895ef94"
   },
   "cycles": [
     {
@@ -1027,6 +1027,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T025321Z.json",
       "sha256": "6d2882a7af73e627293138d337d459e960a44b2813fe99a309d9b5202018bf32"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T032321Z",
+      "scheduled_for_utc": "2026-12-19T03:23:21Z",
+      "title": "STB-FM-0006: Letter Training-Only Descriptor Pairing",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T032321Z.json",
+      "sha256": "9e99f2f2ad6478d095369862a78ad0a56873b790ce34f41fea7dc106a895ef94"
     }
   ],
   "historical_anchors": {
@@ -1883,6 +1891,18 @@
       "size_bytes": 53776,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-paired-nb-20261219/SHA256SUMS",
       "manifest_sha256": "d25d399f8f4adf274a29553f8ffeff76a5caabd6b82ba3cf4dec83a1571bd441",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Training-Only Descriptor Pairing",
+      "related_cycle_id": "STB-FM-0006-20261219T032321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-trained-pairs-20261219.zip",
+      "sha256": "f68df11c01a738547077ca40d3ba99db081dc3863ab1af6ee34e25b7d7f0640f",
+      "size_bytes": 55542,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-trained-pairs-20261219/SHA256SUMS",
+      "manifest_sha256": "d0128cc0d8d04899fb638e617b8b75216a6d8e0dae787d67fdf82d74e29a72d7",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

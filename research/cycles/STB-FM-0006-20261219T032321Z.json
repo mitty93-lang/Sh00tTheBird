@@ -1,0 +1,81 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T032321Z",
+  "scheduled_for_utc": "2026-12-19T03:23:21Z",
+  "title": "STB-FM-0006: Letter Training-Only Descriptor Pairing",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T03:23:33.521140+00:00",
+  "result": "Training-only mutual-information pairing improved fixed adjacent categorical tables, but remained below harmonic confirmation and weighted trees. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "train": 12925,
+    "development": 2146,
+    "held": 3597,
+    "dense_jitter2": {
+      "learned": [
+        593,
+        119
+      ],
+      "adjacent": [
+        587,
+        141
+      ],
+      "harmonic": [
+        720,
+        3
+      ],
+      "weighted": [
+        720,
+        6
+      ]
+    },
+    "clean": {
+      "learned": [
+        2587,
+        525
+      ],
+      "adjacent": [
+        2546,
+        578
+      ],
+      "harmonic": [
+        3122,
+        14
+      ],
+      "weighted": [
+        3132,
+        20
+      ]
+    },
+    "mild_jitter2": {
+      "learned": [
+        1510,
+        307
+      ],
+      "adjacent": [
+        1494,
+        348
+      ],
+      "harmonic": [
+        1841,
+        9
+      ],
+      "weighted": [
+        1851,
+        11
+      ]
+    },
+    "tests": 71,
+    "total_comparison_cells": 54
+  },
+  "evidence_report_sha256": "54e136b0cad6f17fc2f67296d40f634c38f4c816f5e60c325e1fb39e962921b5",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
