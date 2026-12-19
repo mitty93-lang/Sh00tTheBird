@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 158,
+  "cycle_count": 159,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T182321Z",
-    "scheduled_for_utc": "2026-12-19T18:23:21Z",
-    "title": "STB-FM-0006 robust specialist mixture",
+    "cycle_id": "STB-FM-0006-20261219T185321Z",
+    "scheduled_for_utc": "2026-12-19T18:53:21Z",
+    "title": "STB-FM-0006 clean acceptance floor",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T182321Z.json",
-    "sha256": "e6009657f9c88ad46f1609322768dd91f3d918125d7cdd0a0e0a255556c9a9a8"
+    "path": "research/cycles/STB-FM-0006-20261219T185321Z.json",
+    "sha256": "cac1b5e0911ef826232e07920cc3576bac104431f1910ad52d003a203922d5df"
   },
   "cycles": [
     {
@@ -1275,6 +1275,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T182321Z.json",
       "sha256": "e6009657f9c88ad46f1609322768dd91f3d918125d7cdd0a0e0a255556c9a9a8"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T185321Z",
+      "scheduled_for_utc": "2026-12-19T18:53:21Z",
+      "title": "STB-FM-0006 clean acceptance floor",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T185321Z.json",
+      "sha256": "cac1b5e0911ef826232e07920cc3576bac104431f1910ad52d003a203922d5df"
     }
   ],
   "historical_anchors": {
@@ -2503,6 +2511,18 @@
       "size_bytes": 124460,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-robust-specialist-mixture-20261219/SHA256SUMS",
       "manifest_sha256": "9bf2c4eacc7ef87d5d81f10c4cc252351568a1dabd5019e9bfe602c957d87fe5",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 clean acceptance floor",
+      "related_cycle_id": "STB-FM-0006-20261219T185321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-clean-acceptance-floor-20261219.zip",
+      "sha256": "ba6c824efcf09e36c40f81c6da7bb4515eee5e5232b905776cb7035fb5ed86a9",
+      "size_bytes": 126523,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-clean-acceptance-floor-20261219/SHA256SUMS",
+      "manifest_sha256": "62389345136b630898a81f394eedf15b4af5cf2d521bc841becc2a8a836db982",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

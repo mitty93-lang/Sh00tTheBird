@@ -1,0 +1,65 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261219T185321Z",
+  "scheduled_for_utc": "2026-12-19T18:53:21Z",
+  "title": "STB-FM-0006 clean acceptance floor",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-19T18:54:14.051244+00:00",
+  "result": "Development-constrained 0.6 signed-specialist mixture improves four held shifts while still regressing on clean wrong accepts. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "held_rows": 3597,
+    "signed_weight": 0.6,
+    "dev_control": [
+      1759,
+      67
+    ],
+    "dev_candidate": [
+      1762,
+      62
+    ],
+    "order": [
+      "-2",
+      "0",
+      "+2"
+    ],
+    "base_correct_wrong": [
+      [
+        2306,
+        207
+      ],
+      [
+        2903,
+        120
+      ],
+      [
+        2343,
+        201
+      ]
+    ],
+    "mix_correct_wrong": [
+      [
+        2481,
+        190
+      ],
+      [
+        2901,
+        129
+      ],
+      [
+        2511,
+        166
+      ]
+    ]
+  },
+  "evidence_report_sha256": "dc58d7e30735d50b737a8218ab1777e9152e8d14a5e055fc750cf1360f452727",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
