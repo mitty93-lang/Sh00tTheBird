@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 140,
+  "cycle_count": 141,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T092321Z",
-    "scheduled_for_utc": "2026-12-19T09:23:21Z",
-    "title": "STB-FM-0006: Letter Training-Quantile Splines",
+    "cycle_id": "STB-FM-0006-20261219T095321Z",
+    "scheduled_for_utc": "2026-12-19T09:53:21Z",
+    "title": "STB-FM-0006: Letter Dual-Spline Confirmation",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T092321Z.json",
-    "sha256": "16692a6cb1a07e6a069fe89a901317e75d0896bbb5d070ea7e2efd1728b338db"
+    "path": "research/cycles/STB-FM-0006-20261219T095321Z.json",
+    "sha256": "2e48cf234928051ca834d376a01f2fce872a9812531544612fa4a02e6e47b347"
   },
   "cycles": [
     {
@@ -1131,6 +1131,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T092321Z.json",
       "sha256": "16692a6cb1a07e6a069fe89a901317e75d0896bbb5d070ea7e2efd1728b338db"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261219T095321Z",
+      "scheduled_for_utc": "2026-12-19T09:53:21Z",
+      "title": "STB-FM-0006: Letter Dual-Spline Confirmation",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261219T095321Z.json",
+      "sha256": "2e48cf234928051ca834d376a01f2fce872a9812531544612fa4a02e6e47b347"
     }
   ],
   "historical_anchors": {
@@ -2143,6 +2151,18 @@
       "size_bytes": 74555,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-quantile-splines-20261219/SHA256SUMS",
       "manifest_sha256": "257f891156662adba9fca209a26057be0c0a1a4a2eb61749a4ddbfcc107612c0",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006: Letter Dual-Spline Confirmation",
+      "related_cycle_id": "STB-FM-0006-20261219T095321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-dual-spline-20261219.zip",
+      "sha256": "0ef7d4e8a146357e6b0b75bd641917fb3bb71e48cf77320eee8287ae2e63bfa0",
+      "size_bytes": 75818,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-dual-spline-20261219/SHA256SUMS",
+      "manifest_sha256": "c1aa5f245eb2318f64a6ffbeea2b53b9810b5776208439b99c38a4400d8dd2fa",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
