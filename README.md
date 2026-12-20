@@ -139,6 +139,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006 entropy confidence ranking](research/artifacts/stb-fm-0006-letter-entropy-rank-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-entropy-rank-20261220.zip)): measured research evidence.
 - [STB-FM-0006 two-rival confidence ranking](research/artifacts/stb-fm-0006-letter-rival-pressure-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-rival-pressure-20261220.zip)): measured research evidence.
 - [Letter first-blocking-stage audit](research/artifacts/stb-fm-0006-letter-admissibility-audit-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-admissibility-audit-20261220.zip)): measured research evidence.
+- [Letter strict A runner-up gate](research/artifacts/stb-fm-0006-letter-runner-up-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-runner-up-20261220.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

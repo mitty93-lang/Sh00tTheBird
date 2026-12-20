@@ -1,0 +1,98 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T082321Z",
+  "scheduled_for_utc": "2026-12-20T08:23:21Z",
+  "title": "Letter strict A runner-up gate",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T08:28:31.586927+00:00",
+  "result": "The strict A runner-up intervention found no common development cutoff at required support and precision. Frozen held evaluation opened no decisions. Prior baseline unchanged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 77,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      25,
+      23,
+      29
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      },
+      "dense": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      },
+      "mild": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      }
+    },
+    "threshold": null
+  },
+  "evidence_report_sha256": "1ad599b6b0ff3174ef424faeab3e06f46ae3d9b03374cc41224f0ea2d93b74cf",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
