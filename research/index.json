@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 192,
+  "cycle_count": 193,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T115321Z",
-    "scheduled_for_utc": "2026-12-20T11:53:21Z",
-    "title": "Letter training-side contested calibration",
+    "cycle_id": "STB-FM-0006-20261220T122321Z",
+    "scheduled_for_utc": "2026-12-20T12:23:21Z",
+    "title": "Letter out-of-fold contested training support",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T115321Z.json",
-    "sha256": "54c5a2289f060a43781397926bb7f416d81419b40cda24e7c3bdf1f0fd4a8a68"
+    "path": "research/cycles/STB-FM-0006-20261220T122321Z.json",
+    "sha256": "9dc562e1b8d42b9ace5acd6336c238fe6df35df5ed0493e1187b7ee7e8b68a0e"
   },
   "cycles": [
     {
@@ -1547,6 +1547,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T115321Z.json",
       "sha256": "54c5a2289f060a43781397926bb7f416d81419b40cda24e7c3bdf1f0fd4a8a68"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T122321Z",
+      "scheduled_for_utc": "2026-12-20T12:23:21Z",
+      "title": "Letter out-of-fold contested training support",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T122321Z.json",
+      "sha256": "9dc562e1b8d42b9ace5acd6336c238fe6df35df5ed0493e1187b7ee7e8b68a0e"
     }
   ],
   "historical_anchors": {
@@ -3183,6 +3191,18 @@
       "size_bytes": 169882,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-train-side-20261220/SHA256SUMS",
       "manifest_sha256": "f3bb667e68372423d5a038788c97bd603f33283514114f861bbca89a7f7fdf1d",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter out-of-fold contested training support",
+      "related_cycle_id": "STB-FM-0006-20261220T122321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-20261220.zip",
+      "sha256": "dc53a207e225360aaeaf3f4fa74da302ea38f503c5b0584d69d7b49694cd57bc",
+      "size_bytes": 171400,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-20261220/SHA256SUMS",
+      "manifest_sha256": "97c803447f9d1288543ff51dcffb290e7ed363b7a00f419ae79e88312a83e662",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
