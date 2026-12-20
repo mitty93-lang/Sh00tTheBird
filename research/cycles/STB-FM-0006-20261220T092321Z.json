@@ -1,0 +1,99 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T092321Z",
+  "scheduled_for_utc": "2026-12-20T09:23:21Z",
+  "title": "Letter widened A rank and exact support ceiling",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T09:25:31.668810+00:00",
+  "result": "Widened A rank did not find a common development cutoff with support 20 and 90% precision. The exact common support ceiling is recorded; no held decisions changed.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 109,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      35,
+      31,
+      43
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      },
+      "dense": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      },
+      "mild": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      }
+    },
+    "maximum_development_minimum_support_at_90_percent": 1,
+    "threshold": null
+  },
+  "evidence_report_sha256": "09b2038af330fbc397bc4541d37bf265cfe440db69c57aa611b90df8fabeab35",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 186,
+  "cycle_count": 187,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T085321Z",
-    "scheduled_for_utc": "2026-12-20T08:53:21Z",
-    "title": "Letter three-axis runner-up concordance",
+    "cycle_id": "STB-FM-0006-20261220T092321Z",
+    "scheduled_for_utc": "2026-12-20T09:23:21Z",
+    "title": "Letter widened A rank and exact support ceiling",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T085321Z.json",
-    "sha256": "d72b02c39c5cab5aaf1f61d758df34aa29bd2244778aa59fc9a80ca554123bed"
+    "path": "research/cycles/STB-FM-0006-20261220T092321Z.json",
+    "sha256": "7961324c96282391ad3191cfe9d0929abf6acf0c460a03a3cc15f0c4b4e37c1b"
   },
   "cycles": [
     {
@@ -1499,6 +1499,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T085321Z.json",
       "sha256": "d72b02c39c5cab5aaf1f61d758df34aa29bd2244778aa59fc9a80ca554123bed"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T092321Z",
+      "scheduled_for_utc": "2026-12-20T09:23:21Z",
+      "title": "Letter widened A rank and exact support ceiling",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T092321Z.json",
+      "sha256": "7961324c96282391ad3191cfe9d0929abf6acf0c460a03a3cc15f0c4b4e37c1b"
     }
   ],
   "historical_anchors": {
@@ -3063,6 +3071,18 @@
       "size_bytes": 160830,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-runner-concordance-20261220/SHA256SUMS",
       "manifest_sha256": "4aed0373a4079353a2a5289d4e15d3c9365dbffd97126dfb81199f90d355e247",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter widened A rank and exact support ceiling",
+      "related_cycle_id": "STB-FM-0006-20261220T092321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-widened-rank-20261220.zip",
+      "sha256": "5df271985f67551c65fbd53a9d6fea5bb1aa677f4d65836dcf9922ab0099b551",
+      "size_bytes": 162043,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-widened-rank-20261220/SHA256SUMS",
+      "manifest_sha256": "a0086a9b9fa18dd5636df83e22c3b9dc36599d387e3c8aabeb7563072590a461",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
