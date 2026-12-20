@@ -143,6 +143,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Letter three-axis runner-up concordance](research/artifacts/stb-fm-0006-letter-runner-concordance-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-runner-concordance-20261220.zip)): measured research evidence.
 - [Letter widened A rank and exact support ceiling](research/artifacts/stb-fm-0006-letter-widened-rank-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-widened-rank-20261220.zip)): measured research evidence.
 - [Letter direct contested-label margin](research/artifacts/stb-fm-0006-letter-contested-margin-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contested-margin-20261220.zip)): measured research evidence.
+- [Letter identity-disjoint contested-label calibration](research/artifacts/stb-fm-0006-letter-contested-fit-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contested-fit-20261220.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
