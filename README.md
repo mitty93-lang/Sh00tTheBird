@@ -166,6 +166,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Letter within-dose pair-ranking calibration](research/artifacts/stb-fm-0006-letter-contest-pairwise-fit-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-pairwise-fit-20261220.zip)): measured research evidence.
 - [Letter independent-identity role shrinkage](research/artifacts/stb-fm-0006-letter-contest-role-support-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-role-support-20261220.zip)): measured research evidence.
 - [Letter role offsets with numeric direction constraints](research/artifacts/stb-fm-0006-letter-contest-shape-roles-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-shape-roles-20261220.zip)): measured research evidence.
+- [Letter matched-dose training consistency](research/artifacts/stb-fm-0006-letter-contest-consistency-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-consistency-20261220.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

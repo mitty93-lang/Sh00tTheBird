@@ -1,0 +1,53 @@
+"""Fit a disputed class scorer on training rows only; no dev refit."""
+import numpy as np
+from sklearn.linear_model import LogisticRegression
+from cell_gate import gate
+from widened_rank import support
+from contest_identity_weight import weights
+from contested_pair_prior import PairPrior
+from contested_pair_uncertainty import UncertainPairPrior
+from contested_pair_hierarchy import HierarchicalPairPrior
+from contested_monotone import model as monotone_model
+from contested_spline import Spline
+from contest_dose_robust import DoseRobust
+from contest_pairwise_fit import PairRank
+from contest_role_support import RoleSupport
+from contest_shape_roles import ShapeRoles
+from contest_consistency import Consistency
+
+def calibrate(training,development,identity_weighted=False,empirical_prior=False,uncertain_prior=False,hierarchical_prior=False,monotone=False,spline=False,dose_robust=False,pairwise=False,role_support=False,shape_roles=False,consistency=False):
+    x,y,i=[np.concatenate([c[j] for c in training]) for j in range(3)]
+    settings=[set(c[2]) for c in development]
+    if any(set(i).intersection(ids) for ids in settings):
+        raise ValueError('training and calibration identities overlap')
+    meta=dict(fit_identities=len(set(i)),fit_rows=len(y),fit_correct=int(y.sum()),
+              dev_identities=len(set().union(*settings)),dev_rows_by_dose=[len(c[1]) for c in development],
+              support_ceiling=0)
+    if len(set(y))<2:return None,None,meta
+    model=Consistency() if consistency else ShapeRoles() if shape_roles else RoleSupport() if role_support else PairRank() if pairwise else DoseRobust() if dose_robust else Spline() if spline else monotone_model() if monotone else HierarchicalPairPrior() if hierarchical_prior else UncertainPairPrior() if uncertain_prior else PairPrior() if empirical_prior else LogisticRegression(C=1,solver='lbfgs')
+    if consistency:
+        g=np.concatenate([np.full(len(c[1]),j%3) for j,c in enumerate(training)])
+        w=weights(i);model.fit(x,y,i,g,w)
+        meta.update(matched_cross_dose_training_groups=model.paired_groups,total_fit_weight=float(w.sum()))
+    elif shape_roles:
+        w=weights(i);model.fit(x,y,w)
+        meta.update(constrained_numeric_axes=4,numeric_axes_at_zero=int((model.w[1:5]==0).sum()),total_fit_weight=float(w.sum()))
+    elif role_support:
+        w=weights(i);model.fit(x,y,i,w)
+        c=model.counts
+        meta.update(nonzero_role_features=int((c>0).sum()),sparse_role_features=int(((c>0)&(c<8)).sum()),total_fit_weight=float(w.sum()))
+    elif dose_robust or pairwise:
+        g=np.concatenate([np.full(len(c[1]),j%3) for j,c in enumerate(training)])
+        w=weights(i);model.fit(x,y,g,w)
+        meta.update(training_dose_weights=[float(w[g==j].sum()) for j in range(3)],total_fit_weight=float(w.sum()))
+        if pairwise:meta["training_pairs_by_informative_dose"]=[len(p)*len(n) for p,n,_ in model.pairs]
+    elif identity_weighted:
+        w=weights(i); model.fit(x,y,sample_weight=w)
+        meta.update(positive_fit_weight=float(w[y==1].sum()),negative_fit_weight=float(w[y==0].sum()),total_fit_weight=float(w.sum()))
+    else:model.fit(x,y)
+    buckets=[]
+    for fx,z,_ in development:
+        bins=model.predict_proba(fx)[:,1] if len(z) else []
+        buckets.append(list(zip(bins,z)))
+    meta['support_ceiling']=support(buckets)
+    return gate(buckets),model,meta

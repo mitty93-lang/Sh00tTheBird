@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 211,
+  "cycle_count": 212,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T212321Z",
-    "scheduled_for_utc": "2026-12-20T21:23:21Z",
-    "title": "Letter role offsets with numeric direction constraints",
+    "cycle_id": "STB-FM-0006-20261220T215321Z",
+    "scheduled_for_utc": "2026-12-20T21:53:21Z",
+    "title": "Letter matched-dose training consistency",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T212321Z.json",
-    "sha256": "f4d0392bbda998b435029e208d0819ae22d4a433890f5b2b13d0c312c201cab6"
+    "path": "research/cycles/STB-FM-0006-20261220T215321Z.json",
+    "sha256": "14d7c5860e7af9683ca1f15e4cc0505069327bf12cd8e7c7616520f998c69b04"
   },
   "cycles": [
     {
@@ -1699,6 +1699,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T212321Z.json",
       "sha256": "f4d0392bbda998b435029e208d0819ae22d4a433890f5b2b13d0c312c201cab6"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T215321Z",
+      "scheduled_for_utc": "2026-12-20T21:53:21Z",
+      "title": "Letter matched-dose training consistency",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T215321Z.json",
+      "sha256": "14d7c5860e7af9683ca1f15e4cc0505069327bf12cd8e7c7616520f998c69b04"
     }
   ],
   "historical_anchors": {
@@ -3563,6 +3571,18 @@
       "size_bytes": 195612,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-shape-roles-20261220/SHA256SUMS",
       "manifest_sha256": "be6ed7aa27457820ec4be76afed1ca9a55c357beaab9d6c12fc93dda99299b15",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter matched-dose training consistency",
+      "related_cycle_id": "STB-FM-0006-20261220T215321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-consistency-20261220.zip",
+      "sha256": "99ea8f38bce452948da97c46fee8b099f9453bf65cd1b263e4df72a701fe6533",
+      "size_bytes": 197377,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-consistency-20261220/SHA256SUMS",
+      "manifest_sha256": "06d5c9bf84414687cabf98a45fec0ededa07e8fba771d77de2378433ca9bddca",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
