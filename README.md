@@ -153,6 +153,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Letter symmetric out-of-fold rival-pair calibration](research/artifacts/stb-fm-0006-letter-contest-oof-pair-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-pair-20261220.zip)): measured research evidence.
 - [Letter directed confusion-role calibration](research/artifacts/stb-fm-0006-letter-contest-oof-directed-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-directed-20261220.zip)): measured research evidence.
 - [Letter separately smoothed confusion prior](research/artifacts/stb-fm-0006-letter-contest-oof-prior-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-prior-20261220.zip)): measured research evidence.
+- [Letter lower-tail confusion prior](research/artifacts/stb-fm-0006-letter-contest-oof-uncertainty-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-uncertainty-20261220.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

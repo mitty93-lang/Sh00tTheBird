@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 198,
+  "cycle_count": 199,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T145321Z",
-    "scheduled_for_utc": "2026-12-20T14:53:21Z",
-    "title": "Letter separately smoothed confusion prior",
+    "cycle_id": "STB-FM-0006-20261220T152321Z",
+    "scheduled_for_utc": "2026-12-20T15:23:21Z",
+    "title": "Letter lower-tail confusion prior",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T145321Z.json",
-    "sha256": "a61410c78c9d2fa3d7b2487313b598f5a9476dd6d4578326aa7d79d1ab0a6716"
+    "path": "research/cycles/STB-FM-0006-20261220T152321Z.json",
+    "sha256": "391f6176e5e135f1916bf7d3e5751611b3dc9a561241ea06da9ffb08e2b58fc6"
   },
   "cycles": [
     {
@@ -1595,6 +1595,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T145321Z.json",
       "sha256": "a61410c78c9d2fa3d7b2487313b598f5a9476dd6d4578326aa7d79d1ab0a6716"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T152321Z",
+      "scheduled_for_utc": "2026-12-20T15:23:21Z",
+      "title": "Letter lower-tail confusion prior",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T152321Z.json",
+      "sha256": "391f6176e5e135f1916bf7d3e5751611b3dc9a561241ea06da9ffb08e2b58fc6"
     }
   ],
   "historical_anchors": {
@@ -3303,6 +3311,18 @@
       "size_bytes": 177546,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-prior-20261220/SHA256SUMS",
       "manifest_sha256": "5f252e04e1ff811d5d895284d7cd52c4e3da3534e29c53be5b42e113fc8e4a61",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter lower-tail confusion prior",
+      "related_cycle_id": "STB-FM-0006-20261220T152321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-uncertainty-20261220.zip",
+      "sha256": "55a07e3ffd531d8a1b79bcbfc135f02bf4f1d4f52453b4a352df9aa72b140f21",
+      "size_bytes": 178878,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-uncertainty-20261220/SHA256SUMS",
+      "manifest_sha256": "ccf34a48f8cae7153178debd156b6130217d21be354774348573b35b0bba08d8",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
