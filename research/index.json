@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 210,
+  "cycle_count": 211,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T205321Z",
-    "scheduled_for_utc": "2026-12-20T20:53:21Z",
-    "title": "Letter independent-identity role shrinkage",
+    "cycle_id": "STB-FM-0006-20261220T212321Z",
+    "scheduled_for_utc": "2026-12-20T21:23:21Z",
+    "title": "Letter role offsets with numeric direction constraints",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T205321Z.json",
-    "sha256": "43709147f0c3594a49b12cf245589abe39bb2c18a9509851dd57b91bad1ffafd"
+    "path": "research/cycles/STB-FM-0006-20261220T212321Z.json",
+    "sha256": "f4d0392bbda998b435029e208d0819ae22d4a433890f5b2b13d0c312c201cab6"
   },
   "cycles": [
     {
@@ -1691,6 +1691,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T205321Z.json",
       "sha256": "43709147f0c3594a49b12cf245589abe39bb2c18a9509851dd57b91bad1ffafd"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T212321Z",
+      "scheduled_for_utc": "2026-12-20T21:23:21Z",
+      "title": "Letter role offsets with numeric direction constraints",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T212321Z.json",
+      "sha256": "f4d0392bbda998b435029e208d0819ae22d4a433890f5b2b13d0c312c201cab6"
     }
   ],
   "historical_anchors": {
@@ -3543,6 +3551,18 @@
       "size_bytes": 193911,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-role-support-20261220/SHA256SUMS",
       "manifest_sha256": "3dff84a808c3826e63d969e50ffbc0d920cc0bd48d9cfd47450050b40cdf5a1b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter role offsets with numeric direction constraints",
+      "related_cycle_id": "STB-FM-0006-20261220T212321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-shape-roles-20261220.zip",
+      "sha256": "da817143d657efb9e1086e83123c5cdabacd26305efadd590ef8716cc1fc2045",
+      "size_bytes": 195612,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-shape-roles-20261220/SHA256SUMS",
+      "manifest_sha256": "be6ed7aa27457820ec4be76afed1ca9a55c357beaab9d6c12fc93dda99299b15",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
