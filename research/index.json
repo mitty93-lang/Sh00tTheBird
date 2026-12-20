@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 182,
+  "cycle_count": 183,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T065321Z",
-    "scheduled_for_utc": "2026-12-20T06:53:21Z",
-    "title": "STB-FM-0006 entropy confidence ranking",
+    "cycle_id": "STB-FM-0006-20261220T072321Z",
+    "scheduled_for_utc": "2026-12-20T07:23:21Z",
+    "title": "STB-FM-0006 two-rival confidence ranking",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T065321Z.json",
-    "sha256": "ffb733f899459d3bbd4b713b1a99bf2abb63d69321d9600aa00f88ea1bf37c92"
+    "path": "research/cycles/STB-FM-0006-20261220T072321Z.json",
+    "sha256": "8f63704f87fa3653094f21cd5255e1f3c269bb1414a88c6e7949ed8d8e0f4c5c"
   },
   "cycles": [
     {
@@ -1467,6 +1467,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T065321Z.json",
       "sha256": "ffb733f899459d3bbd4b713b1a99bf2abb63d69321d9600aa00f88ea1bf37c92"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T072321Z",
+      "scheduled_for_utc": "2026-12-20T07:23:21Z",
+      "title": "STB-FM-0006 two-rival confidence ranking",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T072321Z.json",
+      "sha256": "8f63704f87fa3653094f21cd5255e1f3c269bb1414a88c6e7949ed8d8e0f4c5c"
     }
   ],
   "historical_anchors": {
@@ -2983,6 +2991,18 @@
       "size_bytes": 153522,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-entropy-rank-20261220/SHA256SUMS",
       "manifest_sha256": "2b6b3187e26fb11e8ac97de11b2576407ff7528636e2fd07270479a466aab028",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 two-rival confidence ranking",
+      "related_cycle_id": "STB-FM-0006-20261220T072321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-rival-pressure-20261220.zip",
+      "sha256": "0106755d5619473c6ac773d657100bd9927df624447c2839cbd0a1940799ad7a",
+      "size_bytes": 154449,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-rival-pressure-20261220/SHA256SUMS",
+      "manifest_sha256": "cd31bfe9e637a456f0df64939806d1d45ff5bb600c090fbe067f68d5896193ac",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

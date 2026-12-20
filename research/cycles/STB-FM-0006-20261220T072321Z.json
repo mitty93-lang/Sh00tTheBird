@@ -1,0 +1,46 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T072321Z",
+  "scheduled_for_utc": "2026-12-20T07:23:21Z",
+  "title": "STB-FM-0006 two-rival confidence ranking",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T07:25:08.274900+00:00",
+  "result": "Winner margin against the average of two rivals adds coverage but misses held precision in every full dose.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_eligible": 251,
+    "cutoff": 0.02516309412861137,
+    "full_correct_wrong": [
+      [
+        105,
+        14
+      ],
+      [
+        82,
+        18
+      ],
+      [
+        82,
+        16
+      ],
+      [
+        110,
+        13
+      ],
+      [
+        102,
+        12
+      ]
+    ]
+  },
+  "evidence_report_sha256": "a2a6e6e8ca15a98c2e9c8277f2eaa442794e234b53202bdb8682c01e473d7c5a",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
