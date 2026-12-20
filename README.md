@@ -148,6 +148,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Letter identity-balanced neighbor calibration](research/artifacts/stb-fm-0006-letter-contest-neighbors-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-neighbors-20261220.zip)): measured research evidence.
 - [Letter training-side contested calibration](research/artifacts/stb-fm-0006-letter-contest-train-side-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-train-side-20261220.zip)): measured research evidence.
 - [Letter out-of-fold contested training support](research/artifacts/stb-fm-0006-letter-contest-oof-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-20261220.zip)): measured research evidence.
+- [Letter identity-balanced out-of-fold calibration](research/artifacts/stb-fm-0006-letter-contest-oof-identity-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-identity-20261220.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

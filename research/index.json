@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 193,
+  "cycle_count": 194,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T122321Z",
-    "scheduled_for_utc": "2026-12-20T12:23:21Z",
-    "title": "Letter out-of-fold contested training support",
+    "cycle_id": "STB-FM-0006-20261220T125321Z",
+    "scheduled_for_utc": "2026-12-20T12:53:21Z",
+    "title": "Letter identity-balanced out-of-fold calibration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T122321Z.json",
-    "sha256": "9dc562e1b8d42b9ace5acd6336c238fe6df35df5ed0493e1187b7ee7e8b68a0e"
+    "path": "research/cycles/STB-FM-0006-20261220T125321Z.json",
+    "sha256": "8bc889370b33c6a9297892f50746b7ef28fd8291c3230ff31ce8948c336c78a4"
   },
   "cycles": [
     {
@@ -1555,6 +1555,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T122321Z.json",
       "sha256": "9dc562e1b8d42b9ace5acd6336c238fe6df35df5ed0493e1187b7ee7e8b68a0e"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T125321Z",
+      "scheduled_for_utc": "2026-12-20T12:53:21Z",
+      "title": "Letter identity-balanced out-of-fold calibration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T125321Z.json",
+      "sha256": "8bc889370b33c6a9297892f50746b7ef28fd8291c3230ff31ce8948c336c78a4"
     }
   ],
   "historical_anchors": {
@@ -3203,6 +3211,18 @@
       "size_bytes": 171400,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-20261220/SHA256SUMS",
       "manifest_sha256": "97c803447f9d1288543ff51dcffb290e7ed363b7a00f419ae79e88312a83e662",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter identity-balanced out-of-fold calibration",
+      "related_cycle_id": "STB-FM-0006-20261220T125321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-identity-20261220.zip",
+      "sha256": "bd1ab1a53e761153f0c6a1c264abd0fa815883e20e844f59ca0038306c19238a",
+      "size_bytes": 172503,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-identity-20261220/SHA256SUMS",
+      "manifest_sha256": "72487355e6861b2e2b22e438aaf7e884880133bfcf6f73b47558b719d40f0049",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
