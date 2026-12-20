@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 196,
+  "cycle_count": 197,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T135321Z",
-    "scheduled_for_utc": "2026-12-20T13:53:21Z",
-    "title": "Letter symmetric out-of-fold rival-pair calibration",
+    "cycle_id": "STB-FM-0006-20261220T142321Z",
+    "scheduled_for_utc": "2026-12-20T14:23:21Z",
+    "title": "Letter directed confusion-role calibration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T135321Z.json",
-    "sha256": "ddbdd30cb9771f69666d7a96b336fe3e7463729f10afe3f720b11aa644c4b8f1"
+    "path": "research/cycles/STB-FM-0006-20261220T142321Z.json",
+    "sha256": "6c8c553c7d556b1d5c904c6a2563421a741db460143c716416c0d2d634933bec"
   },
   "cycles": [
     {
@@ -1579,6 +1579,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T135321Z.json",
       "sha256": "ddbdd30cb9771f69666d7a96b336fe3e7463729f10afe3f720b11aa644c4b8f1"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T142321Z",
+      "scheduled_for_utc": "2026-12-20T14:23:21Z",
+      "title": "Letter directed confusion-role calibration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T142321Z.json",
+      "sha256": "6c8c553c7d556b1d5c904c6a2563421a741db460143c716416c0d2d634933bec"
     }
   ],
   "historical_anchors": {
@@ -3263,6 +3271,18 @@
       "size_bytes": 174910,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-pair-20261220/SHA256SUMS",
       "manifest_sha256": "4d20dc56a675f0fffad3be494e30e98579492b385795bdcfb44ad37b5ab3b435",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter directed confusion-role calibration",
+      "related_cycle_id": "STB-FM-0006-20261220T142321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-directed-20261220.zip",
+      "sha256": "34a216b5b9ded9c40153995b298a8f56e136dd4642843a769e0e62432d1dd904",
+      "size_bytes": 176044,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-directed-20261220/SHA256SUMS",
+      "manifest_sha256": "f0adffb16f43790b0d752545784e2b8a096c2ca9eb6fc38b2c48c5d9610afb0b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
