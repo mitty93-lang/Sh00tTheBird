@@ -1,0 +1,28 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T045321Z",
+  "scheduled_for_utc": "2026-12-20T04:53:21Z",
+  "title": "STB-FM-0006 distinct-identity calibration validation",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T04:50:47.959504+00:00",
+  "result": "Development threshold from even identities fails disjoint odd-ID validation 26/29; no applied held threshold.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "validation": [
+      26,
+      3
+    ],
+    "fit_threshold": 0.07642124883504194,
+    "held_additions": 0
+  },
+  "evidence_report_sha256": "7a0e3abd281c7e8fa8017b27d264dd9b427d45f4f91a29d8754648cba3f2f856",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

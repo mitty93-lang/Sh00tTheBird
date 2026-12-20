@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 177,
+  "cycle_count": 178,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T042321Z",
-    "scheduled_for_utc": "2026-12-20T04:23:21Z",
-    "title": "STB-FM-0006 identity-balanced rescue gate",
+    "cycle_id": "STB-FM-0006-20261220T045321Z",
+    "scheduled_for_utc": "2026-12-20T04:53:21Z",
+    "title": "STB-FM-0006 distinct-identity calibration validation",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T042321Z.json",
-    "sha256": "761b0c4fca7db98357e3158179c475587e3bbd7b83fe65e6b9557a62f7f8dc93"
+    "path": "research/cycles/STB-FM-0006-20261220T045321Z.json",
+    "sha256": "d21df23628c72311aac612a9562bc37f0b73595de8f30c5f9eec6bef4d7b4a34"
   },
   "cycles": [
     {
@@ -1427,6 +1427,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T042321Z.json",
       "sha256": "761b0c4fca7db98357e3158179c475587e3bbd7b83fe65e6b9557a62f7f8dc93"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T045321Z",
+      "scheduled_for_utc": "2026-12-20T04:53:21Z",
+      "title": "STB-FM-0006 distinct-identity calibration validation",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T045321Z.json",
+      "sha256": "d21df23628c72311aac612a9562bc37f0b73595de8f30c5f9eec6bef4d7b4a34"
     }
   ],
   "historical_anchors": {
@@ -2883,6 +2891,18 @@
       "size_bytes": 148910,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-identity-gate-20261220/SHA256SUMS",
       "manifest_sha256": "7dc1261d2fb20c7046ac5c582d9db5b1ccf9ee56b74d1d455c6d545522f0f320",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 distinct-identity calibration validation",
+      "related_cycle_id": "STB-FM-0006-20261220T045321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-identity-validation-20261220.zip",
+      "sha256": "9b9933cb591b759b8a939893f5d3cdeb8d8f20a9e86d7afb0d7e850f7ce4b84e",
+      "size_bytes": 149867,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-identity-validation-20261220/SHA256SUMS",
+      "manifest_sha256": "f3639b25494a0aa7c6f693719f8f6150e52dea865e8e3651977e9866ac2c458c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
