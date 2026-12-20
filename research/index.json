@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 209,
+  "cycle_count": 210,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T202321Z",
-    "scheduled_for_utc": "2026-12-20T20:23:21Z",
-    "title": "Letter within-dose pair-ranking calibration",
+    "cycle_id": "STB-FM-0006-20261220T205321Z",
+    "scheduled_for_utc": "2026-12-20T20:53:21Z",
+    "title": "Letter independent-identity role shrinkage",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T202321Z.json",
-    "sha256": "8207bf341295ba1bb0e5dc4dcbdc907755d5bf2f124e661bcb920882b08c668a"
+    "path": "research/cycles/STB-FM-0006-20261220T205321Z.json",
+    "sha256": "43709147f0c3594a49b12cf245589abe39bb2c18a9509851dd57b91bad1ffafd"
   },
   "cycles": [
     {
@@ -1683,6 +1683,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T202321Z.json",
       "sha256": "8207bf341295ba1bb0e5dc4dcbdc907755d5bf2f124e661bcb920882b08c668a"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T205321Z",
+      "scheduled_for_utc": "2026-12-20T20:53:21Z",
+      "title": "Letter independent-identity role shrinkage",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T205321Z.json",
+      "sha256": "43709147f0c3594a49b12cf245589abe39bb2c18a9509851dd57b91bad1ffafd"
     }
   ],
   "historical_anchors": {
@@ -3523,6 +3531,18 @@
       "size_bytes": 192652,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-pairwise-fit-20261220/SHA256SUMS",
       "manifest_sha256": "8d00b27637e464c60bbc39141a9a7a977a12bc6fc5fe2cef4a498530a3d5e9c7",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter independent-identity role shrinkage",
+      "related_cycle_id": "STB-FM-0006-20261220T205321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-role-support-20261220.zip",
+      "sha256": "6a111225ca0d32da28236be00d6b8bccb4e56e919df7a07aca61f09161198615",
+      "size_bytes": 193911,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-role-support-20261220/SHA256SUMS",
+      "manifest_sha256": "3dff84a808c3826e63d969e50ffbc0d920cc0bd48d9cfd47450050b40cdf5a1b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
