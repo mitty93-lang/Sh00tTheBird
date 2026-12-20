@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 171,
+  "cycle_count": 172,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T012321Z",
-    "scheduled_for_utc": "2026-12-20T01:23:21Z",
-    "title": "STB-FM-0006 glyph-bucket rescue",
+    "cycle_id": "STB-FM-0006-20261220T015321Z",
+    "scheduled_for_utc": "2026-12-20T01:53:21Z",
+    "title": "STB-FM-0006 confidence spread penalty",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T012321Z.json",
-    "sha256": "f86bba13af8ef4177aa869d242feaba2ab3f91141a61d189538acf350cc3593c"
+    "path": "research/cycles/STB-FM-0006-20261220T015321Z.json",
+    "sha256": "5e0678ea46b49074869cfa352c02e425680d40e802ead56d87055cf9a77a68e9"
   },
   "cycles": [
     {
@@ -1379,6 +1379,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T012321Z.json",
       "sha256": "f86bba13af8ef4177aa869d242feaba2ab3f91141a61d189538acf350cc3593c"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T015321Z",
+      "scheduled_for_utc": "2026-12-20T01:53:21Z",
+      "title": "STB-FM-0006 confidence spread penalty",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T015321Z.json",
+      "sha256": "5e0678ea46b49074869cfa352c02e425680d40e802ead56d87055cf9a77a68e9"
     }
   ],
   "historical_anchors": {
@@ -2763,6 +2771,18 @@
       "size_bytes": 143256,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-glyph-bucket-20261220/SHA256SUMS",
       "manifest_sha256": "3cd838ef63f4fb396d52e5ebd3eadfe796f0e0f6d6396116fbdcedae54035c90",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 confidence spread penalty",
+      "related_cycle_id": "STB-FM-0006-20261220T015321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-spread-penalty-20261220.zip",
+      "sha256": "e0ac5638b70d17fc99e01794eed1e7ecb085987984085e22369e23715fc8c2f9",
+      "size_bytes": 143854,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-spread-penalty-20261220/SHA256SUMS",
+      "manifest_sha256": "8037c22fe4866ffa9eeb17bd69bdfefb0bdbbb0f820f8ce9e962333ebebffb82",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
