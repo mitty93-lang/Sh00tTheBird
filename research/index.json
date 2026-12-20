@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 197,
+  "cycle_count": 198,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T142321Z",
-    "scheduled_for_utc": "2026-12-20T14:23:21Z",
-    "title": "Letter directed confusion-role calibration",
+    "cycle_id": "STB-FM-0006-20261220T145321Z",
+    "scheduled_for_utc": "2026-12-20T14:53:21Z",
+    "title": "Letter separately smoothed confusion prior",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T142321Z.json",
-    "sha256": "6c8c553c7d556b1d5c904c6a2563421a741db460143c716416c0d2d634933bec"
+    "path": "research/cycles/STB-FM-0006-20261220T145321Z.json",
+    "sha256": "a61410c78c9d2fa3d7b2487313b598f5a9476dd6d4578326aa7d79d1ab0a6716"
   },
   "cycles": [
     {
@@ -1587,6 +1587,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T142321Z.json",
       "sha256": "6c8c553c7d556b1d5c904c6a2563421a741db460143c716416c0d2d634933bec"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T145321Z",
+      "scheduled_for_utc": "2026-12-20T14:53:21Z",
+      "title": "Letter separately smoothed confusion prior",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T145321Z.json",
+      "sha256": "a61410c78c9d2fa3d7b2487313b598f5a9476dd6d4578326aa7d79d1ab0a6716"
     }
   ],
   "historical_anchors": {
@@ -3283,6 +3291,18 @@
       "size_bytes": 176044,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-directed-20261220/SHA256SUMS",
       "manifest_sha256": "f0adffb16f43790b0d752545784e2b8a096c2ca9eb6fc38b2c48c5d9610afb0b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter separately smoothed confusion prior",
+      "related_cycle_id": "STB-FM-0006-20261220T145321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-prior-20261220.zip",
+      "sha256": "931f1eeaa2963798f51226813b3491b5cbaa961ff4a5077824275f89ba6a7fe2",
+      "size_bytes": 177546,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-prior-20261220/SHA256SUMS",
+      "manifest_sha256": "5f252e04e1ff811d5d895284d7cd52c4e3da3534e29c53be5b42e113fc8e4a61",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
