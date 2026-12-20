@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 208,
+  "cycle_count": 209,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T195321Z",
-    "scheduled_for_utc": "2026-12-20T19:53:21Z",
-    "title": "Letter smooth worst-training-dose calibration",
+    "cycle_id": "STB-FM-0006-20261220T202321Z",
+    "scheduled_for_utc": "2026-12-20T20:23:21Z",
+    "title": "Letter within-dose pair-ranking calibration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T195321Z.json",
-    "sha256": "b511259b914b0f1c80251df720154dc8a7ee2e80d106269fad9ed38a81aa3a3b"
+    "path": "research/cycles/STB-FM-0006-20261220T202321Z.json",
+    "sha256": "8207bf341295ba1bb0e5dc4dcbdc907755d5bf2f124e661bcb920882b08c668a"
   },
   "cycles": [
     {
@@ -1675,6 +1675,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T195321Z.json",
       "sha256": "b511259b914b0f1c80251df720154dc8a7ee2e80d106269fad9ed38a81aa3a3b"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T202321Z",
+      "scheduled_for_utc": "2026-12-20T20:23:21Z",
+      "title": "Letter within-dose pair-ranking calibration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T202321Z.json",
+      "sha256": "8207bf341295ba1bb0e5dc4dcbdc907755d5bf2f124e661bcb920882b08c668a"
     }
   ],
   "historical_anchors": {
@@ -3503,6 +3511,18 @@
       "size_bytes": 190661,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-dose-robust-20261220/SHA256SUMS",
       "manifest_sha256": "bafc892aa688f2f05a0d8898cb4411d90d2e58c04aeb5685056e7a26f5542f15",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter within-dose pair-ranking calibration",
+      "related_cycle_id": "STB-FM-0006-20261220T202321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-pairwise-fit-20261220.zip",
+      "sha256": "3d8e5546b34150eb931acac679cbb3d56a941a271d3bdc89d0dce1d01fa35348",
+      "size_bytes": 192652,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-pairwise-fit-20261220/SHA256SUMS",
+      "manifest_sha256": "8d00b27637e464c60bbc39141a9a7a977a12bc6fc5fe2cef4a498530a3d5e9c7",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
