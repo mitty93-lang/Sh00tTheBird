@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 200,
+  "cycle_count": 201,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T155321Z",
-    "scheduled_for_utc": "2026-12-20T15:53:21Z",
-    "title": "Letter leave-confusion-out hierarchical posterior",
+    "cycle_id": "STB-FM-0006-20261220T162321Z",
+    "scheduled_for_utc": "2026-12-20T16:23:21Z",
+    "title": "Letter shape-constrained nonlinear contested score",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T155321Z.json",
-    "sha256": "a7961ac894176802bd2a8f12deb48d12a48208c0827b104b5e875bff2e4b9683"
+    "path": "research/cycles/STB-FM-0006-20261220T162321Z.json",
+    "sha256": "d33ebcfb23036440b7ffaa89ecea0f9b4bf001b0aec2af9770ed852aa042b2d3"
   },
   "cycles": [
     {
@@ -1611,6 +1611,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T155321Z.json",
       "sha256": "a7961ac894176802bd2a8f12deb48d12a48208c0827b104b5e875bff2e4b9683"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T162321Z",
+      "scheduled_for_utc": "2026-12-20T16:23:21Z",
+      "title": "Letter shape-constrained nonlinear contested score",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T162321Z.json",
+      "sha256": "d33ebcfb23036440b7ffaa89ecea0f9b4bf001b0aec2af9770ed852aa042b2d3"
     }
   ],
   "historical_anchors": {
@@ -3343,6 +3351,18 @@
       "size_bytes": 180396,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-hierarchy-20261220/SHA256SUMS",
       "manifest_sha256": "9d9fb263a11429b68d48a902a17e3b2a319984ddb13857d2b32356900e11718f",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter shape-constrained nonlinear contested score",
+      "related_cycle_id": "STB-FM-0006-20261220T162321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-monotone-20261220.zip",
+      "sha256": "851b5891f9128a3c6adbc06be8f4def8d8826c4dc35dd29da3739a545ad564d5",
+      "size_bytes": 181413,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-monotone-20261220/SHA256SUMS",
+      "manifest_sha256": "bfa9bc2fbe428d21dd8a2022312aa7133d0fee2af56ec79f490f5f26d9f7066b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
