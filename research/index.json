@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 212,
+  "cycle_count": 213,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T215321Z",
-    "scheduled_for_utc": "2026-12-20T21:53:21Z",
-    "title": "Letter matched-dose training consistency",
+    "cycle_id": "STB-FM-0006-20261220T222321Z",
+    "scheduled_for_utc": "2026-12-20T22:23:21Z",
+    "title": "Letter crossed regime and dose consistency",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T215321Z.json",
-    "sha256": "14d7c5860e7af9683ca1f15e4cc0505069327bf12cd8e7c7616520f998c69b04"
+    "path": "research/cycles/STB-FM-0006-20261220T222321Z.json",
+    "sha256": "a66332cae20ba7e2107970fe5a159b3d8ef65c64a529806762fcec18c62dec05"
   },
   "cycles": [
     {
@@ -1707,6 +1707,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T215321Z.json",
       "sha256": "14d7c5860e7af9683ca1f15e4cc0505069327bf12cd8e7c7616520f998c69b04"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T222321Z",
+      "scheduled_for_utc": "2026-12-20T22:23:21Z",
+      "title": "Letter crossed regime and dose consistency",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T222321Z.json",
+      "sha256": "a66332cae20ba7e2107970fe5a159b3d8ef65c64a529806762fcec18c62dec05"
     }
   ],
   "historical_anchors": {
@@ -3583,6 +3591,18 @@
       "size_bytes": 197377,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-consistency-20261220/SHA256SUMS",
       "manifest_sha256": "06d5c9bf84414687cabf98a45fec0ededa07e8fba771d77de2378433ca9bddca",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter crossed regime and dose consistency",
+      "related_cycle_id": "STB-FM-0006-20261220T222321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-cross-regime-20261220.zip",
+      "sha256": "90a6a8b06e519952e412c1100f91b14fbf3c272bfeaa213c5b096b85e3f1a875",
+      "size_bytes": 198682,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-cross-regime-20261220/SHA256SUMS",
+      "manifest_sha256": "9c2d2ded27a09ab878cb51d50c7a9a852e68fc4bef9c842e69750be7585493ac",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
