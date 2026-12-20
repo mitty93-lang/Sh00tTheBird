@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 206,
+  "cycle_count": 207,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T185321Z",
-    "scheduled_for_utc": "2026-12-20T18:53:21Z",
-    "title": "Letter matched OOF contender coalescing",
+    "cycle_id": "STB-FM-0006-20261220T192321Z",
+    "scheduled_for_utc": "2026-12-20T19:23:21Z",
+    "title": "Letter conservative matched OOF training envelope",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T185321Z.json",
-    "sha256": "3eff827a16c089c68e1927471cbf4be45ac5c022b8a75d895b819d55540584e4"
+    "path": "research/cycles/STB-FM-0006-20261220T192321Z.json",
+    "sha256": "db99d8a9c1e8cfdab2ed4fe0adcac38733cfc49b2ee77e020b4c82076f8abeda"
   },
   "cycles": [
     {
@@ -1659,6 +1659,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T185321Z.json",
       "sha256": "3eff827a16c089c68e1927471cbf4be45ac5c022b8a75d895b819d55540584e4"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T192321Z",
+      "scheduled_for_utc": "2026-12-20T19:23:21Z",
+      "title": "Letter conservative matched OOF training envelope",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T192321Z.json",
+      "sha256": "db99d8a9c1e8cfdab2ed4fe0adcac38733cfc49b2ee77e020b4c82076f8abeda"
     }
   ],
   "historical_anchors": {
@@ -3463,6 +3471,18 @@
       "size_bytes": 188384,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-coalesce-20261220/SHA256SUMS",
       "manifest_sha256": "06490e9d0fed15dca60bb621666bcd20a2bd0a3760f30d714288c4fc4e48f24d",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter conservative matched OOF training envelope",
+      "related_cycle_id": "STB-FM-0006-20261220T192321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-envelope-20261220.zip",
+      "sha256": "a874245f95788fe6bd2823843f2378c3152f782b344f069df7301533a7745827",
+      "size_bytes": 189122,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-envelope-20261220/SHA256SUMS",
+      "manifest_sha256": "e2eaf64bd24e5b210a401018bf7c1e1636719fb4e86b58a1db1700b46eef95f2",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
