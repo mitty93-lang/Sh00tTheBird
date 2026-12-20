@@ -1,0 +1,109 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T112321Z",
+  "scheduled_for_utc": "2026-12-20T11:23:21Z",
+  "title": "Letter identity-balanced neighbor calibration",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T11:25:57.439856+00:00",
+  "result": "Identity-balanced five-neighbor votes did not meet the shared development support and precision threshold. Frozen held decisions unchanged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      },
+      "dense": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      },
+      "mild": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      }
+    },
+    "identity_balanced_neighborhood_calibration": {
+      "calibration_identities": 64,
+      "calibration_rows_by_dose": [
+        27,
+        21,
+        39
+      ],
+      "fit_identities": 35,
+      "positive_fit_identities": 31,
+      "support_ceiling": 0
+    },
+    "threshold": null
+  },
+  "evidence_report_sha256": "557b371c82227a7be2b37b0a74b4c58b989de7902dcef702cb7143d5d00ee7d4",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 190,
+  "cycle_count": 191,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T105321Z",
-    "scheduled_for_utc": "2026-12-20T10:53:21Z",
-    "title": "Letter monotone worst-dose contested ranking",
+    "cycle_id": "STB-FM-0006-20261220T112321Z",
+    "scheduled_for_utc": "2026-12-20T11:23:21Z",
+    "title": "Letter identity-balanced neighbor calibration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T105321Z.json",
-    "sha256": "dc0fc0e2883bfd3447133c63373d12814317fc499d0e703b6c983d5e99d4c16a"
+    "path": "research/cycles/STB-FM-0006-20261220T112321Z.json",
+    "sha256": "be16e73ed5896bb25be7dffabf8fd6b20473c2e2253eab8cec1f1ff49bb6509f"
   },
   "cycles": [
     {
@@ -1531,6 +1531,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T105321Z.json",
       "sha256": "dc0fc0e2883bfd3447133c63373d12814317fc499d0e703b6c983d5e99d4c16a"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T112321Z",
+      "scheduled_for_utc": "2026-12-20T11:23:21Z",
+      "title": "Letter identity-balanced neighbor calibration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T112321Z.json",
+      "sha256": "be16e73ed5896bb25be7dffabf8fd6b20473c2e2253eab8cec1f1ff49bb6509f"
     }
   ],
   "historical_anchors": {
@@ -3143,6 +3151,18 @@
       "size_bytes": 166639,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-rank-20261220/SHA256SUMS",
       "manifest_sha256": "24386fd36e91f0b4febd6d3d3199b2474ef5917ddda05e40247e967639ab7ad5",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter identity-balanced neighbor calibration",
+      "related_cycle_id": "STB-FM-0006-20261220T112321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-neighbors-20261220.zip",
+      "sha256": "f483f154a9b2c7946d8f90423489ef9352bf41cbe5ffb0f178bb8d174748c42d",
+      "size_bytes": 168289,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-neighbors-20261220/SHA256SUMS",
+      "manifest_sha256": "d3f2b3290246928b15a9c663d031aa032695b0cbfe10e6345886bbd827c3af4c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
