@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 213,
+  "cycle_count": 214,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T222321Z",
-    "scheduled_for_utc": "2026-12-20T22:23:21Z",
-    "title": "Letter crossed regime and dose consistency",
+    "cycle_id": "STB-FM-0006-20261220T225321Z",
+    "scheduled_for_utc": "2026-12-20T22:53:21Z",
+    "title": "Letter support-scaled training regime consistency",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T222321Z.json",
-    "sha256": "a66332cae20ba7e2107970fe5a159b3d8ef65c64a529806762fcec18c62dec05"
+    "path": "research/cycles/STB-FM-0006-20261220T225321Z.json",
+    "sha256": "fe22fd594471208526b880235296e224d80d2c84882a638774090eb6ab0990f0"
   },
   "cycles": [
     {
@@ -1715,6 +1715,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T222321Z.json",
       "sha256": "a66332cae20ba7e2107970fe5a159b3d8ef65c64a529806762fcec18c62dec05"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T225321Z",
+      "scheduled_for_utc": "2026-12-20T22:53:21Z",
+      "title": "Letter support-scaled training regime consistency",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T225321Z.json",
+      "sha256": "fe22fd594471208526b880235296e224d80d2c84882a638774090eb6ab0990f0"
     }
   ],
   "historical_anchors": {
@@ -3603,6 +3611,18 @@
       "size_bytes": 198682,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-cross-regime-20261220/SHA256SUMS",
       "manifest_sha256": "9c2d2ded27a09ab878cb51d50c7a9a852e68fc4bef9c842e69750be7585493ac",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter support-scaled training regime consistency",
+      "related_cycle_id": "STB-FM-0006-20261220T225321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-regime-support-20261220.zip",
+      "sha256": "0d3b834ff405fc7130952048b4503cecd494ea946f1fff2abce87cd5ff8c4d4f",
+      "size_bytes": 199902,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-regime-support-20261220/SHA256SUMS",
+      "manifest_sha256": "b1781146214db424e5553592ac7a1a227c1c0e8ca5af75658800b450804dd347",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

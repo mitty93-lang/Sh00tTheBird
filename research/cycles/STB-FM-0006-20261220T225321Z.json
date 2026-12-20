@@ -1,0 +1,114 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T225321Z",
+  "scheduled_for_utc": "2026-12-20T22:53:21Z",
+  "title": "Letter support-scaled training regime consistency",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T22:59:22.038287+00:00",
+  "result": "Training support scaling passed the development gate and was measured on frozen held cases without changing production defaults.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          25,
+          6
+        ],
+        "1": [
+          43,
+          6
+        ],
+        "2": [
+          58,
+          8
+        ],
+        "-1": [
+          41,
+          7
+        ],
+        "-2": [
+          55,
+          10
+        ]
+      },
+      "dense": {
+        "0": [
+          4,
+          3
+        ],
+        "1": [
+          9,
+          2
+        ],
+        "2": [
+          20,
+          3
+        ],
+        "-1": [
+          7,
+          3
+        ],
+        "-2": [
+          17,
+          3
+        ]
+      },
+      "mild": {
+        "0": [
+          19,
+          4
+        ],
+        "1": [
+          32,
+          4
+        ],
+        "2": [
+          43,
+          7
+        ],
+        "-1": [
+          31,
+          3
+        ],
+        "-2": [
+          37,
+          5
+        ]
+      }
+    },
+    "threshold": 0.8003817500321352,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 1266,
+      "fit_identities": 1044,
+      "fit_rows": 1589,
+      "matched_cross_dose_training_groups": 250,
+      "matched_cross_regime_training_groups": 62,
+      "support_ceiling": 21,
+      "total_fit_weight": 1044,
+      "training_regime_weight": 0.1987179487179487
+    }
+  },
+  "evidence_report_sha256": "49d8bd9bfbe2cbbc48973ac1c02f3b95b2471d35e04c927bda5392b8083bf5be",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
