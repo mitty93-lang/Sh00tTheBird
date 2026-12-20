@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 183,
+  "cycle_count": 184,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T072321Z",
-    "scheduled_for_utc": "2026-12-20T07:23:21Z",
-    "title": "STB-FM-0006 two-rival confidence ranking",
+    "cycle_id": "STB-FM-0006-20261220T075321Z",
+    "scheduled_for_utc": "2026-12-20T07:53:21Z",
+    "title": "Letter first-blocking-stage audit",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T072321Z.json",
-    "sha256": "8f63704f87fa3653094f21cd5255e1f3c269bb1414a88c6e7949ed8d8e0f4c5c"
+    "path": "research/cycles/STB-FM-0006-20261220T075321Z.json",
+    "sha256": "3117b530028110f0e821b31531e9bb35d40bb61ea1cb50695437178118b9097f"
   },
   "cycles": [
     {
@@ -1475,6 +1475,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T072321Z.json",
       "sha256": "8f63704f87fa3653094f21cd5255e1f3c269bb1414a88c6e7949ed8d8e0f4c5c"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T075321Z",
+      "scheduled_for_utc": "2026-12-20T07:53:21Z",
+      "title": "Letter first-blocking-stage audit",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T075321Z.json",
+      "sha256": "3117b530028110f0e821b31531e9bb35d40bb61ea1cb50695437178118b9097f"
     }
   ],
   "historical_anchors": {
@@ -3003,6 +3011,18 @@
       "size_bytes": 154449,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-rival-pressure-20261220/SHA256SUMS",
       "manifest_sha256": "cd31bfe9e637a456f0df64939806d1d45ff5bb600c090fbe067f68d5896193ac",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter first-blocking-stage audit",
+      "related_cycle_id": "STB-FM-0006-20261220T075321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-admissibility-audit-20261220.zip",
+      "sha256": "7956cc8f89468c095e2ee52708c4fab215ce2fbff6532c9c628aca7d58a97cf6",
+      "size_bytes": 158406,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-admissibility-audit-20261220/SHA256SUMS",
+      "manifest_sha256": "89347323cbe4039ca3f4b0713e62a350ab220405bb6e0cc0ed04d4cf1a44a64d",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
