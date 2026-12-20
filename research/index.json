@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 194,
+  "cycle_count": 195,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T125321Z",
-    "scheduled_for_utc": "2026-12-20T12:53:21Z",
-    "title": "Letter identity-balanced out-of-fold calibration",
+    "cycle_id": "STB-FM-0006-20261220T132321Z",
+    "scheduled_for_utc": "2026-12-20T13:23:21Z",
+    "title": "Letter contender-conditioned out-of-fold calibration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T125321Z.json",
-    "sha256": "8bc889370b33c6a9297892f50746b7ef28fd8291c3230ff31ce8948c336c78a4"
+    "path": "research/cycles/STB-FM-0006-20261220T132321Z.json",
+    "sha256": "7c8083524d044bd86a1af76f1c0efae55bdee0eb7a14ac1c582280b10d6d8ba2"
   },
   "cycles": [
     {
@@ -1563,6 +1563,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T125321Z.json",
       "sha256": "8bc889370b33c6a9297892f50746b7ef28fd8291c3230ff31ce8948c336c78a4"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T132321Z",
+      "scheduled_for_utc": "2026-12-20T13:23:21Z",
+      "title": "Letter contender-conditioned out-of-fold calibration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T132321Z.json",
+      "sha256": "7c8083524d044bd86a1af76f1c0efae55bdee0eb7a14ac1c582280b10d6d8ba2"
     }
   ],
   "historical_anchors": {
@@ -3223,6 +3231,18 @@
       "size_bytes": 172503,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-identity-20261220/SHA256SUMS",
       "manifest_sha256": "72487355e6861b2e2b22e438aaf7e884880133bfcf6f73b47558b719d40f0049",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter contender-conditioned out-of-fold calibration",
+      "related_cycle_id": "STB-FM-0006-20261220T132321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-class-20261220.zip",
+      "sha256": "0f671fb92b454671d5160175c195cd5b0c2680b9daf90f55648a3d7ba7e7cbd0",
+      "size_bytes": 173589,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-class-20261220/SHA256SUMS",
+      "manifest_sha256": "94fab2bb3884186b368068f458902b5a3f4b2427b300f2fcc81cb50faaf4e687",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
