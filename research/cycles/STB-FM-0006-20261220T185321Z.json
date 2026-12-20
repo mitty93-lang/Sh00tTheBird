@@ -1,0 +1,118 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T185321Z",
+  "scheduled_for_utc": "2026-12-20T18:53:21Z",
+  "title": "Letter matched OOF contender coalescing",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T18:56:54.250010+00:00",
+  "result": "Calibration with matched OOF features passed unchanged development selection and was measured on frozen held cases without changing model defaults.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          25,
+          6
+        ],
+        "1": [
+          43,
+          7
+        ],
+        "2": [
+          57,
+          9
+        ],
+        "-1": [
+          43,
+          7
+        ],
+        "-2": [
+          59,
+          9
+        ]
+      },
+      "dense": {
+        "0": [
+          4,
+          3
+        ],
+        "1": [
+          10,
+          3
+        ],
+        "2": [
+          20,
+          5
+        ],
+        "-1": [
+          8,
+          3
+        ],
+        "-2": [
+          17,
+          3
+        ]
+      },
+      "mild": {
+        "0": [
+          19,
+          3
+        ],
+        "1": [
+          33,
+          5
+        ],
+        "2": [
+          41,
+          7
+        ],
+        "-1": [
+          32,
+          3
+        ],
+        "-2": [
+          39,
+          5
+        ]
+      }
+    },
+    "threshold": 0.8075071646534433,
+    "train_side_calibration": {
+      "cross_regime_merge": {
+        "after": 1527,
+        "before": 1589,
+        "matched_groups": 62
+      },
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 1217,
+      "fit_identities": 1044,
+      "fit_rows": 1527,
+      "negative_fit_weight": 190.01666666666665,
+      "positive_fit_weight": 853.9833333333333,
+      "support_ceiling": 20,
+      "total_fit_weight": 1044
+    }
+  },
+  "evidence_report_sha256": "589ab7a524c24bddacf84bf904a967a8c80b6c3c6287f12e11c551f9ef448240",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

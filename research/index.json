@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 205,
+  "cycle_count": 206,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T182321Z",
-    "scheduled_for_utc": "2026-12-20T18:23:21Z",
-    "title": "Letter identity-balanced pooled OOF regimes",
+    "cycle_id": "STB-FM-0006-20261220T185321Z",
+    "scheduled_for_utc": "2026-12-20T18:53:21Z",
+    "title": "Letter matched OOF contender coalescing",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T182321Z.json",
-    "sha256": "4671da89062881d91648a4b582957c3c2a6344a87a8792fbfe4b64f1aee1d500"
+    "path": "research/cycles/STB-FM-0006-20261220T185321Z.json",
+    "sha256": "3eff827a16c089c68e1927471cbf4be45ac5c022b8a75d895b819d55540584e4"
   },
   "cycles": [
     {
@@ -1651,6 +1651,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T182321Z.json",
       "sha256": "4671da89062881d91648a4b582957c3c2a6344a87a8792fbfe4b64f1aee1d500"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T185321Z",
+      "scheduled_for_utc": "2026-12-20T18:53:21Z",
+      "title": "Letter matched OOF contender coalescing",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T185321Z.json",
+      "sha256": "3eff827a16c089c68e1927471cbf4be45ac5c022b8a75d895b819d55540584e4"
     }
   ],
   "historical_anchors": {
@@ -3443,6 +3451,18 @@
       "size_bytes": 186709,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-pool-20261220/SHA256SUMS",
       "manifest_sha256": "152f39e50ab55ce56013837e81234ed63af9cd25b7a3cd30ab4c353fcf8d018c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter matched OOF contender coalescing",
+      "related_cycle_id": "STB-FM-0006-20261220T185321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-coalesce-20261220.zip",
+      "sha256": "e232458fa337cff7b823388d76175d0aff6047a8a665e9ab49a5d75fdb54636c",
+      "size_bytes": 188384,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-coalesce-20261220/SHA256SUMS",
+      "manifest_sha256": "06490e9d0fed15dca60bb621666bcd20a2bd0a3760f30d714288c4fc4e48f24d",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
