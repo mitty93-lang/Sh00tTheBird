@@ -1,0 +1,29 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T032321Z",
+  "scheduled_for_utc": "2026-12-20T03:23:21Z",
+  "title": "STB-FM-0006 Wilson rescue acceptance gate",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T03:29:10.885051+00:00",
+  "result": "No development cutoff passed the nominal lower-bound precision requirement across all fixed cells; no held additions.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "eligible": [
+      82,
+      77,
+      92
+    ],
+    "cutoff": null,
+    "held_additions": 0
+  },
+  "evidence_report_sha256": "8f27a4e4b82982fdcee10b54a3787dbc6a80d642aa7edf26b691e803e97f5152",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

@@ -1,0 +1,73 @@
+"""Accept candidate additions only if unseen by the baseline and corroborated by B."""
+import numpy as np
+from class_routing import mix
+from specialist_rescue import fit_rescue
+from cell_gate import gate
+from three_agree import confirm
+from partition_guard import partition
+from b_rank import b_rank
+from margin_pool import pool
+from harmonic_margin import harmonic_margin
+from rescue_calibration import crossfit
+from source_percentile import percentile
+from glyph_gate import train as glyph_train,apply as glyph_apply
+from reference_envelope import envelope
+from confidence_gate import gate as confidence_gate
+
+def confidence(P):
+    z=np.sort(P,axis=1);return np.argmax(P,axis=1),z[:,-1]-z[:,-2]
+
+def eligible(c,r,b,cut):
+    _,og=confidence(c); p,pg=confidence(r);bp,bg=confidence(b)
+    return p,np.minimum(pg,bg),(og<cut)&(p==bp)
+
+def evaluate(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,base_cut,individual=False,three=False,folded=False,rank_b=False,geometric=False,harmonic=False,trained=False,normalize=False,glyph=False,spread=False,robust_ref=False,trace=False,wilson=False):
+    def evidence(ids,d):
+        u=matrix(rows,ids,cols,d);v=matrix(rows,ids,cols_b,0)
+        A=a.predict_proba(u);S=s.predict_proba(u);B=b.predict_proba(v)
+        p,g,ok=eligible((A+B)/2,(mix(A,S,weights)+B)/2,B,base_cut)
+        if three:
+            ap,ag=confidence(A);sp,sg=confidence(S);g,ok=confirm(p,g,ok,ap,sp,ag,sg)
+        if harmonic:
+            _,bg=confidence(B);g=harmonic_margin(ag,sg,bg)
+        if geometric:
+            _,bg=confidence(B);g=pool(ag,sg,bg)
+        if rank_b:
+            _,bg=confidence(B);g,ok=b_rank(ok,bg)
+        if trained or normalize:
+            _,bg=confidence(B);g=np.column_stack([ag,sg,bg])
+        return p,g,ok
+    clean_ref=evidence(dev,0)[1] if normalize else None
+    refs=[evidence(dev,k)[1] for k in (-1,0,1)] if robust_ref else None
+    def rank(g):return envelope(refs,g) if robust_ref else percentile(clean_ref,g,spread)
+    scores=[];active=[];good=[];cells=[];fitted=[];glyph_doses=[]
+    y=np.array([rows[i][0] for i in dev])
+    for k in (-1,0,1):
+        p,g,ok=evidence(dev,k)
+        if normalize:g=rank(g)
+        scores.extend(g);active.extend(ok);good.extend(a.classes_[p]==y)
+        if glyph:glyph_doses.append(list(zip(p,g,ok,a.classes_[p]==y)))
+        if trained:fitted.append((g[ok],(a.classes_[p]==y)[ok].astype(int),np.asarray(dev)[ok]))
+        elif folded:cells.extend(partition(dev,g,ok,a.classes_[p]==y))
+        else:cells.append([(float(x),int(z)) for x,z in zip(g[ok],(a.classes_[p]==y)[ok])])
+    if trained:limit,model=crossfit(fitted)
+    else:limit=confidence_gate(cells) if wilson else (gate(cells,10 if folded else 20) if individual else fit_rescue(scores,active,good))
+    glyph_limits=glyph_train(glyph_doses) if glyph else None
+    hold={}; private={}
+    for name,ids in roster:
+        y=np.array([rows[i][0] for i in ids]);d={}; identity={}
+        for k in (-2,-1,0,1,2):
+            p,g,ok=evidence(ids,k)
+            if normalize:g=rank(g)
+            if trained and limit is not None:g=model.predict_proba(g)[:,1]
+            yes=ok&(g>=limit) if limit is not None else ok&False
+            if glyph:yes=glyph_apply(p,g,ok,glyph_limits)
+            if trace:identity[str(k)]={i:int(a.classes_[j]) for i,j,t in zip(ids,p,yes) if t}
+            d[str(k)]=[int(sum(yes&(a.classes_[p]==y))),int(sum(yes&(a.classes_[p]!=y)))]
+        hold[name]=d
+        if trace:private[name]=identity
+    report={'development_observations':len(scores),'development_eligible':int(sum(active)),
+            'threshold':limit,'held_added_correct_wrong':hold}
+    if individual:report["eligible_by_dev_dose"]=[len(x[1]) for x in fitted] if trained else [len(x) for x in cells]
+    if glyph:report["predicted_letter_bucket_cutoffs"]=glyph_limits
+    return (report,private) if trace else report

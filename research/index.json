@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 174,
+  "cycle_count": 175,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T025321Z",
-    "scheduled_for_utc": "2026-12-20T02:53:21Z",
-    "title": "STB-FM-0006 paired reference identity audit",
+    "cycle_id": "STB-FM-0006-20261220T032321Z",
+    "scheduled_for_utc": "2026-12-20T03:23:21Z",
+    "title": "STB-FM-0006 Wilson rescue acceptance gate",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T025321Z.json",
-    "sha256": "986c0ddcdb05b6ebf583f417c3ac1c849d4a6fde7ec2991255c6b07eefe20879"
+    "path": "research/cycles/STB-FM-0006-20261220T032321Z.json",
+    "sha256": "b340977e6e076a1b2f1c90910d05cfe6837a0f755c8cba26a4ee9acc1e0cdf5a"
   },
   "cycles": [
     {
@@ -1403,6 +1403,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T025321Z.json",
       "sha256": "986c0ddcdb05b6ebf583f417c3ac1c849d4a6fde7ec2991255c6b07eefe20879"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T032321Z",
+      "scheduled_for_utc": "2026-12-20T03:23:21Z",
+      "title": "STB-FM-0006 Wilson rescue acceptance gate",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T032321Z.json",
+      "sha256": "b340977e6e076a1b2f1c90910d05cfe6837a0f755c8cba26a4ee9acc1e0cdf5a"
     }
   ],
   "historical_anchors": {
@@ -2823,6 +2831,18 @@
       "size_bytes": 145828,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-reference-identity-audit-20261220/SHA256SUMS",
       "manifest_sha256": "b98cb25363cd34d910f1e774208f2f7545a14f7e5809cdf88b163b356fb40a8c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 Wilson rescue acceptance gate",
+      "related_cycle_id": "STB-FM-0006-20261220T032321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-wilson-rescue-gate-20261220.zip",
+      "sha256": "98630c8bdd6ad0134d6566f88dad27dae808dcfdbdf9db2432b4ecf89c0429f8",
+      "size_bytes": 146819,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-wilson-rescue-gate-20261220/SHA256SUMS",
+      "manifest_sha256": "16c92e4142cdb82bcd0c49b85dabc9556a4fac0476d6a557a4db1030143fa232",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

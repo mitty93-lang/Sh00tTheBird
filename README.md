@@ -129,6 +129,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [STB-FM-0006 confidence spread penalty](research/artifacts/stb-fm-0006-letter-spread-penalty-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-spread-penalty-20261220.zip)): measured research evidence.
 - [STB-FM-0006 confidence reference envelope](research/artifacts/stb-fm-0006-letter-reference-envelope-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-reference-envelope-20261220.zip)): measured research evidence.
 - [STB-FM-0006 paired reference identity audit](research/artifacts/stb-fm-0006-letter-reference-identity-audit-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-reference-identity-audit-20261220.zip)): measured research evidence.
+- [STB-FM-0006 Wilson rescue acceptance gate](research/artifacts/stb-fm-0006-letter-wilson-rescue-gate-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-wilson-rescue-gate-20261220.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
