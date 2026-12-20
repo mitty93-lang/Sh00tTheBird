@@ -1,0 +1,50 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T052321Z",
+  "scheduled_for_utc": "2026-12-20T05:23:21Z",
+  "title": "STB-FM-0006 baseline label preserving rescue",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T05:25:00.208742+00:00",
+  "result": "Requiring the unchanged fused baseline top letter removes no eligible or accepted cases in the measured slices; negative-one remains below target.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_eligible": [
+      82,
+      77,
+      92
+    ],
+    "cutoff": 0.07921714818266543,
+    "full_correct_wrong": [
+      [
+        45,
+        5
+      ],
+      [
+        41,
+        8
+      ],
+      [
+        36,
+        2
+      ],
+      [
+        35,
+        2
+      ],
+      [
+        44,
+        1
+      ]
+    ]
+  },
+  "evidence_report_sha256": "7b4fd5373936e5657f7f8ed5c55e45024632abf44c96d0426587da2c8e0a6b23",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

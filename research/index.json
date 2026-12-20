@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 178,
+  "cycle_count": 179,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T045321Z",
-    "scheduled_for_utc": "2026-12-20T04:53:21Z",
-    "title": "STB-FM-0006 distinct-identity calibration validation",
+    "cycle_id": "STB-FM-0006-20261220T052321Z",
+    "scheduled_for_utc": "2026-12-20T05:23:21Z",
+    "title": "STB-FM-0006 baseline label preserving rescue",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T045321Z.json",
-    "sha256": "d21df23628c72311aac612a9562bc37f0b73595de8f30c5f9eec6bef4d7b4a34"
+    "path": "research/cycles/STB-FM-0006-20261220T052321Z.json",
+    "sha256": "d8488c2381f26d16efb5a530013f2c1917b0d9ffd9d8de5b6f5aca47558b4c4d"
   },
   "cycles": [
     {
@@ -1435,6 +1435,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T045321Z.json",
       "sha256": "d21df23628c72311aac612a9562bc37f0b73595de8f30c5f9eec6bef4d7b4a34"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T052321Z",
+      "scheduled_for_utc": "2026-12-20T05:23:21Z",
+      "title": "STB-FM-0006 baseline label preserving rescue",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T052321Z.json",
+      "sha256": "d8488c2381f26d16efb5a530013f2c1917b0d9ffd9d8de5b6f5aca47558b4c4d"
     }
   ],
   "historical_anchors": {
@@ -2903,6 +2911,18 @@
       "size_bytes": 149867,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-identity-validation-20261220/SHA256SUMS",
       "manifest_sha256": "f3639b25494a0aa7c6f693719f8f6150e52dea865e8e3651977e9866ac2c458c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 baseline label preserving rescue",
+      "related_cycle_id": "STB-FM-0006-20261220T052321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-baseline-label-gate-20261220.zip",
+      "sha256": "be3495f4d449751fe824b10a0176b7f8289fc18eaf4d394f977e7398dbe84692",
+      "size_bytes": 150796,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-baseline-label-gate-20261220/SHA256SUMS",
+      "manifest_sha256": "dd43199023036e49b70d4559665783850a8fb7f48001767a537b96e815a642b4",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
