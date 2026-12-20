@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 187,
+  "cycle_count": 188,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T092321Z",
-    "scheduled_for_utc": "2026-12-20T09:23:21Z",
-    "title": "Letter widened A rank and exact support ceiling",
+    "cycle_id": "STB-FM-0006-20261220T095321Z",
+    "scheduled_for_utc": "2026-12-20T09:53:21Z",
+    "title": "Letter direct contested-label margin",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T092321Z.json",
-    "sha256": "7961324c96282391ad3191cfe9d0929abf6acf0c460a03a3cc15f0c4b4e37c1b"
+    "path": "research/cycles/STB-FM-0006-20261220T095321Z.json",
+    "sha256": "28eb1c37ae2728fc091912f9d655f84038fdaf1616fbda163e2bc6dbe7c12e6c"
   },
   "cycles": [
     {
@@ -1507,6 +1507,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T092321Z.json",
       "sha256": "7961324c96282391ad3191cfe9d0929abf6acf0c460a03a3cc15f0c4b4e37c1b"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T095321Z",
+      "scheduled_for_utc": "2026-12-20T09:53:21Z",
+      "title": "Letter direct contested-label margin",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T095321Z.json",
+      "sha256": "28eb1c37ae2728fc091912f9d655f84038fdaf1616fbda163e2bc6dbe7c12e6c"
     }
   ],
   "historical_anchors": {
@@ -3083,6 +3091,18 @@
       "size_bytes": 162043,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-widened-rank-20261220/SHA256SUMS",
       "manifest_sha256": "a0086a9b9fa18dd5636df83e22c3b9dc36599d387e3c8aabeb7563072590a461",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter direct contested-label margin",
+      "related_cycle_id": "STB-FM-0006-20261220T095321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contested-margin-20261220.zip",
+      "sha256": "800f49dee2f0bebfe5c9c2ffcdf99d01824d09dba251d20d5f6f562bc38d1be1",
+      "size_bytes": 163139,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contested-margin-20261220/SHA256SUMS",
+      "manifest_sha256": "bef5f6636c15e61dd18b7240a5297efa33f3d01a56993566eda68d84894523b9",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
