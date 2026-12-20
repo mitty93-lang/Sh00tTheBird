@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 185,
+  "cycle_count": 186,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T082321Z",
-    "scheduled_for_utc": "2026-12-20T08:23:21Z",
-    "title": "Letter strict A runner-up gate",
+    "cycle_id": "STB-FM-0006-20261220T085321Z",
+    "scheduled_for_utc": "2026-12-20T08:53:21Z",
+    "title": "Letter three-axis runner-up concordance",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T082321Z.json",
-    "sha256": "28d94d6aa8afa601375658def77451c452fb77250b58aacff1d7aad2f3d8bb1f"
+    "path": "research/cycles/STB-FM-0006-20261220T085321Z.json",
+    "sha256": "d72b02c39c5cab5aaf1f61d758df34aa29bd2244778aa59fc9a80ca554123bed"
   },
   "cycles": [
     {
@@ -1491,6 +1491,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T082321Z.json",
       "sha256": "28d94d6aa8afa601375658def77451c452fb77250b58aacff1d7aad2f3d8bb1f"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T085321Z",
+      "scheduled_for_utc": "2026-12-20T08:53:21Z",
+      "title": "Letter three-axis runner-up concordance",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T085321Z.json",
+      "sha256": "d72b02c39c5cab5aaf1f61d758df34aa29bd2244778aa59fc9a80ca554123bed"
     }
   ],
   "historical_anchors": {
@@ -3043,6 +3051,18 @@
       "size_bytes": 159530,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-runner-up-20261220/SHA256SUMS",
       "manifest_sha256": "f7bebf2270fe0a0718784c8130f2d4e8accb28c530044a3ee20896ae099c4143",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter three-axis runner-up concordance",
+      "related_cycle_id": "STB-FM-0006-20261220T085321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-runner-concordance-20261220.zip",
+      "sha256": "5437be6ace8eafca658fbcc513a8de911b16e446edf1b8a01d218ad386a345ae",
+      "size_bytes": 160830,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-runner-concordance-20261220/SHA256SUMS",
+      "manifest_sha256": "4aed0373a4079353a2a5289d4e15d3c9365dbffd97126dfb81199f90d355e247",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
