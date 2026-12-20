@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 201,
+  "cycle_count": 202,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T162321Z",
-    "scheduled_for_utc": "2026-12-20T16:23:21Z",
-    "title": "Letter shape-constrained nonlinear contested score",
+    "cycle_id": "STB-FM-0006-20261220T165321Z",
+    "scheduled_for_utc": "2026-12-20T16:53:21Z",
+    "title": "Letter training-quantile monotone contested spline",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T162321Z.json",
-    "sha256": "d33ebcfb23036440b7ffaa89ecea0f9b4bf001b0aec2af9770ed852aa042b2d3"
+    "path": "research/cycles/STB-FM-0006-20261220T165321Z.json",
+    "sha256": "802d92c6af19ad63024b46d6c9fd055cf0f72a06ff03fb51e53c8572483dc2bd"
   },
   "cycles": [
     {
@@ -1619,6 +1619,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T162321Z.json",
       "sha256": "d33ebcfb23036440b7ffaa89ecea0f9b4bf001b0aec2af9770ed852aa042b2d3"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T165321Z",
+      "scheduled_for_utc": "2026-12-20T16:53:21Z",
+      "title": "Letter training-quantile monotone contested spline",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T165321Z.json",
+      "sha256": "802d92c6af19ad63024b46d6c9fd055cf0f72a06ff03fb51e53c8572483dc2bd"
     }
   ],
   "historical_anchors": {
@@ -3363,6 +3371,18 @@
       "size_bytes": 181413,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-monotone-20261220/SHA256SUMS",
       "manifest_sha256": "bfa9bc2fbe428d21dd8a2022312aa7133d0fee2af56ec79f490f5f26d9f7066b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter training-quantile monotone contested spline",
+      "related_cycle_id": "STB-FM-0006-20261220T165321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-spline-20261220.zip",
+      "sha256": "7153973dee6de1e10c1837fdb012ab5fc289e40732263fc8577648cf62ddd85d",
+      "size_bytes": 182860,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-spline-20261220/SHA256SUMS",
+      "manifest_sha256": "7506b32ddbd3677db07e853e49de1c4837562d48eb7cbd6020783b1493f67b48",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

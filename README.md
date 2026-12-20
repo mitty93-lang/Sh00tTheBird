@@ -156,6 +156,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Letter lower-tail confusion prior](research/artifacts/stb-fm-0006-letter-contest-oof-uncertainty-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-uncertainty-20261220.zip)): measured research evidence.
 - [Letter leave-confusion-out hierarchical posterior](research/artifacts/stb-fm-0006-letter-contest-oof-hierarchy-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-hierarchy-20261220.zip)): measured research evidence.
 - [Letter shape-constrained nonlinear contested score](research/artifacts/stb-fm-0006-letter-contest-oof-monotone-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-monotone-20261220.zip)): measured research evidence.
+- [Letter training-quantile monotone contested spline](research/artifacts/stb-fm-0006-letter-contest-oof-spline-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-spline-20261220.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
