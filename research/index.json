@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 202,
+  "cycle_count": 203,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T165321Z",
-    "scheduled_for_utc": "2026-12-20T16:53:21Z",
-    "title": "Letter training-quantile monotone contested spline",
+    "cycle_id": "STB-FM-0006-20261220T172321Z",
+    "scheduled_for_utc": "2026-12-20T17:23:21Z",
+    "title": "Letter three-fold symmetric confusion calibration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T165321Z.json",
-    "sha256": "802d92c6af19ad63024b46d6c9fd055cf0f72a06ff03fb51e53c8572483dc2bd"
+    "path": "research/cycles/STB-FM-0006-20261220T172321Z.json",
+    "sha256": "aa5bcaeb79d72e2784abdc1e94d0eee4120cd21f2359c6cd7f73b4bd275f6baa"
   },
   "cycles": [
     {
@@ -1627,6 +1627,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T165321Z.json",
       "sha256": "802d92c6af19ad63024b46d6c9fd055cf0f72a06ff03fb51e53c8572483dc2bd"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T172321Z",
+      "scheduled_for_utc": "2026-12-20T17:23:21Z",
+      "title": "Letter three-fold symmetric confusion calibration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T172321Z.json",
+      "sha256": "aa5bcaeb79d72e2784abdc1e94d0eee4120cd21f2359c6cd7f73b4bd275f6baa"
     }
   ],
   "historical_anchors": {
@@ -3383,6 +3391,18 @@
       "size_bytes": 182860,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-spline-20261220/SHA256SUMS",
       "manifest_sha256": "7506b32ddbd3677db07e853e49de1c4837562d48eb7cbd6020783b1493f67b48",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter three-fold symmetric confusion calibration",
+      "related_cycle_id": "STB-FM-0006-20261220T172321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-three-20261220.zip",
+      "sha256": "6bbd3fdf5eb38b2620b7cf14c2f9843d1c8ee21e7abac576bcb91cf127c5238c",
+      "size_bytes": 183924,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-three-20261220/SHA256SUMS",
+      "manifest_sha256": "f7c694129633bc6c59248a57b8d0948b82e8ba0721c77321d03c0fd52ce8c79a",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

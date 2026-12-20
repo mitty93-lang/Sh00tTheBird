@@ -1,0 +1,110 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T172321Z",
+  "scheduled_for_utc": "2026-12-20T17:23:21Z",
+  "title": "Letter three-fold symmetric confusion calibration",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T17:26:39.611605+00:00",
+  "result": "The three-fold symmetric score passed unchanged development selection and ran frozen held evaluation without altering defaults.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          21,
+          6
+        ],
+        "1": [
+          41,
+          7
+        ],
+        "2": [
+          58,
+          10
+        ],
+        "-1": [
+          44,
+          8
+        ],
+        "-2": [
+          56,
+          10
+        ]
+      },
+      "dense": {
+        "0": [
+          3,
+          3
+        ],
+        "1": [
+          9,
+          3
+        ],
+        "2": [
+          20,
+          6
+        ],
+        "-1": [
+          7,
+          4
+        ],
+        "-2": [
+          15,
+          4
+        ]
+      },
+      "mild": {
+        "0": [
+          14,
+          4
+        ],
+        "1": [
+          30,
+          6
+        ],
+        "2": [
+          38,
+          9
+        ],
+        "-1": [
+          32,
+          4
+        ],
+        "-2": [
+          36,
+          7
+        ]
+      }
+    },
+    "threshold": 0.8125951909945546,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 613,
+      "fit_identities": 558,
+      "fit_rows": 754,
+      "support_ceiling": 23
+    }
+  },
+  "evidence_report_sha256": "48bd94eeb6ebcca1c769d911c961dbfc55e7e83da05dc02640691cbc6b7d8d15",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
