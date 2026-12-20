@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 189,
+  "cycle_count": 190,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T102321Z",
-    "scheduled_for_utc": "2026-12-20T10:23:21Z",
-    "title": "Letter identity-disjoint contested-label calibration",
+    "cycle_id": "STB-FM-0006-20261220T105321Z",
+    "scheduled_for_utc": "2026-12-20T10:53:21Z",
+    "title": "Letter monotone worst-dose contested ranking",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T102321Z.json",
-    "sha256": "4c4f10a547cc5fb288205783f768591fc8b7823cc87d04fbb1414e8942c6eefb"
+    "path": "research/cycles/STB-FM-0006-20261220T105321Z.json",
+    "sha256": "dc0fc0e2883bfd3447133c63373d12814317fc499d0e703b6c983d5e99d4c16a"
   },
   "cycles": [
     {
@@ -1523,6 +1523,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T102321Z.json",
       "sha256": "4c4f10a547cc5fb288205783f768591fc8b7823cc87d04fbb1414e8942c6eefb"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T105321Z",
+      "scheduled_for_utc": "2026-12-20T10:53:21Z",
+      "title": "Letter monotone worst-dose contested ranking",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T105321Z.json",
+      "sha256": "dc0fc0e2883bfd3447133c63373d12814317fc499d0e703b6c983d5e99d4c16a"
     }
   ],
   "historical_anchors": {
@@ -3123,6 +3131,18 @@
       "size_bytes": 164857,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contested-fit-20261220/SHA256SUMS",
       "manifest_sha256": "cd161f88c54490206658565cfffa7497ad6c3fe7489cd47df025aa6ac70f841a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter monotone worst-dose contested ranking",
+      "related_cycle_id": "STB-FM-0006-20261220T105321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-rank-20261220.zip",
+      "sha256": "d177e6157e910f5125a28acd3e2bf6f35070ca7955fa4cbe29ec18edac0a8094",
+      "size_bytes": 166639,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-rank-20261220/SHA256SUMS",
+      "manifest_sha256": "24386fd36e91f0b4febd6d3d3199b2474ef5917ddda05e40247e967639ab7ad5",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
