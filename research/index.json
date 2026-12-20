@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 169,
+  "cycle_count": 170,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261219T235321Z",
-    "scheduled_for_utc": "2026-12-19T23:53:21Z",
-    "title": "STB-FM-0006 cross-fitted rescue calibration",
+    "cycle_id": "STB-FM-0006-20261220T002321Z",
+    "scheduled_for_utc": "2026-12-20T00:23:21Z",
+    "title": "STB-FM-0006 normalized source percentile",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261219T235321Z.json",
-    "sha256": "726c92301f80a0645e908bbb69073e2b6d0d01abf098928f443d371b1f338dba"
+    "path": "research/cycles/STB-FM-0006-20261220T002321Z.json",
+    "sha256": "29c1adc88f16323316a8723afbb01d95c9b659df89e3a31c4e96407e26288ea1"
   },
   "cycles": [
     {
@@ -1363,6 +1363,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261219T235321Z.json",
       "sha256": "726c92301f80a0645e908bbb69073e2b6d0d01abf098928f443d371b1f338dba"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T002321Z",
+      "scheduled_for_utc": "2026-12-20T00:23:21Z",
+      "title": "STB-FM-0006 normalized source percentile",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T002321Z.json",
+      "sha256": "29c1adc88f16323316a8723afbb01d95c9b659df89e3a31c4e96407e26288ea1"
     }
   ],
   "historical_anchors": {
@@ -2723,6 +2731,18 @@
       "size_bytes": 141076,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-crossfit-source-rank-20261219/SHA256SUMS",
       "manifest_sha256": "f396aa7d3c28dd98aca1bf1e52f24a79330deaddc0a04608092b7219d115b00e",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 normalized source percentile",
+      "related_cycle_id": "STB-FM-0006-20261220T002321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-source-percentile-20261220.zip",
+      "sha256": "7186fd7d0aa0263f959df982d33d9e8c1fde8e9396fd3526a398c4d9b6dc0f78",
+      "size_bytes": 142124,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-source-percentile-20261220/SHA256SUMS",
+      "manifest_sha256": "7ea804cfb6b92eb8dd2aa0f2c83151fe5c5c8a390cfb7904eaa0c5ba85191823",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
