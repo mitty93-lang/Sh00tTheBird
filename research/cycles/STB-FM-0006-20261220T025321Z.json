@@ -1,0 +1,31 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T025321Z",
+  "scheduled_for_utc": "2026-12-20T02:53:21Z",
+  "title": "STB-FM-0006 paired reference identity audit",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T02:54:45.003300+00:00",
+  "result": "Exact accepted identities and inferred letters agree across 15 fixed roster/dose cells, not just totals. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "cells": 15,
+    "full_same": [
+      50,
+      49,
+      38,
+      37,
+      45
+    ],
+    "all_discrepancies": 0
+  },
+  "evidence_report_sha256": "1f562b99a756b47ee14d37aff9fbbacf7f6249321e3e07519b994dee604ba523",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

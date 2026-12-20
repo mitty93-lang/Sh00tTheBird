@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 173,
+  "cycle_count": 174,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T022321Z",
-    "scheduled_for_utc": "2026-12-20T02:23:21Z",
-    "title": "STB-FM-0006 confidence reference envelope",
+    "cycle_id": "STB-FM-0006-20261220T025321Z",
+    "scheduled_for_utc": "2026-12-20T02:53:21Z",
+    "title": "STB-FM-0006 paired reference identity audit",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T022321Z.json",
-    "sha256": "62d2cab562368a204259d9d76fe6b2b6be21ca03f90d5ebff4d204f0ef4466cf"
+    "path": "research/cycles/STB-FM-0006-20261220T025321Z.json",
+    "sha256": "986c0ddcdb05b6ebf583f417c3ac1c849d4a6fde7ec2991255c6b07eefe20879"
   },
   "cycles": [
     {
@@ -1395,6 +1395,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T022321Z.json",
       "sha256": "62d2cab562368a204259d9d76fe6b2b6be21ca03f90d5ebff4d204f0ef4466cf"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T025321Z",
+      "scheduled_for_utc": "2026-12-20T02:53:21Z",
+      "title": "STB-FM-0006 paired reference identity audit",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T025321Z.json",
+      "sha256": "986c0ddcdb05b6ebf583f417c3ac1c849d4a6fde7ec2991255c6b07eefe20879"
     }
   ],
   "historical_anchors": {
@@ -2803,6 +2811,18 @@
       "size_bytes": 144731,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-reference-envelope-20261220/SHA256SUMS",
       "manifest_sha256": "c67095d8c77322ef2267fcedec66e007ac5176da782e14d9aab69a9633f3a171",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 paired reference identity audit",
+      "related_cycle_id": "STB-FM-0006-20261220T025321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-reference-identity-audit-20261220.zip",
+      "sha256": "378457c36991b148aeca69741031574fc87f59b5afa9d7556110e106e93089a6",
+      "size_bytes": 145828,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-reference-identity-audit-20261220/SHA256SUMS",
+      "manifest_sha256": "b98cb25363cd34d910f1e774208f2f7545a14f7e5809cdf88b163b356fb40a8c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

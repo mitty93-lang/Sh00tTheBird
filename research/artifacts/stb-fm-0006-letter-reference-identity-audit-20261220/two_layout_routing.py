@@ -1,0 +1,48 @@
+"""Matched same-identity two-view validation of a frozen development route."""
+import numpy as np
+from sklearn.ensemble import ExtraTreesClassifier
+from class_routing import mix
+from view_b_rescue import evaluate as view_rescue
+from policy_pairs import compare
+
+def fuse(a,b):
+    if a.shape!=b.shape:raise ValueError('misaligned view batches')
+    return (a+b)/2
+
+def evaluate(models,rows,train,dev,held,cols,cols_b,weights,matrix):
+    a,s=models['duplicated_clean'],models['signed_training']
+    b=ExtraTreesClassifier(n_estimators=48,min_samples_leaf=1,random_state=12321,n_jobs=1)
+    b.fit(matrix(rows,train,cols_b,0),[rows[i][0] for i in train])
+    if not np.array_equal(a.classes_,b.classes_) or not np.array_equal(a.classes_,s.classes_):raise ValueError('mismatched classes')
+    def scores(p):
+        q=np.sort(p,axis=1);return a.classes_[np.argmax(p,axis=1)],q[:,-1]-q[:,-2]
+    d0=matrix(rows,dev,cols,0);d1=matrix(rows,dev,cols_b,0)
+    bp=b.predict_proba(d1);clean=fuse(a.predict_proba(d0),bp)
+    target=len(dev)*85//100; cutoff=float(sorted(scores(clean)[1],reverse=True)[target-1])
+    roster=[('all',held),('mild',[i for i in held if i%5!=0 and i%7!=1]),
+            ('dense',[i for i in held if i%2!=0 and i%3!=1])]
+    table={}
+    for name,ids in roster:
+        y=np.array([rows[i][0] for i in ids]);pb=b.predict_proba(matrix(rows,ids,cols_b,0));scenario={}
+        for dose in (-2,-1,0,1,2):
+            h=matrix(rows,ids,cols,dose);hc=a.predict_proba(h);hs=s.predict_proba(h)
+            found={}
+            for k,p in [('control',fuse(hc,pb)),('routed',fuse(mix(hc,hs,weights),pb))]:
+                label,margin=scores(p);acc=margin>=cutoff
+                found[k]=[int(sum(acc&(label==y))),int(sum(acc&(label!=y)))]
+            scenario[str(dose)]=found
+        table[name]={'paired_rows':len(ids),'held_correct_wrong':scenario}
+    rescue=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff)
+    by_cell=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True)
+    triple=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True,True)
+    folded=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True,True,True)
+    independent_rank=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True,True,False,True)
+    geom=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True,True,False,False,True)
+    harm=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True,True,False,False,False,True)
+    trained=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True,True,False,False,False,False,True)
+    norm,left=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True,True,False,False,False,False,False,True,trace=True)
+    glyph=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True,True,False,False,False,False,False,True,True)
+    spread=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True,True,False,False,False,False,False,True,False,True)
+    env,right=view_rescue(a,s,b,rows,dev,roster,cols,cols_b,weights,matrix,cutoff,True,True,False,False,False,False,False,True,False,False,True,True)
+    audit={block:{dose:compare(left[block][dose],right[block][dose]) for dose in left[block]} for block in left}
+    return {'reference_identity_audit':audit,'reference_envelope_rescue':env,'spread_penalty_rescue':spread,'glyph_bucket_rescue':glyph,'source_percentile_rank':norm,'crossfit_source_rank':trained,'harmonic_source_rank':harm,'geometric_source_rank':geom,'view_b_only_rank':independent_rank,'partition_rescue':folded,'three_agree_rescue':triple,'cellwise_rescue':by_cell,'view_b_rescue':rescue,'common_cutoff':cutoff,'dev_target':target,'view_b_features':list(cols_b),'synthetic_aligned':table}
