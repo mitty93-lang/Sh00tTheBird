@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 214,
+  "cycle_count": 215,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T225321Z",
-    "scheduled_for_utc": "2026-12-20T22:53:21Z",
-    "title": "Letter support-scaled training regime consistency",
+    "cycle_id": "STB-FM-0006-20261220T232321Z",
+    "scheduled_for_utc": "2026-12-20T23:23:21Z",
+    "title": "Letter bounded-influence regime consistency",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T225321Z.json",
-    "sha256": "fe22fd594471208526b880235296e224d80d2c84882a638774090eb6ab0990f0"
+    "path": "research/cycles/STB-FM-0006-20261220T232321Z.json",
+    "sha256": "12d5645e768fe454373abffd9f6a6df758a5db7ebbfcb062270016bd02f46fda"
   },
   "cycles": [
     {
@@ -1723,6 +1723,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T225321Z.json",
       "sha256": "fe22fd594471208526b880235296e224d80d2c84882a638774090eb6ab0990f0"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T232321Z",
+      "scheduled_for_utc": "2026-12-20T23:23:21Z",
+      "title": "Letter bounded-influence regime consistency",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T232321Z.json",
+      "sha256": "12d5645e768fe454373abffd9f6a6df758a5db7ebbfcb062270016bd02f46fda"
     }
   ],
   "historical_anchors": {
@@ -3623,6 +3631,18 @@
       "size_bytes": 199902,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-regime-support-20261220/SHA256SUMS",
       "manifest_sha256": "b1781146214db424e5553592ac7a1a227c1c0e8ca5af75658800b450804dd347",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter bounded-influence regime consistency",
+      "related_cycle_id": "STB-FM-0006-20261220T232321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-regime-huber-20261220.zip",
+      "sha256": "a481ace6c4fe4cd38fba015cf9e890d366917abf37e2d65647232b3833f73d81",
+      "size_bytes": 201347,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-regime-huber-20261220/SHA256SUMS",
+      "manifest_sha256": "35092cec0d8dac5b1bb2c3e7265791cc78989553fce19161803fa4533704a021",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

@@ -1,0 +1,114 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T232321Z",
+  "scheduled_for_utc": "2026-12-20T23:23:21Z",
+  "title": "Letter bounded-influence regime consistency",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T23:28:04.336401+00:00",
+  "result": "Bounded matched-regime consistency passed unchanged disjoint development selection and ran frozen held evaluation without changing production defaults.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          25,
+          7
+        ],
+        "1": [
+          45,
+          8
+        ],
+        "2": [
+          59,
+          8
+        ],
+        "-1": [
+          43,
+          7
+        ],
+        "-2": [
+          58,
+          10
+        ]
+      },
+      "dense": {
+        "0": [
+          4,
+          3
+        ],
+        "1": [
+          11,
+          3
+        ],
+        "2": [
+          21,
+          3
+        ],
+        "-1": [
+          8,
+          3
+        ],
+        "-2": [
+          17,
+          3
+        ]
+      },
+      "mild": {
+        "0": [
+          19,
+          4
+        ],
+        "1": [
+          34,
+          5
+        ],
+        "2": [
+          43,
+          7
+        ],
+        "-1": [
+          32,
+          3
+        ],
+        "-2": [
+          38,
+          5
+        ]
+      }
+    },
+    "threshold": 0.7929228327351705,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 1266,
+      "fit_identities": 1044,
+      "fit_rows": 1589,
+      "matched_cross_dose_training_groups": 250,
+      "matched_cross_regime_training_groups": 62,
+      "support_ceiling": 21,
+      "total_fit_weight": 1044,
+      "training_regime_weight": 0.1987179487179487
+    }
+  },
+  "evidence_report_sha256": "133e26125c00d10280866be01c07e7d3bdad03977441e9b2f429f694d7c2d36c",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
