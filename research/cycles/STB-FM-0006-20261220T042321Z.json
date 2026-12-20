@@ -1,0 +1,47 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T042321Z",
+  "scheduled_for_utc": "2026-12-20T04:23:21Z",
+  "title": "STB-FM-0006 identity-balanced rescue gate",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T04:24:37.435179+00:00",
+  "result": "Counting each development identity once did not meet held precision; defaults stay unchanged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_eligible": 251,
+    "unique": 156,
+    "cutoff": 0.012581547064305684,
+    "full_correct_wrong": [
+      [
+        127,
+        24
+      ],
+      [
+        115,
+        27
+      ],
+      [
+        98,
+        25
+      ],
+      [
+        132,
+        19
+      ],
+      [
+        123,
+        17
+      ]
+    ]
+  },
+  "evidence_report_sha256": "75530e08d7e772aded6e2bf2c30d889fa35343f298def4b8a2d82fdfd0e0d168",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

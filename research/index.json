@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 176,
+  "cycle_count": 177,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T035321Z",
-    "scheduled_for_utc": "2026-12-20T03:53:21Z",
-    "title": "STB-FM-0006 development dose transfer",
+    "cycle_id": "STB-FM-0006-20261220T042321Z",
+    "scheduled_for_utc": "2026-12-20T04:23:21Z",
+    "title": "STB-FM-0006 identity-balanced rescue gate",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T035321Z.json",
-    "sha256": "2865515e2a75f3cf8921ec92e8540e434170eb4ad9b19cee66d8550e447f8076"
+    "path": "research/cycles/STB-FM-0006-20261220T042321Z.json",
+    "sha256": "761b0c4fca7db98357e3158179c475587e3bbd7b83fe65e6b9557a62f7f8dc93"
   },
   "cycles": [
     {
@@ -1419,6 +1419,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T035321Z.json",
       "sha256": "2865515e2a75f3cf8921ec92e8540e434170eb4ad9b19cee66d8550e447f8076"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T042321Z",
+      "scheduled_for_utc": "2026-12-20T04:23:21Z",
+      "title": "STB-FM-0006 identity-balanced rescue gate",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T042321Z.json",
+      "sha256": "761b0c4fca7db98357e3158179c475587e3bbd7b83fe65e6b9557a62f7f8dc93"
     }
   ],
   "historical_anchors": {
@@ -2863,6 +2871,18 @@
       "size_bytes": 147858,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-development-dose-transfer-20261220/SHA256SUMS",
       "manifest_sha256": "c1b1dc39ce7997ecad4f840456e9dea9be6cf56960cd2ba3f86d569ed5c4f821",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 identity-balanced rescue gate",
+      "related_cycle_id": "STB-FM-0006-20261220T042321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-identity-gate-20261220.zip",
+      "sha256": "330e209ca9b5ea8a6c5c7b0ce1db5afe8ea12a74d03fdf35dd5e54425675a25b",
+      "size_bytes": 148910,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-identity-gate-20261220/SHA256SUMS",
+      "manifest_sha256": "7dc1261d2fb20c7046ac5c582d9db5b1ccf9ee56b74d1d455c6d545522f0f320",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
