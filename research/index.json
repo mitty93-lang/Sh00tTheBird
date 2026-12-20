@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 170,
+  "cycle_count": 171,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T002321Z",
-    "scheduled_for_utc": "2026-12-20T00:23:21Z",
-    "title": "STB-FM-0006 normalized source percentile",
+    "cycle_id": "STB-FM-0006-20261220T012321Z",
+    "scheduled_for_utc": "2026-12-20T01:23:21Z",
+    "title": "STB-FM-0006 glyph-bucket rescue",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T002321Z.json",
-    "sha256": "29c1adc88f16323316a8723afbb01d95c9b659df89e3a31c4e96407e26288ea1"
+    "path": "research/cycles/STB-FM-0006-20261220T012321Z.json",
+    "sha256": "f86bba13af8ef4177aa869d242feaba2ab3f91141a61d189538acf350cc3593c"
   },
   "cycles": [
     {
@@ -1371,6 +1371,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T002321Z.json",
       "sha256": "29c1adc88f16323316a8723afbb01d95c9b659df89e3a31c4e96407e26288ea1"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T012321Z",
+      "scheduled_for_utc": "2026-12-20T01:23:21Z",
+      "title": "STB-FM-0006 glyph-bucket rescue",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T012321Z.json",
+      "sha256": "f86bba13af8ef4177aa869d242feaba2ab3f91141a61d189538acf350cc3593c"
     }
   ],
   "historical_anchors": {
@@ -2743,6 +2751,18 @@
       "size_bytes": 142124,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-source-percentile-20261220/SHA256SUMS",
       "manifest_sha256": "7ea804cfb6b92eb8dd2aa0f2c83151fe5c5c8a390cfb7904eaa0c5ba85191823",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 glyph-bucket rescue",
+      "related_cycle_id": "STB-FM-0006-20261220T012321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-glyph-bucket-20261220.zip",
+      "sha256": "05708a0bbc4f6115d8ac0ad8f38ad0b3beb3a370bc5cd5fbe94d5182c098feee",
+      "size_bytes": 143256,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-glyph-bucket-20261220/SHA256SUMS",
+      "manifest_sha256": "3cd838ef63f4fb396d52e5ebd3eadfe796f0e0f6d6396116fbdcedae54035c90",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
