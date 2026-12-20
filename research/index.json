@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 191,
+  "cycle_count": 192,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T112321Z",
-    "scheduled_for_utc": "2026-12-20T11:23:21Z",
-    "title": "Letter identity-balanced neighbor calibration",
+    "cycle_id": "STB-FM-0006-20261220T115321Z",
+    "scheduled_for_utc": "2026-12-20T11:53:21Z",
+    "title": "Letter training-side contested calibration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T112321Z.json",
-    "sha256": "be16e73ed5896bb25be7dffabf8fd6b20473c2e2253eab8cec1f1ff49bb6509f"
+    "path": "research/cycles/STB-FM-0006-20261220T115321Z.json",
+    "sha256": "54c5a2289f060a43781397926bb7f416d81419b40cda24e7c3bdf1f0fd4a8a68"
   },
   "cycles": [
     {
@@ -1539,6 +1539,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T112321Z.json",
       "sha256": "be16e73ed5896bb25be7dffabf8fd6b20473c2e2253eab8cec1f1ff49bb6509f"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T115321Z",
+      "scheduled_for_utc": "2026-12-20T11:53:21Z",
+      "title": "Letter training-side contested calibration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T115321Z.json",
+      "sha256": "54c5a2289f060a43781397926bb7f416d81419b40cda24e7c3bdf1f0fd4a8a68"
     }
   ],
   "historical_anchors": {
@@ -3163,6 +3171,18 @@
       "size_bytes": 168289,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-neighbors-20261220/SHA256SUMS",
       "manifest_sha256": "d3f2b3290246928b15a9c663d031aa032695b0cbfe10e6345886bbd827c3af4c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter training-side contested calibration",
+      "related_cycle_id": "STB-FM-0006-20261220T115321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-train-side-20261220.zip",
+      "sha256": "55191be152780931af21e871ca05800be19cf37ad344a234740d89b85fbfd863",
+      "size_bytes": 169882,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-train-side-20261220/SHA256SUMS",
+      "manifest_sha256": "f3bb667e68372423d5a038788c97bd603f33283514114f861bbca89a7f7fdf1d",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
