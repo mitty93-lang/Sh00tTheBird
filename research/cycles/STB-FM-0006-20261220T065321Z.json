@@ -1,0 +1,50 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T065321Z",
+  "scheduled_for_utc": "2026-12-20T06:53:21Z",
+  "title": "STB-FM-0006 entropy confidence ranking",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T06:55:05.816689+00:00",
+  "result": "Normalized entropy complement reduces additions versus squared concentration but misses all full held precision targets.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_eligible": [
+      82,
+      77,
+      92
+    ],
+    "cutoff": 0.05684995340167754,
+    "full_correct_wrong": [
+      [
+        58,
+        10
+      ],
+      [
+        44,
+        10
+      ],
+      [
+        43,
+        9
+      ],
+      [
+        59,
+        8
+      ],
+      [
+        46,
+        6
+      ]
+    ]
+  },
+  "evidence_report_sha256": "a315d09e6a5d3cd3441a08392c9d0bcadae57c8a2842193a8c9b391537973c45",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

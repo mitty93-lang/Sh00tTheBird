@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 181,
+  "cycle_count": 182,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T062321Z",
-    "scheduled_for_utc": "2026-12-20T06:23:21Z",
-    "title": "STB-FM-0006 source probability concentration",
+    "cycle_id": "STB-FM-0006-20261220T065321Z",
+    "scheduled_for_utc": "2026-12-20T06:53:21Z",
+    "title": "STB-FM-0006 entropy confidence ranking",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T062321Z.json",
-    "sha256": "b0c0da711488019032d56e7b1712ff75b1b942ea076defc68df3b764fe9b3e2e"
+    "path": "research/cycles/STB-FM-0006-20261220T065321Z.json",
+    "sha256": "ffb733f899459d3bbd4b713b1a99bf2abb63d69321d9600aa00f88ea1bf37c92"
   },
   "cycles": [
     {
@@ -1459,6 +1459,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T062321Z.json",
       "sha256": "b0c0da711488019032d56e7b1712ff75b1b942ea076defc68df3b764fe9b3e2e"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T065321Z",
+      "scheduled_for_utc": "2026-12-20T06:53:21Z",
+      "title": "STB-FM-0006 entropy confidence ranking",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T065321Z.json",
+      "sha256": "ffb733f899459d3bbd4b713b1a99bf2abb63d69321d9600aa00f88ea1bf37c92"
     }
   ],
   "historical_anchors": {
@@ -2963,6 +2971,18 @@
       "size_bytes": 152667,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-probability-concentration-20261220/SHA256SUMS",
       "manifest_sha256": "f70b69039338305938d98f4238fccc6e3b91d2ad945893d7346da29e7d7defa2",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 entropy confidence ranking",
+      "related_cycle_id": "STB-FM-0006-20261220T065321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-entropy-rank-20261220.zip",
+      "sha256": "93ddb791c3e57ba4de3abb670946df490fd0429361ecbf4fd87d9952623b7d5a",
+      "size_bytes": 153522,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-entropy-rank-20261220/SHA256SUMS",
+      "manifest_sha256": "2b6b3187e26fb11e8ac97de11b2576407ff7528636e2fd07270479a466aab028",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
