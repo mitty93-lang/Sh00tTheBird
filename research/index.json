@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 175,
+  "cycle_count": 176,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T032321Z",
-    "scheduled_for_utc": "2026-12-20T03:23:21Z",
-    "title": "STB-FM-0006 Wilson rescue acceptance gate",
+    "cycle_id": "STB-FM-0006-20261220T035321Z",
+    "scheduled_for_utc": "2026-12-20T03:53:21Z",
+    "title": "STB-FM-0006 development dose transfer",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T032321Z.json",
-    "sha256": "b340977e6e076a1b2f1c90910d05cfe6837a0f755c8cba26a4ee9acc1e0cdf5a"
+    "path": "research/cycles/STB-FM-0006-20261220T035321Z.json",
+    "sha256": "2865515e2a75f3cf8921ec92e8540e434170eb4ad9b19cee66d8550e447f8076"
   },
   "cycles": [
     {
@@ -1411,6 +1411,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T032321Z.json",
       "sha256": "b340977e6e076a1b2f1c90910d05cfe6837a0f755c8cba26a4ee9acc1e0cdf5a"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T035321Z",
+      "scheduled_for_utc": "2026-12-20T03:53:21Z",
+      "title": "STB-FM-0006 development dose transfer",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T035321Z.json",
+      "sha256": "2865515e2a75f3cf8921ec92e8540e434170eb4ad9b19cee66d8550e447f8076"
     }
   ],
   "historical_anchors": {
@@ -2843,6 +2851,18 @@
       "size_bytes": 146819,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-wilson-rescue-gate-20261220/SHA256SUMS",
       "manifest_sha256": "16c92e4142cdb82bcd0c49b85dabc9556a4fac0476d6a557a4db1030143fa232",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 development dose transfer",
+      "related_cycle_id": "STB-FM-0006-20261220T035321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-development-dose-transfer-20261220.zip",
+      "sha256": "316b59189842add08d2f689cc94fb07c40fd40ca5707d839ab580a4b75658ddd",
+      "size_bytes": 147858,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-development-dose-transfer-20261220/SHA256SUMS",
+      "manifest_sha256": "c1b1dc39ce7997ecad4f840456e9dea9be6cf56960cd2ba3f86d569ed5c4f821",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

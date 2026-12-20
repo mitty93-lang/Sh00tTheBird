@@ -1,0 +1,38 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T035321Z",
+  "scheduled_for_utc": "2026-12-20T03:53:21Z",
+  "title": "STB-FM-0006 development dose transfer",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T03:54:49.813005+00:00",
+  "result": "Thresholds chosen on shifted development do not transfer to clean at 90% observed precision; rescue remains off.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_transfer_correct_wrong": [
+      [
+        29,
+        3
+      ],
+      [
+        60,
+        9
+      ],
+      [
+        34,
+        3
+      ]
+    ],
+    "cutoff": null,
+    "held_additions": 0
+  },
+  "evidence_report_sha256": "a2f8076ae6cd3e44a4cb3e40a5daa6497b7874ac557440225c166997685da6bc",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
