@@ -1,0 +1,50 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T062321Z",
+  "scheduled_for_utc": "2026-12-20T06:23:21Z",
+  "title": "STB-FM-0006 source probability concentration",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T06:25:02.321672+00:00",
+  "result": "Whole-distribution concentration increased coverage but did not meet held precision; no promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "dev_eligible": [
+      82,
+      77,
+      92
+    ],
+    "cutoff": 0.03821062441752097,
+    "full_correct_wrong": [
+      [
+        75,
+        12
+      ],
+      [
+        68,
+        15
+      ],
+      [
+        65,
+        11
+      ],
+      [
+        80,
+        10
+      ],
+      [
+        65,
+        8
+      ]
+    ]
+  },
+  "evidence_report_sha256": "c03134dac6d069b24896c7efb72f00a7ce50e3035591aca9bfa1d60a527418ce",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 180,
+  "cycle_count": 181,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T055321Z",
-    "scheduled_for_utc": "2026-12-20T05:53:21Z",
-    "title": "STB-FM-0006 baseline confidence ceiling",
+    "cycle_id": "STB-FM-0006-20261220T062321Z",
+    "scheduled_for_utc": "2026-12-20T06:23:21Z",
+    "title": "STB-FM-0006 source probability concentration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T055321Z.json",
-    "sha256": "5eab8f402b9bfc34a14f67e397162908ab5874ffca5a7754fa3fb45cef412437"
+    "path": "research/cycles/STB-FM-0006-20261220T062321Z.json",
+    "sha256": "b0c0da711488019032d56e7b1712ff75b1b942ea076defc68df3b764fe9b3e2e"
   },
   "cycles": [
     {
@@ -1451,6 +1451,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T055321Z.json",
       "sha256": "5eab8f402b9bfc34a14f67e397162908ab5874ffca5a7754fa3fb45cef412437"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T062321Z",
+      "scheduled_for_utc": "2026-12-20T06:23:21Z",
+      "title": "STB-FM-0006 source probability concentration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T062321Z.json",
+      "sha256": "b0c0da711488019032d56e7b1712ff75b1b942ea076defc68df3b764fe9b3e2e"
     }
   ],
   "historical_anchors": {
@@ -2943,6 +2951,18 @@
       "size_bytes": 151626,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-baseline-confidence-ceiling-20261220/SHA256SUMS",
       "manifest_sha256": "d2aa0bdce284ff2019c7a7f7e442253f95d61f8d3af6570f453b6bcad3fa5c9c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 source probability concentration",
+      "related_cycle_id": "STB-FM-0006-20261220T062321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-probability-concentration-20261220.zip",
+      "sha256": "4331d444c1254a6062b83c8d17d9b238da8fe38effecce5821f678b22ab7c065",
+      "size_bytes": 152667,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-probability-concentration-20261220/SHA256SUMS",
+      "manifest_sha256": "f70b69039338305938d98f4238fccc6e3b91d2ad945893d7346da29e7d7defa2",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
