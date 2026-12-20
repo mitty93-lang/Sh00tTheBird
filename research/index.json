@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 199,
+  "cycle_count": 200,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T152321Z",
-    "scheduled_for_utc": "2026-12-20T15:23:21Z",
-    "title": "Letter lower-tail confusion prior",
+    "cycle_id": "STB-FM-0006-20261220T155321Z",
+    "scheduled_for_utc": "2026-12-20T15:53:21Z",
+    "title": "Letter leave-confusion-out hierarchical posterior",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T152321Z.json",
-    "sha256": "391f6176e5e135f1916bf7d3e5751611b3dc9a561241ea06da9ffb08e2b58fc6"
+    "path": "research/cycles/STB-FM-0006-20261220T155321Z.json",
+    "sha256": "a7961ac894176802bd2a8f12deb48d12a48208c0827b104b5e875bff2e4b9683"
   },
   "cycles": [
     {
@@ -1603,6 +1603,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T152321Z.json",
       "sha256": "391f6176e5e135f1916bf7d3e5751611b3dc9a561241ea06da9ffb08e2b58fc6"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T155321Z",
+      "scheduled_for_utc": "2026-12-20T15:53:21Z",
+      "title": "Letter leave-confusion-out hierarchical posterior",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T155321Z.json",
+      "sha256": "a7961ac894176802bd2a8f12deb48d12a48208c0827b104b5e875bff2e4b9683"
     }
   ],
   "historical_anchors": {
@@ -3323,6 +3331,18 @@
       "size_bytes": 178878,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-uncertainty-20261220/SHA256SUMS",
       "manifest_sha256": "ccf34a48f8cae7153178debd156b6130217d21be354774348573b35b0bba08d8",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter leave-confusion-out hierarchical posterior",
+      "related_cycle_id": "STB-FM-0006-20261220T155321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-hierarchy-20261220.zip",
+      "sha256": "02ea700928d2276aca4013048313686b3bafb69be02019ef0406755e592ae430",
+      "size_bytes": 180396,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-hierarchy-20261220/SHA256SUMS",
+      "manifest_sha256": "9d9fb263a11429b68d48a902a17e3b2a319984ddb13857d2b32356900e11718f",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

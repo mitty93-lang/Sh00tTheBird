@@ -1,0 +1,110 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T155321Z",
+  "scheduled_for_utc": "2026-12-20T15:53:21Z",
+  "title": "Letter leave-confusion-out hierarchical posterior",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T15:56:12.387844+00:00",
+  "result": "The hierarchical pair posterior did not satisfy the unchanged shared development cutoff; held decisions remain unchanged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      },
+      "dense": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      },
+      "mild": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      }
+    },
+    "threshold": null,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 653,
+      "fit_identities": 610,
+      "fit_rows": 835,
+      "support_ceiling": 19
+    }
+  },
+  "evidence_report_sha256": "878ca3d9ca297fa9078df2711b0c9d02e954d71f1c2e417266cfd31571631f54",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
