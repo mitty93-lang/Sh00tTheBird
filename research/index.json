@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 207,
+  "cycle_count": 208,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T192321Z",
-    "scheduled_for_utc": "2026-12-20T19:23:21Z",
-    "title": "Letter conservative matched OOF training envelope",
+    "cycle_id": "STB-FM-0006-20261220T195321Z",
+    "scheduled_for_utc": "2026-12-20T19:53:21Z",
+    "title": "Letter smooth worst-training-dose calibration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T192321Z.json",
-    "sha256": "db99d8a9c1e8cfdab2ed4fe0adcac38733cfc49b2ee77e020b4c82076f8abeda"
+    "path": "research/cycles/STB-FM-0006-20261220T195321Z.json",
+    "sha256": "b511259b914b0f1c80251df720154dc8a7ee2e80d106269fad9ed38a81aa3a3b"
   },
   "cycles": [
     {
@@ -1667,6 +1667,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T192321Z.json",
       "sha256": "db99d8a9c1e8cfdab2ed4fe0adcac38733cfc49b2ee77e020b4c82076f8abeda"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T195321Z",
+      "scheduled_for_utc": "2026-12-20T19:53:21Z",
+      "title": "Letter smooth worst-training-dose calibration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T195321Z.json",
+      "sha256": "b511259b914b0f1c80251df720154dc8a7ee2e80d106269fad9ed38a81aa3a3b"
     }
   ],
   "historical_anchors": {
@@ -3483,6 +3491,18 @@
       "size_bytes": 189122,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-envelope-20261220/SHA256SUMS",
       "manifest_sha256": "e2eaf64bd24e5b210a401018bf7c1e1636719fb4e86b58a1db1700b46eef95f2",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter smooth worst-training-dose calibration",
+      "related_cycle_id": "STB-FM-0006-20261220T195321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-dose-robust-20261220.zip",
+      "sha256": "1024acda569dfc07574e23cd9c54f86d52e2d3f3ed89669a474e4e3fdec19b6e",
+      "size_bytes": 190661,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-dose-robust-20261220/SHA256SUMS",
+      "manifest_sha256": "bafc892aa688f2f05a0d8898cb4411d90d2e58c04aeb5685056e7a26f5542f15",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

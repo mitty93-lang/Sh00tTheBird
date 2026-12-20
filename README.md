@@ -162,6 +162,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Letter identity-balanced pooled OOF regimes](research/artifacts/stb-fm-0006-letter-contest-oof-pool-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-pool-20261220.zip)): measured research evidence.
 - [Letter matched OOF contender coalescing](research/artifacts/stb-fm-0006-letter-contest-oof-coalesce-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-coalesce-20261220.zip)): measured research evidence.
 - [Letter conservative matched OOF training envelope](research/artifacts/stb-fm-0006-letter-contest-oof-envelope-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-envelope-20261220.zip)): measured research evidence.
+- [Letter smooth worst-training-dose calibration](research/artifacts/stb-fm-0006-letter-contest-dose-robust-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-dose-robust-20261220.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

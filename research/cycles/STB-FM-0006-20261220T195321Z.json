@@ -1,0 +1,116 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T195321Z",
+  "scheduled_for_utc": "2026-12-20T19:53:21Z",
+  "title": "Letter smooth worst-training-dose calibration",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T19:59:00.251117+00:00",
+  "result": "The smooth worst-dose fit did not meet unchanged shared development precision and support; held decisions unchanged.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      },
+      "dense": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      },
+      "mild": {
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ],
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ]
+      }
+    },
+    "threshold": null,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 1266,
+      "fit_identities": 1044,
+      "fit_rows": 1589,
+      "support_ceiling": 11,
+      "total_fit_weight": 1044,
+      "training_dose_weights": [
+        406.41666666666663,
+        262.4166666666667,
+        375.1666666666667
+      ]
+    }
+  },
+  "evidence_report_sha256": "c81dc59a4ec69e50273c5155c443050a66c6b9a0eea5f07eb2535edef2784a61",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
