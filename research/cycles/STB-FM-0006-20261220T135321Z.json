@@ -1,0 +1,110 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T135321Z",
+  "scheduled_for_utc": "2026-12-20T13:53:21Z",
+  "title": "Letter symmetric out-of-fold rival-pair calibration",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T13:57:29.578719+00:00",
+  "result": "Symmetric confusion offsets passed development selection and were evaluated on frozen held evidence without altering model defaults.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          23,
+          6
+        ],
+        "1": [
+          35,
+          9
+        ],
+        "2": [
+          54,
+          6
+        ],
+        "-1": [
+          38,
+          6
+        ],
+        "-2": [
+          53,
+          7
+        ]
+      },
+      "dense": {
+        "0": [
+          3,
+          3
+        ],
+        "1": [
+          7,
+          3
+        ],
+        "2": [
+          19,
+          4
+        ],
+        "-1": [
+          7,
+          3
+        ],
+        "-2": [
+          14,
+          2
+        ]
+      },
+      "mild": {
+        "0": [
+          18,
+          3
+        ],
+        "1": [
+          25,
+          5
+        ],
+        "2": [
+          36,
+          4
+        ],
+        "-1": [
+          28,
+          2
+        ],
+        "-2": [
+          34,
+          5
+        ]
+      }
+    },
+    "threshold": 0.7936772833697575,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 653,
+      "fit_identities": 610,
+      "fit_rows": 835,
+      "support_ceiling": 22
+    }
+  },
+  "evidence_report_sha256": "a18c55c6ba57f005d357ee5d6bafee811867ffff3fff53ebf896d405501a3782",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

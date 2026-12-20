@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 195,
+  "cycle_count": 196,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T132321Z",
-    "scheduled_for_utc": "2026-12-20T13:23:21Z",
-    "title": "Letter contender-conditioned out-of-fold calibration",
+    "cycle_id": "STB-FM-0006-20261220T135321Z",
+    "scheduled_for_utc": "2026-12-20T13:53:21Z",
+    "title": "Letter symmetric out-of-fold rival-pair calibration",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T132321Z.json",
-    "sha256": "7c8083524d044bd86a1af76f1c0efae55bdee0eb7a14ac1c582280b10d6d8ba2"
+    "path": "research/cycles/STB-FM-0006-20261220T135321Z.json",
+    "sha256": "ddbdd30cb9771f69666d7a96b336fe3e7463729f10afe3f720b11aa644c4b8f1"
   },
   "cycles": [
     {
@@ -1571,6 +1571,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T132321Z.json",
       "sha256": "7c8083524d044bd86a1af76f1c0efae55bdee0eb7a14ac1c582280b10d6d8ba2"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T135321Z",
+      "scheduled_for_utc": "2026-12-20T13:53:21Z",
+      "title": "Letter symmetric out-of-fold rival-pair calibration",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T135321Z.json",
+      "sha256": "ddbdd30cb9771f69666d7a96b336fe3e7463729f10afe3f720b11aa644c4b8f1"
     }
   ],
   "historical_anchors": {
@@ -3243,6 +3251,18 @@
       "size_bytes": 173589,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-class-20261220/SHA256SUMS",
       "manifest_sha256": "94fab2bb3884186b368068f458902b5a3f4b2427b300f2fcc81cb50faaf4e687",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter symmetric out-of-fold rival-pair calibration",
+      "related_cycle_id": "STB-FM-0006-20261220T135321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-pair-20261220.zip",
+      "sha256": "ca84bbc227b8ff81f5cbd20518c63998ca075f5136dc3a0a2c25e62afcee44b0",
+      "size_bytes": 174910,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-pair-20261220/SHA256SUMS",
+      "manifest_sha256": "4d20dc56a675f0fffad3be494e30e98579492b385795bdcfb44ad37b5ab3b435",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
