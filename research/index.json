@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 179,
+  "cycle_count": 180,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T052321Z",
-    "scheduled_for_utc": "2026-12-20T05:23:21Z",
-    "title": "STB-FM-0006 baseline label preserving rescue",
+    "cycle_id": "STB-FM-0006-20261220T055321Z",
+    "scheduled_for_utc": "2026-12-20T05:53:21Z",
+    "title": "STB-FM-0006 baseline confidence ceiling",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T052321Z.json",
-    "sha256": "d8488c2381f26d16efb5a530013f2c1917b0d9ffd9d8de5b6f5aca47558b4c4d"
+    "path": "research/cycles/STB-FM-0006-20261220T055321Z.json",
+    "sha256": "5eab8f402b9bfc34a14f67e397162908ab5874ffca5a7754fa3fb45cef412437"
   },
   "cycles": [
     {
@@ -1443,6 +1443,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T052321Z.json",
       "sha256": "d8488c2381f26d16efb5a530013f2c1917b0d9ffd9d8de5b6f5aca47558b4c4d"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T055321Z",
+      "scheduled_for_utc": "2026-12-20T05:53:21Z",
+      "title": "STB-FM-0006 baseline confidence ceiling",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T055321Z.json",
+      "sha256": "5eab8f402b9bfc34a14f67e397162908ab5874ffca5a7754fa3fb45cef412437"
     }
   ],
   "historical_anchors": {
@@ -2923,6 +2931,18 @@
       "size_bytes": 150796,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-baseline-label-gate-20261220/SHA256SUMS",
       "manifest_sha256": "dd43199023036e49b70d4559665783850a8fb7f48001767a537b96e815a642b4",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 baseline confidence ceiling",
+      "related_cycle_id": "STB-FM-0006-20261220T055321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-baseline-confidence-ceiling-20261220.zip",
+      "sha256": "4b0ee146f2584b9cf42ff4b3f47637c748afbc57f6ef3c0283b05dee85e0595b",
+      "size_bytes": 151626,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-baseline-confidence-ceiling-20261220/SHA256SUMS",
+      "manifest_sha256": "d2aa0bdce284ff2019c7a7f7e442253f95d61f8d3af6570f453b6bcad3fa5c9c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
