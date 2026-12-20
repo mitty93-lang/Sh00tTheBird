@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 204,
+  "cycle_count": 205,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T175321Z",
-    "scheduled_for_utc": "2026-12-20T17:53:21Z",
-    "title": "Letter nominal-confidence alignment of training folds",
+    "cycle_id": "STB-FM-0006-20261220T182321Z",
+    "scheduled_for_utc": "2026-12-20T18:23:21Z",
+    "title": "Letter identity-balanced pooled OOF regimes",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T175321Z.json",
-    "sha256": "aa1f9224450918f2d0f24f322251ce42be408fe6f4b964b1859147b99527cea9"
+    "path": "research/cycles/STB-FM-0006-20261220T182321Z.json",
+    "sha256": "4671da89062881d91648a4b582957c3c2a6344a87a8792fbfe4b64f1aee1d500"
   },
   "cycles": [
     {
@@ -1643,6 +1643,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T175321Z.json",
       "sha256": "aa1f9224450918f2d0f24f322251ce42be408fe6f4b964b1859147b99527cea9"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T182321Z",
+      "scheduled_for_utc": "2026-12-20T18:23:21Z",
+      "title": "Letter identity-balanced pooled OOF regimes",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T182321Z.json",
+      "sha256": "4671da89062881d91648a4b582957c3c2a6344a87a8792fbfe4b64f1aee1d500"
     }
   ],
   "historical_anchors": {
@@ -3423,6 +3431,18 @@
       "size_bytes": 185360,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-anchor-20261220/SHA256SUMS",
       "manifest_sha256": "6d3146f7c85e2679d46b7b71372f167012a20c61b4be6bd69eceba450b4d0fa6",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter identity-balanced pooled OOF regimes",
+      "related_cycle_id": "STB-FM-0006-20261220T182321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-pool-20261220.zip",
+      "sha256": "05c97188bb507cb01e25c4047386fb542c8199f682682ac66ef5273a81508a53",
+      "size_bytes": 186709,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-pool-20261220/SHA256SUMS",
+      "manifest_sha256": "152f39e50ab55ce56013837e81234ed63af9cd25b7a3cd30ab4c353fcf8d018c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

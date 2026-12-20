@@ -1,0 +1,113 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261220T182321Z",
+  "scheduled_for_utc": "2026-12-20T18:23:21Z",
+  "title": "Letter identity-balanced pooled OOF regimes",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-20T18:28:45.490942+00:00",
+  "result": "Identity-balanced pooling passed the development gate and was evaluated on frozen held cases without changing model defaults.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "0": [
+          25,
+          6
+        ],
+        "1": [
+          43,
+          7
+        ],
+        "2": [
+          57,
+          9
+        ],
+        "-1": [
+          43,
+          6
+        ],
+        "-2": [
+          57,
+          7
+        ]
+      },
+      "dense": {
+        "0": [
+          4,
+          3
+        ],
+        "1": [
+          10,
+          3
+        ],
+        "2": [
+          20,
+          5
+        ],
+        "-1": [
+          8,
+          3
+        ],
+        "-2": [
+          16,
+          2
+        ]
+      },
+      "mild": {
+        "0": [
+          19,
+          3
+        ],
+        "1": [
+          33,
+          5
+        ],
+        "2": [
+          41,
+          7
+        ],
+        "-1": [
+          32,
+          2
+        ],
+        "-2": [
+          38,
+          5
+        ]
+      }
+    },
+    "threshold": 0.818169416918672,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 1266,
+      "fit_identities": 1044,
+      "fit_rows": 1589,
+      "negative_fit_weight": 190.01666666666665,
+      "positive_fit_weight": 853.9833333333333,
+      "support_ceiling": 20,
+      "total_fit_weight": 1044
+    }
+  },
+  "evidence_report_sha256": "18afeefe48f6fc28e9fbc7f8f8633266a215bc207277bdd210b79e745262f335",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
