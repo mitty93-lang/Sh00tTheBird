@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 203,
+  "cycle_count": 204,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T172321Z",
-    "scheduled_for_utc": "2026-12-20T17:23:21Z",
-    "title": "Letter three-fold symmetric confusion calibration",
+    "cycle_id": "STB-FM-0006-20261220T175321Z",
+    "scheduled_for_utc": "2026-12-20T17:53:21Z",
+    "title": "Letter nominal-confidence alignment of training folds",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T172321Z.json",
-    "sha256": "aa5bcaeb79d72e2784abdc1e94d0eee4120cd21f2359c6cd7f73b4bd275f6baa"
+    "path": "research/cycles/STB-FM-0006-20261220T175321Z.json",
+    "sha256": "aa1f9224450918f2d0f24f322251ce42be408fe6f4b964b1859147b99527cea9"
   },
   "cycles": [
     {
@@ -1635,6 +1635,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T172321Z.json",
       "sha256": "aa5bcaeb79d72e2784abdc1e94d0eee4120cd21f2359c6cd7f73b4bd275f6baa"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T175321Z",
+      "scheduled_for_utc": "2026-12-20T17:53:21Z",
+      "title": "Letter nominal-confidence alignment of training folds",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T175321Z.json",
+      "sha256": "aa1f9224450918f2d0f24f322251ce42be408fe6f4b964b1859147b99527cea9"
     }
   ],
   "historical_anchors": {
@@ -3403,6 +3411,18 @@
       "size_bytes": 183924,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-three-20261220/SHA256SUMS",
       "manifest_sha256": "f7c694129633bc6c59248a57b8d0948b82e8ba0721c77321d03c0fd52ce8c79a",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter nominal-confidence alignment of training folds",
+      "related_cycle_id": "STB-FM-0006-20261220T175321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-oof-anchor-20261220.zip",
+      "sha256": "c13d7961e2a525eaba4c8047362172ad8112a39d6fea69f6b9d3119ecde3cbee",
+      "size_bytes": 185360,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-oof-anchor-20261220/SHA256SUMS",
+      "manifest_sha256": "6d3146f7c85e2679d46b7b71372f167012a20c61b4be6bd69eceba450b4d0fa6",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

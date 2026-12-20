@@ -158,6 +158,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Letter shape-constrained nonlinear contested score](research/artifacts/stb-fm-0006-letter-contest-oof-monotone-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-monotone-20261220.zip)): measured research evidence.
 - [Letter training-quantile monotone contested spline](research/artifacts/stb-fm-0006-letter-contest-oof-spline-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-spline-20261220.zip)): measured research evidence.
 - [Letter three-fold symmetric confusion calibration](research/artifacts/stb-fm-0006-letter-contest-oof-three-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-three-20261220.zip)): measured research evidence.
+- [Letter nominal-confidence alignment of training folds](research/artifacts/stb-fm-0006-letter-contest-oof-anchor-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-oof-anchor-20261220.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
