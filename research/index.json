@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 172,
+  "cycle_count": 173,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T015321Z",
-    "scheduled_for_utc": "2026-12-20T01:53:21Z",
-    "title": "STB-FM-0006 confidence spread penalty",
+    "cycle_id": "STB-FM-0006-20261220T022321Z",
+    "scheduled_for_utc": "2026-12-20T02:23:21Z",
+    "title": "STB-FM-0006 confidence reference envelope",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T015321Z.json",
-    "sha256": "5e0678ea46b49074869cfa352c02e425680d40e802ead56d87055cf9a77a68e9"
+    "path": "research/cycles/STB-FM-0006-20261220T022321Z.json",
+    "sha256": "62d2cab562368a204259d9d76fe6b2b6be21ca03f90d5ebff4d204f0ef4466cf"
   },
   "cycles": [
     {
@@ -1387,6 +1387,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T015321Z.json",
       "sha256": "5e0678ea46b49074869cfa352c02e425680d40e802ead56d87055cf9a77a68e9"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T022321Z",
+      "scheduled_for_utc": "2026-12-20T02:23:21Z",
+      "title": "STB-FM-0006 confidence reference envelope",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T022321Z.json",
+      "sha256": "62d2cab562368a204259d9d76fe6b2b6be21ca03f90d5ebff4d204f0ef4466cf"
     }
   ],
   "historical_anchors": {
@@ -2783,6 +2791,18 @@
       "size_bytes": 143854,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-spread-penalty-20261220/SHA256SUMS",
       "manifest_sha256": "8037c22fe4866ffa9eeb17bd69bdfefb0bdbbb0f820f8ce9e962333ebebffb82",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "STB-FM-0006 confidence reference envelope",
+      "related_cycle_id": "STB-FM-0006-20261220T022321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-reference-envelope-20261220.zip",
+      "sha256": "435ff3d3637c59cbc30be960e357dc6b7f9b3367f3c0e45de26ecfbecbadc23c",
+      "size_bytes": 144731,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-reference-envelope-20261220/SHA256SUMS",
+      "manifest_sha256": "c67095d8c77322ef2267fcedec66e007ac5176da782e14d9aab69a9633f3a171",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
