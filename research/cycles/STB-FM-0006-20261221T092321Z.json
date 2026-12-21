@@ -1,0 +1,116 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261221T092321Z",
+  "scheduled_for_utc": "2026-12-21T09:23:21Z",
+  "title": "Disagreement spread for shared coverage only",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-21T09:30:19.412061+00:00",
+  "result": "Coverage-side spread raised common development support from 20 to 22 at 90%; no frozen held condition reached 90%. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "-1": [
+          44,
+          7
+        ],
+        "-2": [
+          58,
+          8
+        ],
+        "0": [
+          22,
+          7
+        ],
+        "1": [
+          44,
+          9
+        ],
+        "2": [
+          58,
+          11
+        ]
+      },
+      "dense": {
+        "-1": [
+          8,
+          5
+        ],
+        "-2": [
+          15,
+          3
+        ],
+        "0": [
+          3,
+          4
+        ],
+        "1": [
+          9,
+          4
+        ],
+        "2": [
+          20,
+          7
+        ]
+      },
+      "mild": {
+        "-1": [
+          34,
+          4
+        ],
+        "-2": [
+          37,
+          6
+        ],
+        "0": [
+          17,
+          4
+        ],
+        "1": [
+          31,
+          7
+        ],
+        "2": [
+          40,
+          8
+        ]
+      }
+    },
+    "threshold": 0.7983100167292941,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 1388,
+      "fit_identities": 1044,
+      "fit_rows": 3178,
+      "support_ceiling": 22,
+      "total_fit_weight": 1044.0,
+      "training_outcomes_neither_nominee_rival": [
+        402,
+        1388,
+        1388
+      ]
+    }
+  },
+  "evidence_report_sha256": "a02850f3be9ac1cd4dcc75cbbddc1fbbb7dfe97613548d3cca41de74d7bb9cf8",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

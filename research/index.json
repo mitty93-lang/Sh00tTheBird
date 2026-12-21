@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 233,
+  "cycle_count": 234,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T085321Z",
-    "scheduled_for_utc": "2026-12-21T08:53:21Z",
-    "title": "Separate mean and spread of head disagreement",
+    "cycle_id": "STB-FM-0006-20261221T092321Z",
+    "scheduled_for_utc": "2026-12-21T09:23:21Z",
+    "title": "Disagreement spread for shared coverage only",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T085321Z.json",
-    "sha256": "0bb1455b040e5ad4b290986e827c432926e86ff7bb05b80084c62f80e29c0346"
+    "path": "research/cycles/STB-FM-0006-20261221T092321Z.json",
+    "sha256": "2b3a3bc55b0c1e4fa41d955c220d7cfa69ed709f79f7e6ac0b9581c71c04ce22"
   },
   "cycles": [
     {
@@ -1875,6 +1875,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T085321Z.json",
       "sha256": "0bb1455b040e5ad4b290986e827c432926e86ff7bb05b80084c62f80e29c0346"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T092321Z",
+      "scheduled_for_utc": "2026-12-21T09:23:21Z",
+      "title": "Disagreement spread for shared coverage only",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T092321Z.json",
+      "sha256": "2b3a3bc55b0c1e4fa41d955c220d7cfa69ed709f79f7e6ac0b9581c71c04ce22"
     }
   ],
   "historical_anchors": {
@@ -4003,6 +4011,18 @@
       "size_bytes": 207437,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-disagreement-spread-20261221/SHA256SUMS",
       "manifest_sha256": "aac2626f2106683334e9b48fd6977e1c9528deb5d69b5a138267a32020b7f923",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Disagreement spread for shared coverage only",
+      "related_cycle_id": "STB-FM-0006-20261221T092321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-coverage-spread-20261221.zip",
+      "sha256": "b165766eecfb2b85a2f323a0cc46a91b755f5470c3805cd59afb9bd2439312d4",
+      "size_bytes": 207551,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-coverage-spread-20261221/SHA256SUMS",
+      "manifest_sha256": "e55bdde55cb7db98b5e219589521f46adea700de5d72718fbba76ae9280ab43b",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
