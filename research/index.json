@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 222,
+  "cycle_count": 223,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T032321Z",
-    "scheduled_for_utc": "2026-12-21T03:23:21Z",
-    "title": "Shrinkage of unordered letter-pair priors",
+    "cycle_id": "STB-FM-0006-20261221T035321Z",
+    "scheduled_for_utc": "2026-12-21T03:53:21Z",
+    "title": "Equal within-identity perturbation weights",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T032321Z.json",
-    "sha256": "9230e516c7703af4baa0a1be55bd30107668628807c859350ead2eaf0a757a92"
+    "path": "research/cycles/STB-FM-0006-20261221T035321Z.json",
+    "sha256": "3e092317c8628edd44fffd2d71f6d259907a105358579e6f3c06d31c0d5f20be"
   },
   "cycles": [
     {
@@ -1787,6 +1787,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T032321Z.json",
       "sha256": "9230e516c7703af4baa0a1be55bd30107668628807c859350ead2eaf0a757a92"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T035321Z",
+      "scheduled_for_utc": "2026-12-21T03:53:21Z",
+      "title": "Equal within-identity perturbation weights",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T035321Z.json",
+      "sha256": "3e092317c8628edd44fffd2d71f6d259907a105358579e6f3c06d31c0d5f20be"
     }
   ],
   "historical_anchors": {
@@ -3783,6 +3791,18 @@
       "size_bytes": 203304,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-pair-shrinkage-20261221/SHA256SUMS",
       "manifest_sha256": "df34350f19110115030f9eb6d2a58f4ee166f8cb30c0381eb5d05d271f64d6be",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Equal within-identity perturbation weights",
+      "related_cycle_id": "STB-FM-0006-20261221T035321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-identity-doses-20261221.zip",
+      "sha256": "52655f94cfbedd9bf7ce3e0ba417a6850ef6c012c8c42e7c22364877b253a715",
+      "size_bytes": 204668,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-identity-doses-20261221/SHA256SUMS",
+      "manifest_sha256": "8cd1c79a7867d07d2301f04eee64dc8f551d30ee740437a68b7202a5bad685af",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

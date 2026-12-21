@@ -177,6 +177,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Role-tied softmax with separate preference and coverage](research/artifacts/stb-fm-0006-letter-contest-tied-softmax-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-tied-softmax-20261221.zip)): measured research evidence.
 - [Stronger shrinkage of letter-role priors](research/artifacts/stb-fm-0006-letter-contest-role-shrinkage-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-role-shrinkage-20261221.zip)): measured research evidence.
 - [Shrinkage of unordered letter-pair priors](research/artifacts/stb-fm-0006-letter-contest-pair-shrinkage-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-pair-shrinkage-20261221.zip)): measured research evidence.
+- [Equal within-identity perturbation weights](research/artifacts/stb-fm-0006-letter-contest-identity-doses-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-identity-doses-20261221.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
