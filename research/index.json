@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 223,
+  "cycle_count": 224,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T035321Z",
-    "scheduled_for_utc": "2026-12-21T03:53:21Z",
-    "title": "Equal within-identity perturbation weights",
+    "cycle_id": "STB-FM-0006-20261221T042321Z",
+    "scheduled_for_utc": "2026-12-21T04:23:21Z",
+    "title": "Equal within-identity OOF regime weights",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T035321Z.json",
-    "sha256": "3e092317c8628edd44fffd2d71f6d259907a105358579e6f3c06d31c0d5f20be"
+    "path": "research/cycles/STB-FM-0006-20261221T042321Z.json",
+    "sha256": "4fb88cd28adacbe818b66e37e564d225a449c297192193b5b519b98f8d541751"
   },
   "cycles": [
     {
@@ -1795,6 +1795,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T035321Z.json",
       "sha256": "3e092317c8628edd44fffd2d71f6d259907a105358579e6f3c06d31c0d5f20be"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T042321Z",
+      "scheduled_for_utc": "2026-12-21T04:23:21Z",
+      "title": "Equal within-identity OOF regime weights",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T042321Z.json",
+      "sha256": "4fb88cd28adacbe818b66e37e564d225a449c297192193b5b519b98f8d541751"
     }
   ],
   "historical_anchors": {
@@ -3803,6 +3811,18 @@
       "size_bytes": 204668,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-identity-doses-20261221/SHA256SUMS",
       "manifest_sha256": "8cd1c79a7867d07d2301f04eee64dc8f551d30ee740437a68b7202a5bad685af",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Equal within-identity OOF regime weights",
+      "related_cycle_id": "STB-FM-0006-20261221T042321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-regime-doses-20261221.zip",
+      "sha256": "1061765662d6c1fa73288d722cf0e42a1ba0caf637d6dbf8965b2a5ac9b5be83",
+      "size_bytes": 204973,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-regime-doses-20261221/SHA256SUMS",
+      "manifest_sha256": "62b3835e9903b5551ca4d7c050f4a2f610662e56b080bcf54359d7a7a8b42b13",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
