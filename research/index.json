@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 218,
+  "cycle_count": 219,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T005321Z",
-    "scheduled_for_utc": "2026-12-21T00:53:21Z",
-    "title": "Separate pair coverage and conditional letter selection",
+    "cycle_id": "STB-FM-0006-20261221T012321Z",
+    "scheduled_for_utc": "2026-12-21T01:23:21Z",
+    "title": "Joint nominee, rival, and neither scoring",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T005321Z.json",
-    "sha256": "0ade2097e1869ec8e981c8d46743c7702abe6753770e2f2715e556023acffc72"
+    "path": "research/cycles/STB-FM-0006-20261221T012321Z.json",
+    "sha256": "32144b3c8da5d47bd13a71483a7865cfbcc343f80f82c4e94d251a660a113db3"
   },
   "cycles": [
     {
@@ -1755,6 +1755,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T005321Z.json",
       "sha256": "0ade2097e1869ec8e981c8d46743c7702abe6753770e2f2715e556023acffc72"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T012321Z",
+      "scheduled_for_utc": "2026-12-21T01:23:21Z",
+      "title": "Joint nominee, rival, and neither scoring",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T012321Z.json",
+      "sha256": "32144b3c8da5d47bd13a71483a7865cfbcc343f80f82c4e94d251a660a113db3"
     }
   ],
   "historical_anchors": {
@@ -3703,6 +3711,18 @@
       "size_bytes": 199445,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-pair-adequacy-20261221/SHA256SUMS",
       "manifest_sha256": "0c5cbe17b25f3f149181ab1a61a80a265c90f08873c6bf73dc7bd81d76598046",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Joint nominee, rival, and neither scoring",
+      "related_cycle_id": "STB-FM-0006-20261221T012321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-joint-roles-20261221.zip",
+      "sha256": "ef8471cf6dfba5b85ebf96232315e3b0297dae05469e07b7a4f526995d12ee19",
+      "size_bytes": 201146,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-joint-roles-20261221/SHA256SUMS",
+      "manifest_sha256": "9aa28b9a1cc0ee2bc5a95cf57594519d3427ec82cf2372e5c44f7c14e81fa9d0",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

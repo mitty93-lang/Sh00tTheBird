@@ -173,6 +173,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Letter swapped contender OOF training](research/artifacts/stb-fm-0006-letter-contest-role-swap-20261220/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-role-swap-20261220.zip)): measured research evidence.
 - [Conditional nominee-versus-rival training comparison](research/artifacts/stb-fm-0006-letter-contest-conditional-pair-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-conditional-pair-20261221.zip)): measured research evidence.
 - [Separate pair coverage and conditional letter selection](research/artifacts/stb-fm-0006-letter-contest-pair-adequacy-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-pair-adequacy-20261221.zip)): measured research evidence.
+- [Joint nominee, rival, and neither scoring](research/artifacts/stb-fm-0006-letter-contest-joint-roles-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-joint-roles-20261221.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
