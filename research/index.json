@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 221,
+  "cycle_count": 222,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T025321Z",
-    "scheduled_for_utc": "2026-12-21T02:53:21Z",
-    "title": "Stronger shrinkage of letter-role priors",
+    "cycle_id": "STB-FM-0006-20261221T032321Z",
+    "scheduled_for_utc": "2026-12-21T03:23:21Z",
+    "title": "Shrinkage of unordered letter-pair priors",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T025321Z.json",
-    "sha256": "2438d41d1bba53ed1b7b0fb66f5285008370944bd2be05aa199cc06f0ae57ba3"
+    "path": "research/cycles/STB-FM-0006-20261221T032321Z.json",
+    "sha256": "9230e516c7703af4baa0a1be55bd30107668628807c859350ead2eaf0a757a92"
   },
   "cycles": [
     {
@@ -1779,6 +1779,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T025321Z.json",
       "sha256": "2438d41d1bba53ed1b7b0fb66f5285008370944bd2be05aa199cc06f0ae57ba3"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T032321Z",
+      "scheduled_for_utc": "2026-12-21T03:23:21Z",
+      "title": "Shrinkage of unordered letter-pair priors",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T032321Z.json",
+      "sha256": "9230e516c7703af4baa0a1be55bd30107668628807c859350ead2eaf0a757a92"
     }
   ],
   "historical_anchors": {
@@ -3763,6 +3771,18 @@
       "size_bytes": 203152,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-role-shrinkage-20261221/SHA256SUMS",
       "manifest_sha256": "0cc2975289492cb64cbd6b64dc5aa0ce5e867f006c0aff11eae67fc02fc50d73",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Shrinkage of unordered letter-pair priors",
+      "related_cycle_id": "STB-FM-0006-20261221T032321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-pair-shrinkage-20261221.zip",
+      "sha256": "89da237249cbcd1118ac45d2f9791b6e3d987cc36ebd30e73df0bf5fbe7810f3",
+      "size_bytes": 203304,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-pair-shrinkage-20261221/SHA256SUMS",
+      "manifest_sha256": "df34350f19110115030f9eb6d2a58f4ee166f8cb30c0381eb5d05d271f64d6be",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
