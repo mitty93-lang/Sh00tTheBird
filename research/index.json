@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 228,
+  "cycle_count": 229,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T062321Z",
-    "scheduled_for_utc": "2026-12-21T06:23:21Z",
-    "title": "Preference-only ridge in tied contest scoring",
+    "cycle_id": "STB-FM-0006-20261221T065321Z",
+    "scheduled_for_utc": "2026-12-21T06:53:21Z",
+    "title": "Shared coverage ridge in tied contest scoring",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T062321Z.json",
-    "sha256": "68282c27cd299397ae80b43b78be715ff651d952bbb333cf34f1594cfaa29d85"
+    "path": "research/cycles/STB-FM-0006-20261221T065321Z.json",
+    "sha256": "d670d77c5fff1d4486eeeedd0ef77e04b5152c7b2e8f83d3beb198ddf9b3309d"
   },
   "cycles": [
     {
@@ -1835,6 +1835,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T062321Z.json",
       "sha256": "68282c27cd299397ae80b43b78be715ff651d952bbb333cf34f1594cfaa29d85"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T065321Z",
+      "scheduled_for_utc": "2026-12-21T06:53:21Z",
+      "title": "Shared coverage ridge in tied contest scoring",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T065321Z.json",
+      "sha256": "d670d77c5fff1d4486eeeedd0ef77e04b5152c7b2e8f83d3beb198ddf9b3309d"
     }
   ],
   "historical_anchors": {
@@ -3903,6 +3911,18 @@
       "size_bytes": 206137,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-preference-ridge-20261221/SHA256SUMS",
       "manifest_sha256": "7baf743ad8f26eb441026d75c825b518019db6dacca16705905eb1329ab12af3",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Shared coverage ridge in tied contest scoring",
+      "related_cycle_id": "STB-FM-0006-20261221T065321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-coverage-ridge-20261221.zip",
+      "sha256": "018b7b5a82c8c5f09d823d398a6578502d1257725c0cbfabc78968cf76b323cb",
+      "size_bytes": 206228,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-coverage-ridge-20261221/SHA256SUMS",
+      "manifest_sha256": "36056aa91212bb50e6f1a628709239483cd6fc084d1096ae78d21af06c90281d",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
