@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 216,
+  "cycle_count": 217,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T235321Z",
-    "scheduled_for_utc": "2026-12-20T23:53:21Z",
-    "title": "Letter swapped contender OOF training",
+    "cycle_id": "STB-FM-0006-20261221T002321Z",
+    "scheduled_for_utc": "2026-12-21T00:23:21Z",
+    "title": "Conditional nominee-versus-rival training comparison",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T235321Z.json",
-    "sha256": "85afdc8c8b2295c2b2e08478cd9b0256ddf770c9f90837cd00c1d60f8d8417f1"
+    "path": "research/cycles/STB-FM-0006-20261221T002321Z.json",
+    "sha256": "af3441fcfe8d66bdce70ffc04def05b7fff6b073d33c0554237f296b8fce94ad"
   },
   "cycles": [
     {
@@ -1739,6 +1739,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T235321Z.json",
       "sha256": "85afdc8c8b2295c2b2e08478cd9b0256ddf770c9f90837cd00c1d60f8d8417f1"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T002321Z",
+      "scheduled_for_utc": "2026-12-21T00:23:21Z",
+      "title": "Conditional nominee-versus-rival training comparison",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T002321Z.json",
+      "sha256": "af3441fcfe8d66bdce70ffc04def05b7fff6b073d33c0554237f296b8fce94ad"
     }
   ],
   "historical_anchors": {
@@ -3663,6 +3671,18 @@
       "size_bytes": 202689,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-role-swap-20261220/SHA256SUMS",
       "manifest_sha256": "0b5f5ca717c4330487acad4aa486749d2e82285cc8912127268878b2f8119416",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Conditional nominee-versus-rival training comparison",
+      "related_cycle_id": "STB-FM-0006-20261221T002321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-conditional-pair-20261221.zip",
+      "sha256": "9daecdaa369a7997e6fd71df6501e0016a8e25a5d1c988b884d7e9efd93fdf34",
+      "size_bytes": 197827,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-conditional-pair-20261221/SHA256SUMS",
+      "manifest_sha256": "590cbbc63ea19bab5edcb6f772ad7dcda88ae0399616e26858231ffbe2c8cb04",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

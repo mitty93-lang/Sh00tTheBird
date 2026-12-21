@@ -1,0 +1,12 @@
+# STB-FM-0006: conditional nominee-versus-rival training comparison
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC — https://github.com/mitty93-lang/NULLIFY
+
+[Complete unmodified attribution license](LICENSE-SYNTHICSOFT-ATTRIBUTION) covers original source. Applicable executable redistribution requires full license and exact launch attribution. No data, weights, binaries or dependencies are included. UCI Letter Recognition by David Slate is CC BY 4.0: https://archive.ics.uci.edu/dataset/59/letter.
+
+Tests whether a score trained directly to distinguish the nominee from its A-view rival improves admissions. On pooled two- and three-fold OOF training predictions only, keep eligible contests where one and only one contender is correct. Subtract the rival's features from the nominee's features, mirror each contrast and label, and give every training identity equal total weight across appearances. Fit one intercept-free logistic model so reversing the pair reverses the log odds. Unlike the previous absolute correctness model, this score does not model the chance that both contenders are wrong. It is a ranking signal, not an unconditional correctness probability. No holdout labels enter fitting or cutoff selection. The original inputs, downstream eligibility, minimum support, precision requirements, defaults and weights are unchanged.
+
+The development curve reached common support of 12 at 90% precision, versus 20 for the previous role-swap checkpoint. It missed the minimum of 20, so the candidate did not receive a cutoff or admit any held observations. This measures failure to qualify the candidate, not accuracy on an empty set. All historical outputs replay unchanged.
+
+Replay with NumPy 2.3.5, scikit-learn 1.8.0 and SciPy 1.17.0: python -B -m unittest -q; python -B evaluate.py path/to/uci.zip.
+
+Measured evidence: `{"development_eligible": 136, "development_observations": 6438, "eligible_by_dev_dose": [42, 39, 55], "held_added_correct_wrong": {"all": {"-1": [0, 0], "-2": [0, 0], "0": [0, 0], "1": [0, 0], "2": [0, 0]}, "dense": {"-1": [0, 0], "-2": [0, 0], "0": [0, 0], "1": [0, 0], "2": [0, 0]}, "mild": {"-1": [0, 0], "-2": [0, 0], "0": [0, 0], "1": [0, 0], "2": [0, 0]}}, "threshold": null, "train_side_calibration": {"dev_identities": 99, "dev_rows_by_dose": [42, 39, 55], "fit_correct": 1388, "fit_identities": 937, "fit_rows": 2776, "negative_fit_weight": 468.5, "positive_fit_weight": 468.5, "support_ceiling": 12, "total_fit_weight": 936.9999999999999}}`

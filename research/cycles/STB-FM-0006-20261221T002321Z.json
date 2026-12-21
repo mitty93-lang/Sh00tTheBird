@@ -1,0 +1,113 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261221T002321Z",
+  "scheduled_for_utc": "2026-12-21T00:23:21Z",
+  "title": "Conditional nominee-versus-rival training comparison",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-21T00:28:15.257904+00:00",
+  "result": "Conditional contrast reached 12 common development observations at 90% precision versus 20 for the prior role-swap score. It missed required support of 20; no candidate threshold, held admissions or model promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ]
+      },
+      "dense": {
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ]
+      },
+      "mild": {
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ]
+      }
+    },
+    "threshold": null,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 1388,
+      "fit_identities": 937,
+      "fit_rows": 2776,
+      "negative_fit_weight": 468.5,
+      "positive_fit_weight": 468.5,
+      "support_ceiling": 12,
+      "total_fit_weight": 936.9999999999999
+    }
+  },
+  "evidence_report_sha256": "7e7aff2bca9548f5bb4b6cabcf39b2983ad433cebc76f223781a62d73e05798e",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}
