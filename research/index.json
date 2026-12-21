@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 235,
+  "cycle_count": 236,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T095321Z",
-    "scheduled_for_utc": "2026-12-21T09:53:21Z",
-    "title": "Weaker corroborating margin as shared coverage evidence",
+    "cycle_id": "STB-FM-0006-20261221T225321Z",
+    "scheduled_for_utc": "2026-12-21T22:53:21Z",
+    "title": "Frozen NIST SD19 uppercase handwriting reporting split",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T095321Z.json",
-    "sha256": "a57633e7c2735b67fce103e50d1c703c2d52d632772f48850a69e96c5c78ab94"
+    "path": "research/cycles/STB-FM-0006-20261221T225321Z.json",
+    "sha256": "f9449fedd8f569615901d44a0ecde80948464e9d61e7dc84c9b4b63c54357bd4"
   },
   "cycles": [
     {
@@ -1891,6 +1891,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T095321Z.json",
       "sha256": "a57633e7c2735b67fce103e50d1c703c2d52d632772f48850a69e96c5c78ab94"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T225321Z",
+      "scheduled_for_utc": "2026-12-21T22:53:21Z",
+      "title": "Frozen NIST SD19 uppercase handwriting reporting split",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T225321Z.json",
+      "sha256": "f9449fedd8f569615901d44a0ecde80948464e9d61e7dc84c9b4b63c54357bd4"
     }
   ],
   "historical_anchors": {

@@ -1,0 +1,48 @@
+{
+  "schema": "sh00tthebird.research-checkpoint.v1",
+  "cycle_id": "STB-FM-0006-20261221T225321Z",
+  "prior_evaluation_slot": "2026-12-21T22:23:21Z",
+  "state": "research_evidence_only",
+  "promotion": false,
+  "title": "Frozen NIST SD19 uppercase handwriting reporting split",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "attribution_url": "https://github.com/mitty93-lang/NULLIFY",
+  "dataset": {
+    "source": "https://www.nist.gov/srd/nist-special-database-19",
+    "edition": "2nd Edition, September 2016",
+    "split": "HSF4",
+    "classes": "A–Z",
+    "records": 11941,
+    "distinct_image_contents": 11940,
+    "writers": 500,
+    "blank": 0,
+    "development_splits": [
+      "HSF0",
+      "HSF1",
+      "HSF2",
+      "HSF3",
+      "HSF6",
+      "HSF7"
+    ],
+    "reported_model_weights_sha256": "076522c28e099ae284848ce0cd55b4fa90dd9616dd5bc26131b90890c8da1d07"
+  },
+  "evidence": {
+    "trained": {
+      "correct": 10768,
+      "total": 11941
+    },
+    "nearest_centroid": {
+      "correct": 7325,
+      "total": 11941
+    },
+    "training_majority": {
+      "correct": 815,
+      "total": 11941
+    },
+    "exact_result_sha256": "bea9fd0bc2501abad771bf20c15ef39f447042c7c129b31d55216d4cc0ac2ec7",
+    "evaluator_sha256": "b458f1c13d604894f7541ad4bfd39e5a1d28b16be5b0646f33613fa5abed3d4c",
+    "frozen_plan_sha256": "524c5976333f26dcd064dba52459133bf83a09e0f8967ad175d60bbf3c3d5782"
+  },
+  "disclosure": "Record-weighted result. One same-label duplicate in the publisher's file inventory was retained; the original unique-content admission assertion was amended before predictions were made. No HSF4 writer or exact image was used in development. Uppercase recognition only; no frontier comparison, full-model qualification, weight distribution or dataset redistribution."
+}

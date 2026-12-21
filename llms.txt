@@ -6,6 +6,7 @@
 - [Verified release index](publication/index.json)
 
 - [Research cycle evidence and checksums](research/index.json)
+- [NIST SD19 uppercase reporting evidence](research/cycles/STB-FM-0006-20261221T225321Z.json)
 
 - [Source-only Arabic digit diagnostic archive and results](research/artifacts/stb-fm-0006-mfcc-20261217.zip)
 

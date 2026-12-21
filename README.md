@@ -17,6 +17,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Current catalogue](catalogue/manifest-v0.1.0.json): 8 initial model references, each with primary-source provenance and a permanent ID.
 - [Full model qualification](RELEASE-PROCESS.md): architecture, lawful data, complete runnable weights, reproducible inference, held-out evaluations, matched frontier baselines, safety, rights and immutable delivery.
 - [Research cycle evidence](research/index.json): versioned positive and negative results, scope, sources and exact checkpoint fingerprints.
+- [Native uppercase handwriting reporting evidence](research/cycles/STB-FM-0006-20261221T225321Z.json): 90.18% on 11,941 NIST SD19 holdout records; research only.
 - [Download the Arabic MFCC research source, tests and evidence](research/artifacts/stb-fm-0006-mfcc-20261217.zip). No dataset or weights are included.
 - [Fixed-policy cost analysis for missing letter descriptors](research/analyses/stb-fm-0006-fixed-policy-20261217/README.md): retrospective aggregate evidence, no new model release.
 - [Calibrated agreement for four missing uppercase letter descriptors](research/artifacts/stb-fm-0006-letter-consensus-20261217/README.md) ([download](research/artifacts/stb-fm-0006-letter-consensus-20261217.zip)): measured research, with no dataset or weights included.

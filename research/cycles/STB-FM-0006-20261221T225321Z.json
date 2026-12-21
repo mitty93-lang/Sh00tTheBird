@@ -1,0 +1,23 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261221T225321Z",
+  "scheduled_for_utc": "2026-12-21T22:53:21Z",
+  "title": "Frozen NIST SD19 uppercase handwriting reporting split",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled synthesis and independent verification slot; underlying measurement is from the 22:23 UTC cycle",
+  "result": "Frozen A–Z recognition: 10,768 of 11,941 held-out publisher records from 500 writers; same-input nearest centroid 7,325 and training majority 815. Independently replayed. No model promotion.",
+  "public_source_reference": "https://www.nist.gov/srd/nist-special-database-19",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "frontier_claim": false,
+  "default_changed": false,
+  "public_model_download": null,
+  "checkpoint_content_sha256": null,
+  "evidence_report_sha256": "99b2b37d291680e42bd275331b252803fa2a0c7feb09279ba86c61d7e36bc2ac",
+  "evidence_report_path": "research/evidence/STB-FM-0006-20261221T225321Z/aggregate.json",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "license_path": "research/evidence/STB-FM-0006-20261221T225321Z/LICENSE-SYNTHICSOFT-ATTRIBUTION",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "attribution_url": "https://github.com/mitty93-lang/NULLIFY"
+}
