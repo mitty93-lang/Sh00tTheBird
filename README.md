@@ -179,6 +179,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Shrinkage of unordered letter-pair priors](research/artifacts/stb-fm-0006-letter-contest-pair-shrinkage-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-pair-shrinkage-20261221.zip)): measured research evidence.
 - [Equal within-identity perturbation weights](research/artifacts/stb-fm-0006-letter-contest-identity-doses-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-identity-doses-20261221.zip)): measured research evidence.
 - [Equal within-identity OOF regime weights](research/artifacts/stb-fm-0006-letter-contest-regime-doses-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-regime-doses-20261221.zip)): measured research evidence.
+- [Brier training loss for the role-tied classifier](research/artifacts/stb-fm-0006-letter-contest-tied-brier-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-tied-brier-20261221.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

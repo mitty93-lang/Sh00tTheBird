@@ -1,0 +1,116 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261221T045321Z",
+  "scheduled_for_utc": "2026-12-21T04:53:21Z",
+  "title": "Brier training loss for the role-tied classifier",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-21T04:59:09.796884+00:00",
+  "result": "Brier recovered common development support to 21 at 90%, matching tied log loss. One fewer neutral held error, no held condition met 90%. No promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "-1": [
+          40,
+          8
+        ],
+        "-2": [
+          56,
+          9
+        ],
+        "0": [
+          22,
+          6
+        ],
+        "1": [
+          44,
+          10
+        ],
+        "2": [
+          53,
+          11
+        ]
+      },
+      "dense": {
+        "-1": [
+          7,
+          5
+        ],
+        "-2": [
+          15,
+          3
+        ],
+        "0": [
+          3,
+          3
+        ],
+        "1": [
+          9,
+          5
+        ],
+        "2": [
+          19,
+          7
+        ]
+      },
+      "mild": {
+        "-1": [
+          32,
+          4
+        ],
+        "-2": [
+          37,
+          7
+        ],
+        "0": [
+          17,
+          4
+        ],
+        "1": [
+          32,
+          7
+        ],
+        "2": [
+          38,
+          7
+        ]
+      }
+    },
+    "threshold": 0.7945807546273106,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 1388,
+      "fit_identities": 1044,
+      "fit_rows": 3178,
+      "support_ceiling": 21,
+      "total_fit_weight": 1044.0,
+      "training_outcomes_neither_nominee_rival": [
+        402,
+        1388,
+        1388
+      ]
+    }
+  },
+  "evidence_report_sha256": "b1ee521e385fb1510c5b858236b2572cec5fd9565151887b70bdea3cbae82553",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

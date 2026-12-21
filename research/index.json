@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 224,
+  "cycle_count": 225,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T042321Z",
-    "scheduled_for_utc": "2026-12-21T04:23:21Z",
-    "title": "Equal within-identity OOF regime weights",
+    "cycle_id": "STB-FM-0006-20261221T045321Z",
+    "scheduled_for_utc": "2026-12-21T04:53:21Z",
+    "title": "Brier training loss for the role-tied classifier",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T042321Z.json",
-    "sha256": "4fb88cd28adacbe818b66e37e564d225a449c297192193b5b519b98f8d541751"
+    "path": "research/cycles/STB-FM-0006-20261221T045321Z.json",
+    "sha256": "119649a020cd10cf7e11c6771883974b1afcee261946a138b474a9f233fc6db7"
   },
   "cycles": [
     {
@@ -1803,6 +1803,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T042321Z.json",
       "sha256": "4fb88cd28adacbe818b66e37e564d225a449c297192193b5b519b98f8d541751"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T045321Z",
+      "scheduled_for_utc": "2026-12-21T04:53:21Z",
+      "title": "Brier training loss for the role-tied classifier",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T045321Z.json",
+      "sha256": "119649a020cd10cf7e11c6771883974b1afcee261946a138b474a9f233fc6db7"
     }
   ],
   "historical_anchors": {
@@ -3823,6 +3831,18 @@
       "size_bytes": 204973,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-regime-doses-20261221/SHA256SUMS",
       "manifest_sha256": "62b3835e9903b5551ca4d7c050f4a2f610662e56b080bcf54359d7a7a8b42b13",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Brier training loss for the role-tied classifier",
+      "related_cycle_id": "STB-FM-0006-20261221T045321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-tied-brier-20261221.zip",
+      "sha256": "5d7bbf19cf0fdae9a059580ac0a313c3a8bc6a5d14fc60f6515f8456195bf842",
+      "size_bytes": 205517,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-tied-brier-20261221/SHA256SUMS",
+      "manifest_sha256": "ce163b28d9e94bc12ef5e957ab17a2436756b28c5a2c700a7bd34c28ff427ecf",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
