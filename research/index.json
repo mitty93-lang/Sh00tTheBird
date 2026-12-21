@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 226,
+  "cycle_count": 227,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T052321Z",
-    "scheduled_for_utc": "2026-12-21T05:23:21Z",
-    "title": "Spherical loss for role-tied contest scoring",
+    "cycle_id": "STB-FM-0006-20261221T055321Z",
+    "scheduled_for_utc": "2026-12-21T05:53:21Z",
+    "title": "Smoothing only the two contender targets",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T052321Z.json",
-    "sha256": "d25e03f69a8a4e202ade8430bb64c7808b71d67edefd7fc5d888abcda791dcca"
+    "path": "research/cycles/STB-FM-0006-20261221T055321Z.json",
+    "sha256": "adbc0f4fbe30f086a7859e8ee09d31c9307173421bcb5b77a48f6a5031a3ea8e"
   },
   "cycles": [
     {
@@ -1819,6 +1819,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T052321Z.json",
       "sha256": "d25e03f69a8a4e202ade8430bb64c7808b71d67edefd7fc5d888abcda791dcca"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T055321Z",
+      "scheduled_for_utc": "2026-12-21T05:53:21Z",
+      "title": "Smoothing only the two contender targets",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T055321Z.json",
+      "sha256": "adbc0f4fbe30f086a7859e8ee09d31c9307173421bcb5b77a48f6a5031a3ea8e"
     }
   ],
   "historical_anchors": {
@@ -3863,6 +3871,18 @@
       "size_bytes": 205583,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-tied-spherical-20261221/SHA256SUMS",
       "manifest_sha256": "700ee4ab40b4ee187f7c8d3a2c14f6d5629c4df2778211159e03383747254395",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Smoothing only the two contender targets",
+      "related_cycle_id": "STB-FM-0006-20261221T055321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-contender-smoothing-20261221.zip",
+      "sha256": "80d3cbb778c3283bde08901e7b131877f672b35b795f2b6cf6d404c1dea30a80",
+      "size_bytes": 205883,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-contender-smoothing-20261221/SHA256SUMS",
+      "manifest_sha256": "a555e5f4442756d1534c71fff3c239d48e0b886a13343b091f577e3a412bc685",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
