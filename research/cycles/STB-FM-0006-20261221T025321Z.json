@@ -1,0 +1,116 @@
+{
+  "schema": "sh00tthebird.cycle-receipt.v1",
+  "cycle_id": "STB-FM-0006-20261221T025321Z",
+  "scheduled_for_utc": "2026-12-21T02:53:21Z",
+  "title": "Stronger shrinkage of letter-role priors",
+  "state": "research_evidence_only",
+  "objective_id": "STB-FM-0006",
+  "date_role": "nominal scheduled slot; actual measurement independently dated",
+  "measurement_result_written_at_utc": "2026-12-21T02:59:01.230317+00:00",
+  "result": "Fourfold role-only ridge reduced development support at 90% precision from 21 to 18, below minimum 20. No candidate cutoff, held additions or model promotion.",
+  "public_source_reference": "https://archive.ics.uci.edu/dataset/59/letter",
+  "evidence_level": "measured_result_no_available_archive",
+  "whole_model_release": false,
+  "default_changed": false,
+  "frontier_claim": false,
+  "aggregate_metrics": {
+    "development_eligible": 136,
+    "development_observations": 6438,
+    "eligible_by_dev_dose": [
+      42,
+      39,
+      55
+    ],
+    "held_added_correct_wrong": {
+      "all": {
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ]
+      },
+      "dense": {
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ]
+      },
+      "mild": {
+        "-1": [
+          0,
+          0
+        ],
+        "-2": [
+          0,
+          0
+        ],
+        "0": [
+          0,
+          0
+        ],
+        "1": [
+          0,
+          0
+        ],
+        "2": [
+          0,
+          0
+        ]
+      }
+    },
+    "threshold": null,
+    "train_side_calibration": {
+      "dev_identities": 99,
+      "dev_rows_by_dose": [
+        42,
+        39,
+        55
+      ],
+      "fit_correct": 1388,
+      "fit_identities": 1044,
+      "fit_rows": 3178,
+      "support_ceiling": 18,
+      "total_fit_weight": 1044.0,
+      "training_outcomes_neither_nominee_rival": [
+        402,
+        1388,
+        1388
+      ]
+    }
+  },
+  "evidence_report_sha256": "ca3800604b2164d8e272804658c42c7022132ff72b52b0d81229b2879be73d21",
+  "checkpoint_content_sha256": null,
+  "public_model_download": null,
+  "available_publicly": "original replay source and tests, aggregate held results only"
+}

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 220,
+  "cycle_count": 221,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T015321Z",
-    "scheduled_for_utc": "2026-12-21T01:53:21Z",
-    "title": "Role-tied softmax with separate preference and coverage",
+    "cycle_id": "STB-FM-0006-20261221T025321Z",
+    "scheduled_for_utc": "2026-12-21T02:53:21Z",
+    "title": "Stronger shrinkage of letter-role priors",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T015321Z.json",
-    "sha256": "b03db341fef235006930bf01f4faa6937cd6a48462655af8b1db9f3b0b933797"
+    "path": "research/cycles/STB-FM-0006-20261221T025321Z.json",
+    "sha256": "2438d41d1bba53ed1b7b0fb66f5285008370944bd2be05aa199cc06f0ae57ba3"
   },
   "cycles": [
     {
@@ -1771,6 +1771,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T015321Z.json",
       "sha256": "b03db341fef235006930bf01f4faa6937cd6a48462655af8b1db9f3b0b933797"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T025321Z",
+      "scheduled_for_utc": "2026-12-21T02:53:21Z",
+      "title": "Stronger shrinkage of letter-role priors",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T025321Z.json",
+      "sha256": "2438d41d1bba53ed1b7b0fb66f5285008370944bd2be05aa199cc06f0ae57ba3"
     }
   ],
   "historical_anchors": {
@@ -3743,6 +3751,18 @@
       "size_bytes": 203082,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-tied-softmax-20261221/SHA256SUMS",
       "manifest_sha256": "4456ed305834f29df871463d71de15c07ee6c56cbf7a4c5406c13e53fce03c40",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Stronger shrinkage of letter-role priors",
+      "related_cycle_id": "STB-FM-0006-20261221T025321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-role-shrinkage-20261221.zip",
+      "sha256": "0b72b905e8a6d5b83785d049889fe5a234a953adb7ef5efd5842ae72d4df085c",
+      "size_bytes": 203152,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-role-shrinkage-20261221/SHA256SUMS",
+      "manifest_sha256": "0cc2975289492cb64cbd6b64dc5aa0ce5e867f006c0aff11eae67fc02fc50d73",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
