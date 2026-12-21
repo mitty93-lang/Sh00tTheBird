@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 229,
+  "cycle_count": 230,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T065321Z",
-    "scheduled_for_utc": "2026-12-21T06:53:21Z",
-    "title": "Shared coverage ridge in tied contest scoring",
+    "cycle_id": "STB-FM-0006-20261221T072321Z",
+    "scheduled_for_utc": "2026-12-21T07:23:21Z",
+    "title": "Head disagreement modulates contender preference",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T065321Z.json",
-    "sha256": "d670d77c5fff1d4486eeeedd0ef77e04b5152c7b2e8f83d3beb198ddf9b3309d"
+    "path": "research/cycles/STB-FM-0006-20261221T072321Z.json",
+    "sha256": "a3ee2e5ebef8209d7ec16469a3540b783a3a143081f96b099da2d2a038d30238"
   },
   "cycles": [
     {
@@ -1843,6 +1843,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T065321Z.json",
       "sha256": "d670d77c5fff1d4486eeeedd0ef77e04b5152c7b2e8f83d3beb198ddf9b3309d"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T072321Z",
+      "scheduled_for_utc": "2026-12-21T07:23:21Z",
+      "title": "Head disagreement modulates contender preference",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T072321Z.json",
+      "sha256": "a3ee2e5ebef8209d7ec16469a3540b783a3a143081f96b099da2d2a038d30238"
     }
   ],
   "historical_anchors": {
@@ -3923,6 +3931,18 @@
       "size_bytes": 206228,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-coverage-ridge-20261221/SHA256SUMS",
       "manifest_sha256": "36056aa91212bb50e6f1a628709239483cd6fc084d1096ae78d21af06c90281d",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Head disagreement modulates contender preference",
+      "related_cycle_id": "STB-FM-0006-20261221T072321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-disagreement-interaction-20261221.zip",
+      "sha256": "a28708742cab4807d774d6ecfb2435fde3adad3f08476c0b9e6bce5f857b58ae",
+      "size_bytes": 206726,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-disagreement-interaction-20261221/SHA256SUMS",
+      "manifest_sha256": "07777a64a31cc8014c545391a01b8a1d3caae26231af84459a8620e8ef05274c",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
