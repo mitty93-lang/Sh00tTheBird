@@ -182,6 +182,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Brier training loss for the role-tied classifier](research/artifacts/stb-fm-0006-letter-contest-tied-brier-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-tied-brier-20261221.zip)): measured research evidence.
 - [Spherical loss for role-tied contest scoring](research/artifacts/stb-fm-0006-letter-contest-tied-spherical-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-tied-spherical-20261221.zip)): measured research evidence.
 - [Smoothing only the two contender targets](research/artifacts/stb-fm-0006-letter-contest-contender-smoothing-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-contender-smoothing-20261221.zip)): measured research evidence.
+- [Preference-only ridge in tied contest scoring](research/artifacts/stb-fm-0006-letter-contest-preference-ridge-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-preference-ridge-20261221.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 227,
+  "cycle_count": 228,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T055321Z",
-    "scheduled_for_utc": "2026-12-21T05:53:21Z",
-    "title": "Smoothing only the two contender targets",
+    "cycle_id": "STB-FM-0006-20261221T062321Z",
+    "scheduled_for_utc": "2026-12-21T06:23:21Z",
+    "title": "Preference-only ridge in tied contest scoring",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T055321Z.json",
-    "sha256": "adbc0f4fbe30f086a7859e8ee09d31c9307173421bcb5b77a48f6a5031a3ea8e"
+    "path": "research/cycles/STB-FM-0006-20261221T062321Z.json",
+    "sha256": "68282c27cd299397ae80b43b78be715ff651d952bbb333cf34f1594cfaa29d85"
   },
   "cycles": [
     {
@@ -1827,6 +1827,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T055321Z.json",
       "sha256": "adbc0f4fbe30f086a7859e8ee09d31c9307173421bcb5b77a48f6a5031a3ea8e"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T062321Z",
+      "scheduled_for_utc": "2026-12-21T06:23:21Z",
+      "title": "Preference-only ridge in tied contest scoring",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T062321Z.json",
+      "sha256": "68282c27cd299397ae80b43b78be715ff651d952bbb333cf34f1594cfaa29d85"
     }
   ],
   "historical_anchors": {
@@ -3883,6 +3891,18 @@
       "size_bytes": 205883,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-contender-smoothing-20261221/SHA256SUMS",
       "manifest_sha256": "a555e5f4442756d1534c71fff3c239d48e0b886a13343b091f577e3a412bc685",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Preference-only ridge in tied contest scoring",
+      "related_cycle_id": "STB-FM-0006-20261221T062321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-preference-ridge-20261221.zip",
+      "sha256": "7308a24da0a57c69d94f1a0bc5c1a70af3dbec76f12d78ebcff0794d508dff1d",
+      "size_bytes": 206137,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-preference-ridge-20261221/SHA256SUMS",
+      "manifest_sha256": "7baf743ad8f26eb441026d75c825b518019db6dacca16705905eb1329ab12af3",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
