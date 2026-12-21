@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 219,
+  "cycle_count": 220,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T012321Z",
-    "scheduled_for_utc": "2026-12-21T01:23:21Z",
-    "title": "Joint nominee, rival, and neither scoring",
+    "cycle_id": "STB-FM-0006-20261221T015321Z",
+    "scheduled_for_utc": "2026-12-21T01:53:21Z",
+    "title": "Role-tied softmax with separate preference and coverage",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T012321Z.json",
-    "sha256": "32144b3c8da5d47bd13a71483a7865cfbcc343f80f82c4e94d251a660a113db3"
+    "path": "research/cycles/STB-FM-0006-20261221T015321Z.json",
+    "sha256": "b03db341fef235006930bf01f4faa6937cd6a48462655af8b1db9f3b0b933797"
   },
   "cycles": [
     {
@@ -1763,6 +1763,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T012321Z.json",
       "sha256": "32144b3c8da5d47bd13a71483a7865cfbcc343f80f82c4e94d251a660a113db3"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T015321Z",
+      "scheduled_for_utc": "2026-12-21T01:53:21Z",
+      "title": "Role-tied softmax with separate preference and coverage",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T015321Z.json",
+      "sha256": "b03db341fef235006930bf01f4faa6937cd6a48462655af8b1db9f3b0b933797"
     }
   ],
   "historical_anchors": {
@@ -3723,6 +3731,18 @@
       "size_bytes": 201146,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-joint-roles-20261221/SHA256SUMS",
       "manifest_sha256": "9aa28b9a1cc0ee2bc5a95cf57594519d3427ec82cf2372e5c44f7c14e81fa9d0",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Role-tied softmax with separate preference and coverage",
+      "related_cycle_id": "STB-FM-0006-20261221T015321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-tied-softmax-20261221.zip",
+      "sha256": "18c5d1907b48fc432af88df45974c8063241ea3b3d0ce576dc7adb6386c718d9",
+      "size_bytes": 203082,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-tied-softmax-20261221/SHA256SUMS",
+      "manifest_sha256": "4456ed305834f29df871463d71de15c07ee6c56cbf7a4c5406c13e53fce03c40",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

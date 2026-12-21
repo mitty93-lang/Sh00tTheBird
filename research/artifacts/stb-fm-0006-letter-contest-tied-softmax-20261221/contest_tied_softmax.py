@@ -1,0 +1,44 @@
+"""Role-equivariant multinomial likelihood with separate evidence bases."""
+import numpy as np
+from scipy.optimize import minimize
+from scipy.special import logsumexp
+from contest_identity_weight import weights
+
+def basis(x):
+    f,r=np.split(x,2,axis=1)
+    # Odds between contenders do not use the shared unordered pair indicators.
+    return np.column_stack((np.ones(len(x)),(f+r)/2)), (f-r)[:,:56]/2
+
+def logits(q,d,w):
+    u=q@w[:q.shape[1]]
+    v=d@w[q.shape[1]:]
+    return np.column_stack((np.zeros(len(q)),u+v,u-v))
+
+def likelihood(w,q,d,y,weight):
+    logp=logits(q,d,w)
+    logp-=logsumexp(logp,axis=1)[:,None]
+    p=np.exp(logp)
+    nq=q.shape[1]
+    reg=w.copy();reg[0]=0
+    dq=(p[:,1]+p[:,2]-(y!=0))*weight
+    dd=(p[:,1]-p[:,2]-(y==1).astype(float)+(y==2))*weight
+    loss=-weight@logp[np.arange(len(y)),y]+.5*(reg@reg)
+    return float(loss),np.r_[q.T@dq,d.T@dd]+reg
+
+class TiedSoftmax:
+    def fit(self,x,y,i):
+        q,d=basis(x)
+        ans=minimize(likelihood,np.zeros(q.shape[1]+d.shape[1]),args=(q,d,y,weights(i)),
+                     jac=True,method="L-BFGS-B",options={"maxiter":400,"gtol":1e-8,"ftol":1e-11})
+        if not ans.success:
+            raise RuntimeError(str(ans.message))
+        self.w=ans.x
+        return self
+
+    def outcome_proba(self,x):
+        z=logits(*basis(x),self.w)
+        return np.exp(z-logsumexp(z,axis=1)[:,None])
+
+    def predict_proba(self,x):
+        p=self.outcome_proba(x)[:,1]
+        return np.column_stack((1-p,p))

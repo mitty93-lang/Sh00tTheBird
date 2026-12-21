@@ -1,0 +1,22 @@
+import unittest
+import numpy as np
+from contest_tied_softmax import likelihood,basis,TiedSoftmax,logits
+from contest_joint_roles import reverse
+
+class TiedTests(unittest.TestCase):
+    def test_exact_logit_equivariance_and_categorical_cancellation(self):
+        x=np.random.default_rng(1).normal(size=(9,814))
+        q,d=basis(x);rq,rd=basis(reverse(x))
+        np.testing.assert_array_equal(q,rq)
+        np.testing.assert_array_equal(d,-rd)
+        w=np.random.default_rng(2).normal(size=q.shape[1]+d.shape[1])
+        np.testing.assert_array_equal(logits(q,d,w),logits(rq,rd,w)[:,[0,2,1]])
+        x[:,-1]+=1
+        np.testing.assert_array_equal(d,basis(x)[1])
+
+    def test_analytic_gradient_against_independent_centered_difference(self):
+        r=np.random.default_rng(3); q=r.normal(size=(11,5));d=r.normal(size=(11,4))
+        y=np.arange(11)%3; mass=r.uniform(.1,1,size=11);w=r.normal(size=9)
+        _,grad=likelihood(w,q,d,y,mass)
+        ref=[(likelihood(w+e,q,d,y,mass)[0]-likelihood(w-e,q,d,y,mass)[0])/2e-5 for e in np.eye(9)*1e-5]
+        np.testing.assert_allclose(grad,ref,rtol=1e-8,atol=1e-8)
