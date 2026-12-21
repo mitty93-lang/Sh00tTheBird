@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 231,
+  "cycle_count": 232,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T075321Z",
-    "scheduled_for_utc": "2026-12-21T07:53:21Z",
-    "title": "Cross-source margin products for shared coverage",
+    "cycle_id": "STB-FM-0006-20261221T082321Z",
+    "scheduled_for_utc": "2026-12-21T08:23:21Z",
+    "title": "Maximum head disagreement for contender preference",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T075321Z.json",
-    "sha256": "e7f9ca882d2a103e4316526d73b676f76383c8894350025e9b986bcf54e0a8ee"
+    "path": "research/cycles/STB-FM-0006-20261221T082321Z.json",
+    "sha256": "bfc087361c27838de073b0f89372c4469f50182508e2f60f2dbace3671c7ecf5"
   },
   "cycles": [
     {
@@ -1859,6 +1859,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T075321Z.json",
       "sha256": "e7f9ca882d2a103e4316526d73b676f76383c8894350025e9b986bcf54e0a8ee"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T082321Z",
+      "scheduled_for_utc": "2026-12-21T08:23:21Z",
+      "title": "Maximum head disagreement for contender preference",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T082321Z.json",
+      "sha256": "bfc087361c27838de073b0f89372c4469f50182508e2f60f2dbace3671c7ecf5"
     }
   ],
   "historical_anchors": {
@@ -3963,6 +3971,18 @@
       "size_bytes": 206986,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-coverage-interaction-20261221/SHA256SUMS",
       "manifest_sha256": "4d1aa6302bc1744fa35ef33b905c8631f955207dc560f5ebbdaa4fad3eff3910",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Maximum head disagreement for contender preference",
+      "related_cycle_id": "STB-FM-0006-20261221T082321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-max-disagreement-20261221.zip",
+      "sha256": "d72f8986bb87af1dde60712c8845548d5a0b5b59160acc30d85ff58f8b589198",
+      "size_bytes": 207207,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-max-disagreement-20261221/SHA256SUMS",
+      "manifest_sha256": "df40e7c96051a747bb99bcc3b9deb167be1f10a865d946e805ee7d77837514d5",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false

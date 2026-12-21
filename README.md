@@ -186,6 +186,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Shared coverage ridge in tied contest scoring](research/artifacts/stb-fm-0006-letter-contest-coverage-ridge-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-coverage-ridge-20261221.zip)): measured research evidence.
 - [Head disagreement modulates contender preference](research/artifacts/stb-fm-0006-letter-contest-disagreement-interaction-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-disagreement-interaction-20261221.zip)): measured research evidence.
 - [Cross-source margin products for shared coverage](research/artifacts/stb-fm-0006-letter-contest-coverage-interaction-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-coverage-interaction-20261221.zip)): measured research evidence.
+- [Maximum head disagreement for contender preference](research/artifacts/stb-fm-0006-letter-contest-max-disagreement-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-max-disagreement-20261221.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering
