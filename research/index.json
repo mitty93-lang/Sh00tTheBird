@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 217,
+  "cycle_count": 218,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T002321Z",
-    "scheduled_for_utc": "2026-12-21T00:23:21Z",
-    "title": "Conditional nominee-versus-rival training comparison",
+    "cycle_id": "STB-FM-0006-20261221T005321Z",
+    "scheduled_for_utc": "2026-12-21T00:53:21Z",
+    "title": "Separate pair coverage and conditional letter selection",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T002321Z.json",
-    "sha256": "af3441fcfe8d66bdce70ffc04def05b7fff6b073d33c0554237f296b8fce94ad"
+    "path": "research/cycles/STB-FM-0006-20261221T005321Z.json",
+    "sha256": "0ade2097e1869ec8e981c8d46743c7702abe6753770e2f2715e556023acffc72"
   },
   "cycles": [
     {
@@ -1747,6 +1747,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T002321Z.json",
       "sha256": "af3441fcfe8d66bdce70ffc04def05b7fff6b073d33c0554237f296b8fce94ad"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T005321Z",
+      "scheduled_for_utc": "2026-12-21T00:53:21Z",
+      "title": "Separate pair coverage and conditional letter selection",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T005321Z.json",
+      "sha256": "0ade2097e1869ec8e981c8d46743c7702abe6753770e2f2715e556023acffc72"
     }
   ],
   "historical_anchors": {
@@ -3683,6 +3691,18 @@
       "size_bytes": 197827,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-conditional-pair-20261221/SHA256SUMS",
       "manifest_sha256": "590cbbc63ea19bab5edcb6f772ad7dcda88ae0399616e26858231ffbe2c8cb04",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Separate pair coverage and conditional letter selection",
+      "related_cycle_id": "STB-FM-0006-20261221T005321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-pair-adequacy-20261221.zip",
+      "sha256": "f1bac0568f6166eb657efbbd18cad9e1a2894f5407e84df1c7a5ebba660123b7",
+      "size_bytes": 199445,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-pair-adequacy-20261221/SHA256SUMS",
+      "manifest_sha256": "0c5cbe17b25f3f149181ab1a61a80a265c90f08873c6bf73dc7bd81d76598046",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
