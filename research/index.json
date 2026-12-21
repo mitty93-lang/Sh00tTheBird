@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 215,
+  "cycle_count": 216,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261220T232321Z",
-    "scheduled_for_utc": "2026-12-20T23:23:21Z",
-    "title": "Letter bounded-influence regime consistency",
+    "cycle_id": "STB-FM-0006-20261220T235321Z",
+    "scheduled_for_utc": "2026-12-20T23:53:21Z",
+    "title": "Letter swapped contender OOF training",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261220T232321Z.json",
-    "sha256": "12d5645e768fe454373abffd9f6a6df758a5db7ebbfcb062270016bd02f46fda"
+    "path": "research/cycles/STB-FM-0006-20261220T235321Z.json",
+    "sha256": "85afdc8c8b2295c2b2e08478cd9b0256ddf770c9f90837cd00c1d60f8d8417f1"
   },
   "cycles": [
     {
@@ -1731,6 +1731,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261220T232321Z.json",
       "sha256": "12d5645e768fe454373abffd9f6a6df758a5db7ebbfcb062270016bd02f46fda"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261220T235321Z",
+      "scheduled_for_utc": "2026-12-20T23:53:21Z",
+      "title": "Letter swapped contender OOF training",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261220T235321Z.json",
+      "sha256": "85afdc8c8b2295c2b2e08478cd9b0256ddf770c9f90837cd00c1d60f8d8417f1"
     }
   ],
   "historical_anchors": {
@@ -3643,6 +3651,18 @@
       "size_bytes": 201347,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-regime-huber-20261220/SHA256SUMS",
       "manifest_sha256": "35092cec0d8dac5b1bb2c3e7265791cc78989553fce19161803fa4533704a021",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Letter swapped contender OOF training",
+      "related_cycle_id": "STB-FM-0006-20261220T235321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-role-swap-20261220.zip",
+      "sha256": "488c5ef52d4d9df8703569de90071767febc0cc9dd93ece1c6fc57b3d07becc9",
+      "size_bytes": 202689,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-role-swap-20261220/SHA256SUMS",
+      "manifest_sha256": "0b5f5ca717c4330487acad4aa486749d2e82285cc8912127268878b2f8119416",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
