@@ -189,6 +189,7 @@ This is distinct from StackWeft's broader AI-industry catalogue and DeepThan0sSn
 - [Maximum head disagreement for contender preference](research/artifacts/stb-fm-0006-letter-contest-max-disagreement-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-max-disagreement-20261221.zip)): measured research evidence.
 - [Separate mean and spread of head disagreement](research/artifacts/stb-fm-0006-letter-contest-disagreement-spread-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-disagreement-spread-20261221.zip)): measured research evidence.
 - [Disagreement spread for shared coverage only](research/artifacts/stb-fm-0006-letter-contest-coverage-spread-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-coverage-spread-20261221.zip)): measured research evidence.
+- [Weaker corroborating margin as shared coverage evidence](research/artifacts/stb-fm-0006-letter-contest-weak-margin-20261221/README.md) ([download](research/artifacts/stb-fm-0006-letter-contest-weak-margin-20261221.zip)): measured research evidence.
 - [Public releases and checksums](publication/index.json): verified complete releases are indexed separately here.
 
 ## Research and engineering

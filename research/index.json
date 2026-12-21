@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 234,
+  "cycle_count": 235,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T092321Z",
-    "scheduled_for_utc": "2026-12-21T09:23:21Z",
-    "title": "Disagreement spread for shared coverage only",
+    "cycle_id": "STB-FM-0006-20261221T095321Z",
+    "scheduled_for_utc": "2026-12-21T09:53:21Z",
+    "title": "Weaker corroborating margin as shared coverage evidence",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T092321Z.json",
-    "sha256": "2b3a3bc55b0c1e4fa41d955c220d7cfa69ed709f79f7e6ac0b9581c71c04ce22"
+    "path": "research/cycles/STB-FM-0006-20261221T095321Z.json",
+    "sha256": "a57633e7c2735b67fce103e50d1c703c2d52d632772f48850a69e96c5c78ab94"
   },
   "cycles": [
     {
@@ -1883,6 +1883,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T092321Z.json",
       "sha256": "2b3a3bc55b0c1e4fa41d955c220d7cfa69ed709f79f7e6ac0b9581c71c04ce22"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T095321Z",
+      "scheduled_for_utc": "2026-12-21T09:53:21Z",
+      "title": "Weaker corroborating margin as shared coverage evidence",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T095321Z.json",
+      "sha256": "a57633e7c2735b67fce103e50d1c703c2d52d632772f48850a69e96c5c78ab94"
     }
   ],
   "historical_anchors": {
@@ -4023,6 +4031,18 @@
       "size_bytes": 207551,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-coverage-spread-20261221/SHA256SUMS",
       "manifest_sha256": "e55bdde55cb7db98b5e219589521f46adea700de5d72718fbba76ae9280ab43b",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Weaker corroborating margin as shared coverage evidence",
+      "related_cycle_id": "STB-FM-0006-20261221T095321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-weak-margin-20261221.zip",
+      "sha256": "b21ce8ae0552601ca68880e2885862e092d40b4315ee5d1f5ca4c7a3c44b7cb5",
+      "size_bytes": 207855,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-weak-margin-20261221/SHA256SUMS",
+      "manifest_sha256": "2a867dab7ece6576d6bdbeab4b9d1e111e893390888b4a96049d0aa71d495eef",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
