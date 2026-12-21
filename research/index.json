@@ -2,14 +2,14 @@
   "schema": "sh00tthebird.cycle-index.v1",
   "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
   "scope": "Recoverable verified development results, not complete-model releases. Earlier recovery remains open; missing slots are not inferred.",
-  "cycle_count": 230,
+  "cycle_count": 231,
   "latest": {
-    "cycle_id": "STB-FM-0006-20261221T072321Z",
-    "scheduled_for_utc": "2026-12-21T07:23:21Z",
-    "title": "Head disagreement modulates contender preference",
+    "cycle_id": "STB-FM-0006-20261221T075321Z",
+    "scheduled_for_utc": "2026-12-21T07:53:21Z",
+    "title": "Cross-source margin products for shared coverage",
     "state": "research_evidence_only",
-    "path": "research/cycles/STB-FM-0006-20261221T072321Z.json",
-    "sha256": "a3ee2e5ebef8209d7ec16469a3540b783a3a143081f96b099da2d2a038d30238"
+    "path": "research/cycles/STB-FM-0006-20261221T075321Z.json",
+    "sha256": "e7f9ca882d2a103e4316526d73b676f76383c8894350025e9b986bcf54e0a8ee"
   },
   "cycles": [
     {
@@ -1851,6 +1851,14 @@
       "state": "research_evidence_only",
       "path": "research/cycles/STB-FM-0006-20261221T072321Z.json",
       "sha256": "a3ee2e5ebef8209d7ec16469a3540b783a3a143081f96b099da2d2a038d30238"
+    },
+    {
+      "cycle_id": "STB-FM-0006-20261221T075321Z",
+      "scheduled_for_utc": "2026-12-21T07:53:21Z",
+      "title": "Cross-source margin products for shared coverage",
+      "state": "research_evidence_only",
+      "path": "research/cycles/STB-FM-0006-20261221T075321Z.json",
+      "sha256": "e7f9ca882d2a103e4316526d73b676f76383c8894350025e9b986bcf54e0a8ee"
     }
   ],
   "historical_anchors": {
@@ -3943,6 +3951,18 @@
       "size_bytes": 206726,
       "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-disagreement-interaction-20261221/SHA256SUMS",
       "manifest_sha256": "07777a64a31cc8014c545391a01b8a1d3caae26231af84459a8620e8ef05274c",
+      "contains_weights": false,
+      "contains_source_data": false,
+      "whole_model_release": false
+    },
+    {
+      "title": "Cross-source margin products for shared coverage",
+      "related_cycle_id": "STB-FM-0006-20261221T075321Z",
+      "path": "research/artifacts/stb-fm-0006-letter-contest-coverage-interaction-20261221.zip",
+      "sha256": "e0d31ba12a41ce7bf4d4bae9a7e54061da8bf8115fd1cb0cb4b97d424523048a",
+      "size_bytes": 206986,
+      "manifest_path": "research/artifacts/stb-fm-0006-letter-contest-coverage-interaction-20261221/SHA256SUMS",
+      "manifest_sha256": "4d1aa6302bc1744fa35ef33b905c8631f955207dc560f5ebbdaa4fad3eff3910",
       "contains_weights": false,
       "contains_source_data": false,
       "whole_model_release": false
